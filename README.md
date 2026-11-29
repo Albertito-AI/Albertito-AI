@@ -1,28 +1,12 @@
 # Albert Tan Sin Hon
 
-**[What does the record prove?](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/)** In this fictional case, a ferry operator reports a 10% fall in emissions. Two ships left the fleet. Would you sign its statement? [Examine the figures](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#ferry-emissions).
+I’m Albert, a law researcher from Singapore. I’m doing my PhD at the University of Groningen and teach as a Visiting Professor at Prince of Songkla University in Thailand. My doctoral work starts with a practical question. If a company’s sustainability report leaves something important out, who can call it to account?
 
-**[Play the Math Arcade](https://albertito-ai.github.io/Albertito-AI/math-arcade/)**. Can the move that makes the board look worse be the one that wins? [Try today’s challenge](https://albertito-ai.github.io/Albertito-AI/math-arcade/#daily) · [Download for offline play](https://albertito-ai.github.io/Albertito-AI/math-arcade/offline/Maths_Arcade_Offline.zip) · [Original site](https://alberttansinhon.com/math-arcade/) · [Working papers](https://albertito-ai.github.io/Albertito-AI/maths-arcade-research/).
+One of my papers begins with a different problem. An older person depends on a live-in carer who cannot travel. Who has to find help for tomorrow morning? I followed that question through the law in Singapore and Austria. Away from my desk I coach rugby, practise Brazilian jiu-jitsu and make music as Bert Chan (陳信宏).
 
-**[Try the Atlas Math Olympiad](https://albertito-ai.github.io/Albertito-AI/math-arcade/olympiad/)**. Choose a problem, write down an argument, then compare it with the [worked proof](https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/olympiad).
+[Read the disclosure article](https://doi.org/10.1163/22134514-bja10122) · [Explore the Singapore and Thailand source data](https://github.com/Albertito-AI/sg-th-disclosure-data) · [Read the eldercare article](https://doi.org/10.35295/osls.iisl.2833) · [Listen to Bert Chan](https://www.youtube.com/@chanxinghong)
 
-[Teach with the six games](https://alberttansinhon.com/math-arcade/teaching/). Download the [teaching guide with worked solutions (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Teaching_Guide.pdf) or the [six printable player sheets (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Player_Sheets.pdf).
-
-[Browse the 102-record public resource library](https://albertito-ai.github.io/Albertito-AI/public-library/) for books, articles, games and teaching materials, or [download the directory to read offline](https://albertito-ai.github.io/Albertito-AI/public-library/public-library-offline.zip).
-
-I study how institutions turn evidence into decisions, and how those decisions
-become answerable to the people affected by them. I am a PhD researcher in law at
-the University of Groningen and a Visiting Professor in the Faculty of Law at
-Prince of Songkla University, Thailand. My research examines sustainability
-reporting, legal accountability and regulatory coordination in Asia. Alongside my
-scholarship, I develop practical research tools and teaching materials.
-
-I publish software as [Albertito-AI](https://github.com/Albertito-AI) and make
-music and educational videos as [Bert Chan (陳信宏)](https://www.youtube.com/@chanxinghong).
-My [University of Groningen research profile](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/)
-lists my LLM in Dispute Resolution (University of Aberdeen) and my LLM in Law
-and Technology (Singapore Management University). My publications can be
-identified by [ORCID 0009-0001-8996-7933](https://orcid.org/0009-0001-8996-7933).
+[University of Groningen](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/) · [ORCID](https://orcid.org/0009-0001-8996-7933) · [SSRN papers](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3025132) · [Zenodo records](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0001-8996-7933%22&l=list&p=1&s=20&sort=bestmatch) · [GitHub projects](https://github.com/Albertito-AI)
 
 In my book [*Insurance-Backed Offshore Liquidity* (free from University of Groningen Press)](https://books.ugp.rug.nl/ugp/catalog/book/300), Chapter 3 examines the documents behind a lender’s claim. [Try the three-record case](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#policy-numbers) alongside §§3.8.1 and 3.8.5. The case also has a [中文导读 / 中文導讀](https://albertito-ai.github.io/Albertito-AI/lab/ibol-zh/) for readers of Simplified and Traditional Chinese. [Thoth’s catalogue record](https://thoth.pub/books/9d4fe160-bb0b-440d-a4af-987079eb12df) gives both ISBNs and links the book to my ORCID.
 
@@ -45,6 +29,18 @@ In my book [*Insurance-Backed Offshore Liquidity* (free from University of Groni
 | [Selected scholarship](#selected-scholarship) | [Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/) | [Research and workshops](#work-with-me) |
 | [The Human Question](https://thehumanquestionjournal.com/issues/2026-number-1/) | [Project whitepapers](wiki/PORTFOLIO.md) | [Contribution guide](CONTRIBUTING.md) |
 | [Open-access book](https://books.ugp.rug.nl/ugp/catalog/book/300) | [Agent starting guide](docs/AGENT_START_HERE.md) | [Website contact](https://alberttansinhon.com/#contact) |
+
+**[What does the record prove?](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/)** In this fictional case, a ferry operator reports a 10% fall in emissions. Two ships left the fleet. Would you sign its statement? [Examine the figures](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#ferry-emissions).
+
+**[Play the Math Arcade](https://albertito-ai.github.io/Albertito-AI/math-arcade/)**. Can the move that makes the board look worse be the one that wins? [Try today’s challenge](https://albertito-ai.github.io/Albertito-AI/math-arcade/#daily) · [Download for offline play](https://albertito-ai.github.io/Albertito-AI/math-arcade/offline/Maths_Arcade_Offline.zip) · [Original site](https://alberttansinhon.com/math-arcade/) · [Working papers](https://albertito-ai.github.io/Albertito-AI/maths-arcade-research/).
+
+**[Try the Atlas Math Olympiad](https://albertito-ai.github.io/Albertito-AI/math-arcade/olympiad/)**. Choose a problem, write down an argument, then compare it with the [worked proof](https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/olympiad).
+
+[Teach with the six games](https://alberttansinhon.com/math-arcade/teaching/). Download the [teaching guide with worked solutions (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Teaching_Guide.pdf) or the [six printable player sheets (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Player_Sheets.pdf).
+
+[Browse the 102-record public resource library](https://albertito-ai.github.io/Albertito-AI/public-library/) for books, articles, games and teaching materials, or [download the directory to read offline](https://albertito-ai.github.io/Albertito-AI/public-library/public-library-offline.zip).
+
+My [Groningen research profile](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/) lists my LLM in Dispute Resolution from the University of Aberdeen and my LLM in Law and Technology from Singapore Management University. I publish software as [Albertito-AI](https://github.com/Albertito-AI).
 
 In **[Albert Tan’s Evidence Challenges](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/)**, readers and AI agents examine the same fictional file and decide what they can defend. Each case links to the publications behind it. [Cite the disclosure research](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#ferry-emissions/references) · [Speaker and seminar kit](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/speaker-kit.pdf) · [Case pack for agents](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/cases.json).
 
@@ -623,3 +619,4 @@ explains how to retain source attribution and review status.
 Last substantive profile update: **20 November 2026**.
 
 ![Law, institutions and human capability. Research you can inspect. Tools you can try.](assets/profile-overview.svg)
+
