@@ -63,6 +63,10 @@ jobs:
           PY
       - name: Validate the growing library
         run: python scripts/library/refresh.py --check
+      - name: Render a readable catalogue before publication
+        run: python scripts/lab/render_catalog_fallback.py
+      - name: Check canonical pages and sitemap coverage
+        run: python scripts/lab/check_discovery.py
       - name: Avoid publishing an outdated revision
         run: |
           git fetch --no-tags --depth=1 origin main

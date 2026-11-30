@@ -77,6 +77,12 @@ def check_entry(browser, entry_url):
     require("Research Lab" in fallback_page.title(), "The fallback link opens the Research Lab")
     require(fallback_page.get_by_role("link", name="profile repository", exact=True).is_visible(),
             "The Lab retains an accessible source route without JavaScript")
+    catalogue = json.loads((ROOT / "site/lab/data/catalog.json").read_text())
+    require(fallback_page.locator("#catalog-results .catalog-card h3").all_text_contents()
+            == [item["title"] for item in catalogue["items"]],
+            "Every curated catalogue title is readable in initial HTML without JavaScript")
+    require(fallback_page.locator("#catalog-results .item-links a").count() > 0,
+            "The static catalogue exposes ordinary crawlable source links")
     fallback.close()
 
 
