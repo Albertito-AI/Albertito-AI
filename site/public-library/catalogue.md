@@ -1,6 +1,6 @@
 # Albert Tan Sin Hon | Public resource library
 
-Snapshot of 28 November 2026. This directory contains 102 public catalogue records, including captured work entries. Publication versions and software records retain separate identities. The source inventory contains 65 captured ORCID work groups, including 34 SSRN-linked items.
+Snapshot of 30 November 2026. This directory contains 103 public catalogue records, including captured work entries. Publication versions and software records retain separate identities. The source inventory contains 65 captured ORCID work groups, including 34 SSRN-linked items.
 
 [Read the human directory](https://albertito-ai.github.io/Albertito-AI/public-library/) · [Download the machine-readable catalogue](https://albertito-ai.github.io/Albertito-AI/public-library/catalogue.json) · [Download the offline directory](https://albertito-ai.github.io/Albertito-AI/public-library/public-library-offline.zip)
 
@@ -650,7 +650,7 @@ Rights: All rights reserved. Free to read.
 
 [Catalogue destination](https://alberttansinhon.com/sport-governance/) · [Citation record](https://doi.org/10.5281/zenodo.24531222)
 
-## Tools (37)
+## Tools (38)
 
 ### Albert Tan Research Portfolio and Teaching Tools
 
@@ -662,6 +662,17 @@ Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933.
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233357904-3507adf6) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233357904)
+
+### Atlas Footnote Organiser
+
+Format a footnote, in-text citation or reference entry from a source you have checked. Switch among 12 presets, including OSCOLA, Bluebook Law Review, Chicago, APA and MLA. The workspace and quick start are available in nine languages.
+
+[Open the formatter](https://albertito-ai.github.io/atlas-footnote-organiser/) · Public software, version 1.0.0
+
+Attribution: Atlas Footnote Organiser is a project by Albert Tan Sin Hon. Style files, language data and the citation processor retain their contributor credits.  
+Rights: The original application and documentation use the MIT licence. Bundled styles, language files, fonts and software retain their own licences.
+
+[Citation record](https://github.com/Albertito-AI/atlas-footnote-organiser/blob/main/CITATION.cff) · [Source of metadata](https://github.com/Albertito-AI/atlas-footnote-organiser) · [Teaching example](https://alberttansinhon.com/atlas-footnote-organiser/) · [Student handbook](https://albertito-ai.github.io/atlas-footnote-organiser/guides/how-to.html) · [Project white paper](https://albertito-ai.github.io/atlas-footnote-organiser/guides/whitepaper.html) · [Logic and functions](https://albertito-ai.github.io/atlas-footnote-organiser/guides/logic.html)
 
 ### Atlas Open Mathematics
 

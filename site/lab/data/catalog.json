@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T03:14:24Z",
+  "updated_at": "2026-11-30T04:24:14Z",
   "title": "Albert Tan Research Lab",
   "introduction": "Explore published scholarship, experimental research software and teaching materials through their sources, demonstrations and stated limits.",
   "scope_note": "This is a curated public index. A source check records what was inspected at a date or revision; it does not certify legal accuracy, professional fitness or independent evaluation.",
@@ -55,6 +55,69 @@
     }
   ],
   "items": [
+    {
+      "id": "project-atlas-footnote-organiser",
+      "title": "Atlas Footnote Organiser",
+      "type": "project",
+      "description": "Review one source and switch citation styles before copying a footnote, an in-text citation or a reference entry. Twelve presets include OSCOLA, Bluebook Law Review, Chicago, APA and MLA. The interface and quick-start instructions are available in nine languages.",
+      "maturity": "Public web application, version 1.0.0",
+      "review_status": "source_inspected",
+      "topics": [
+        "Academic writing",
+        "Legal citation",
+        "Open education",
+        "Research methods"
+      ],
+      "authors": [
+        "Albert Tan Sin Hon"
+      ],
+      "publication_date": "2026-11-30",
+      "added_at": "2026-11-30T04:24:14Z",
+      "use_for": "In class, keep a journal article’s full page range and the cited page in separate fields. Change the style to see how each appears in the note or reference list.",
+      "limitation": "The formatter works on one source at a time. Later footnotes depend on the earlier notes in a paper. OSCOLA 5 uses a community preview, and the Bluebook preset covers law-review notes.",
+      "links": [
+        {
+          "label": "Open the formatter",
+          "url": "https://albertito-ai.github.io/atlas-footnote-organiser/",
+          "kind": "start"
+        },
+        {
+          "label": "Student handbook",
+          "url": "https://albertito-ai.github.io/atlas-footnote-organiser/guides/how-to.html",
+          "kind": "scope"
+        },
+        {
+          "label": "White paper",
+          "url": "https://albertito-ai.github.io/atlas-footnote-organiser/guides/whitepaper.html",
+          "kind": "scope"
+        },
+        {
+          "label": "Source code and tests",
+          "url": "https://github.com/Albertito-AI/atlas-footnote-organiser",
+          "kind": "repository"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-11-30T04:24:14Z",
+        "revision": "16e44c107ecc575a3a3cc4798c54659c7c3920f5",
+        "source_url": "https://github.com/Albertito-AI/atlas-footnote-organiser/blob/16e44c107ecc575a3a3cc4798c54659c7c3920f5/scripts/reproduce-paper.mjs",
+        "scope": "Reproduced ten citation outputs, confirmed that two ambiguous inputs require review, and checked the bundled files for twelve styles and thirteen citation locales."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://github.com/Albertito-AI/atlas-footnote-organiser/blob/16e44c107ecc575a3a3cc4798c54659c7c3920f5/CITATION.cff",
+        "text": "Tan, Albert (2026). Atlas Footnote Organiser (version 1.0.0) [software]. https://github.com/Albertito-AI/atlas-footnote-organiser/tree/16e44c107ecc575a3a3cc4798c54659c7c3920f5",
+        "version": "1.0.0",
+        "doi": null,
+        "provenance": "Author and title follow the software citation file. The package manifest provides the version."
+      },
+      "rights": {
+        "summary": "The original application and documentation use the MIT licence. Bundled styles, language files, fonts and dependencies retain their individual licences.",
+        "url": "https://github.com/Albertito-AI/atlas-footnote-organiser/blob/16e44c107ecc575a3a3cc4798c54659c7c3920f5/THIRD-PARTY.md"
+      },
+      "related_item_ids": []
+    },
     {
       "id": "project-atlas-reweave",
       "title": "Atlas Reweave",

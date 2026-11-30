@@ -38,7 +38,7 @@ In my book [*Insurance-Backed Offshore Liquidity* (free from University of Groni
 
 [Teach with the six games](https://alberttansinhon.com/math-arcade/teaching/). Download the [teaching guide with worked solutions (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Teaching_Guide.pdf) or the [six printable player sheets (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Player_Sheets.pdf).
 
-[Browse the 102-record public resource library](https://albertito-ai.github.io/Albertito-AI/public-library/) for books, articles, games and teaching materials, or [download the directory to read offline](https://albertito-ai.github.io/Albertito-AI/public-library/public-library-offline.zip).
+[Browse the 103-record public resource library](https://albertito-ai.github.io/Albertito-AI/public-library/) for books, articles, games and teaching materials, or [download the directory to read offline](https://albertito-ai.github.io/Albertito-AI/public-library/public-library-offline.zip).
 
 My [Groningen research profile](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/) lists my LLM in Dispute Resolution from the University of Aberdeen and my LLM in Law and Technology from Singapore Management University. I publish software as [Albertito-AI](https://github.com/Albertito-AI).
 
@@ -52,6 +52,7 @@ Working with a club or a class? [Run a human and agent field trial](https://gith
 
 | Project | Explore |
 | --- | --- |
+| **[Atlas Footnote Organiser](https://albertito-ai.github.io/atlas-footnote-organiser/)** | Enter a source once, switch between OSCOLA, Bluebook, Chicago and other styles, then copy the citation into your paper. [Student handbook](https://albertito-ai.github.io/atlas-footnote-organiser/guides/how-to.html) |
 | **[Atlas Opsbook](https://github.com/Albertito-AI/atlas-opsbook)** | Turn an agent's mistakes into procedures that can be tested and reused. |
 | **[Atlas Reweave](https://github.com/Albertito-AI/atlas-reweave)** | Retain completed computation and revisit the checks that accept it. |
 | **[Atlas Open Mathematics](https://github.com/Albertito-AI/atlas-open-mathematics)** | Reproduce elementary mathematics and work through public teaching lessons. |
