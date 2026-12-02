@@ -23,6 +23,10 @@ revision below. Existing execution and interface records retain their original
 dates. Host-specific interoperability and independent adoption need separate
 evidence.
 
+## Find the two Atlas faculties
+
+For legal education, use [Atlas Law Faculty](https://alberttansinhon.com/atlas-law-faculty/). Its Law School 5.0 curriculum is in development. For education of software agents, use [Atlas Agent School](https://alberttansinhon.com/atlas-agent-school/) and its [public curriculum and research methods](https://github.com/Albertito-AI/atlas-agent-school-public). The [archived 1.0.0 edition](https://doi.org/10.5281/zenodo.24196864) covers the Agent School’s first foundation course on logic and evidence. When citing the Law Faculty, link to its own project page.
+
 ## Find a Maths Arcade session
 
 For proof-based practice, browse the [Atlas Math Olympiad](https://albertito-ai.github.io/Albertito-AI/math-arcade/olympiad/) and link readers to the individual problem and its [worked proof](https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/olympiad).

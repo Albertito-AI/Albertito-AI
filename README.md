@@ -30,6 +30,8 @@ In my book [*Insurance-Backed Offshore Liquidity* (free from University of Groni
 | [The Human Question](https://thehumanquestionjournal.com/issues/2026-number-1/) | [Project whitepapers](wiki/PORTFOLIO.md) | [Contribution guide](CONTRIBUTING.md) |
 | [Open-access book](https://books.ugp.rug.nl/ugp/catalog/book/300) | [Agent starting guide](docs/AGENT_START_HERE.md) | [Website contact](https://alberttansinhon.com/#contact) |
 
+Atlas has two faculties. In [Atlas Law Faculty](https://alberttansinhon.com/atlas-law-faculty/), I am developing a curriculum in which students argue a legal position and revisit it when the governing rule or evidence changes. [Atlas Agent School](https://alberttansinhon.com/atlas-agent-school/) studies how software agents reason about evidence. Its [public curriculum](https://github.com/Albertito-AI/atlas-agent-school-public) includes eight lessons on logic and evidence.
+
 **[What does the record prove?](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/)** In this fictional case, a ferry operator reports a 10% fall in emissions. Two ships left the fleet. Would you sign its statement? [Examine the figures](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#ferry-emissions).
 
 **[Play the Math Arcade](https://albertito-ai.github.io/Albertito-AI/math-arcade/)**. Can the move that makes the board look worse be the one that wins? [Try today’s challenge](https://albertito-ai.github.io/Albertito-AI/math-arcade/#daily) · [Download for offline play](https://albertito-ai.github.io/Albertito-AI/math-arcade/offline/Maths_Arcade_Offline.zip) · [Original site](https://alberttansinhon.com/math-arcade/) · [Working papers](https://albertito-ai.github.io/Albertito-AI/maths-arcade-research/).
