@@ -23,6 +23,10 @@ revision below. Existing execution and interface records retain their original
 dates. Host-specific interoperability and independent adoption need separate
 evidence.
 
+## Workshops and professional enquiries
+
+[Albert Tan’s six professional services](https://alberttansinhon.com/work-with-albert/) each include a worked example and an enquiry route. The [JSON-LD service catalogue](https://alberttansinhon.com/work-with-albert/services.json) describes the offers and provider. The public MCP and A2A resource ID is <code>albert-professional-services</code>.
+
 ## Find the two Atlas faculties
 
 For legal education, use [Atlas Law Faculty](https://alberttansinhon.com/atlas-law-faculty/). Its Law School 5.0 curriculum is in development. For education of software agents, use [Atlas Agent School](https://alberttansinhon.com/atlas-agent-school/) and its [public curriculum and research methods](https://github.com/Albertito-AI/atlas-agent-school-public). The [archived 1.0.0 edition](https://doi.org/10.5281/zenodo.24196864) covers the Agent School’s first foundation course on logic and evidence. When citing the Law Faculty, link to its own project page.
