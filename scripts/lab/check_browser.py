@@ -201,6 +201,7 @@ def check_example_sharing(browser, url, data, catalog):
     for route in catalog["contributions"]:
         if route["project_id"] not in projects:
             continue
+        page.locator("#catalog-search").fill(projects[route["project_id"]]["title"])
         card = page.locator(f'.catalog-card[data-item-id="{route["project_id"]}"]')
         contribution = card.locator(".item-contributions")
         expect(contribution).to_be_visible()
