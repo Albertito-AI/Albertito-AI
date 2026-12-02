@@ -198,18 +198,50 @@ def check_example_sharing(browser, url, data, catalog):
     expect(page.locator("#catalog-type")).to_have_value("project")
     require(True, "Scenario deep links and the existing project hash filter work together")
     projects = {item["id"]: item for item in catalog["items"] if item["type"] == "project"}
-    for route in catalog["contributions"]:
-        if route["project_id"] not in projects:
-            continue
-        card = page.locator(f'.catalog-card[data-item-id="{route["project_id"]}"]')
-        contribution = card.locator(".item-contributions")
-        expect(contribution).to_be_visible()
-        expect(contribution.get_by_role("link", name=route["title"] + " ↗", exact=True)).to_be_visible()
-        require(route["description"] in contribution.inner_text()
-                and contribution.get_by_role("link", name="Project reuse terms ↗", exact=True).get_attribute("href")
-                == projects[route["project_id"]]["rights"]["url"]
-                and not card.locator("details").evaluate("element => element.open"),
-                "A project contribution task and its actual terms are visible without opening source details: " + route["project_id"])
+    routes = [route for route in catalog["contributions"] if route["project_id"] in projects]
+    remaining = set(range(len(routes)))
+    seen = set()
+    # The project filter is paginated. Visit every page through the public
+    # controls; a missing or unreachable card must still fail the check.
+    page_label = page.locator("#catalog-page")
+    match = re.fullmatch(r"Page 1 of (\d+)", page_label.inner_text())
+    require(match is not None, "Project deep link opens the first results page")
+    total_pages = int(match.group(1))
+    first_ids = visible_catalog_ids(page)
+    for number in range(1, total_pages + 1):
+        expect(page_label).to_have_text(f"Page {number} of {total_pages}")
+        ids = visible_catalog_ids(page)
+        require(bool(ids) and len(ids) == len(set(ids)) and not seen.intersection(ids),
+                f"Project page {number} has distinct visible records")
+        seen.update(ids)
+        for index in sorted(remaining):
+            route = routes[index]
+            if route["project_id"] not in ids:
+                continue
+            card = page.locator(f'.catalog-card[data-item-id="{route["project_id"]}"]')
+            contribution = card.locator(".item-contributions")
+            expect(contribution).to_be_visible()
+            expect(contribution.get_by_role("link", name=route["title"] + " ↗", exact=True)).to_be_visible()
+            require(route["description"] in contribution.inner_text()
+                    and contribution.get_by_role("link", name="Project reuse terms ↗", exact=True).get_attribute("href")
+                    == projects[route["project_id"]]["rights"]["url"]
+                    and not card.locator("details").evaluate("element => element.open"),
+                    "A project contribution task and its actual terms are visible without opening source details: " + route["project_id"])
+            remaining.remove(index)
+        if number < total_pages:
+            expect(page.locator("#catalog-next")).to_be_enabled()
+            page.locator("#catalog-next").click()
+            expect(page.locator("#catalog-results")).to_be_focused()
+    expect(page.locator("#catalog-next")).to_be_disabled()
+    require(not remaining and set(projects) <= seen,
+            "All curated projects and contribution routes are reachable across result pages")
+    for number in range(total_pages - 1, 0, -1):
+        expect(page.locator("#catalog-previous")).to_be_enabled()
+        page.locator("#catalog-previous").click()
+        expect(page_label).to_have_text(f"Page {number} of {total_pages}")
+    expect(page.locator("#catalog-previous")).to_be_disabled()
+    require(visible_catalog_ids(page) == first_ids,
+            "Previous-page navigation restores the original project results")
     require(not writes and not errors,
             "Sharing and feedback preparation cause no submissions, annotation uploads or JavaScript errors")
     context.close()
