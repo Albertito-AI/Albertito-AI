@@ -20,7 +20,7 @@ In my book [*Insurance-Backed Offshore Liquidity* (free from University of Groni
  · [Listen & Learn](https://alberttansinhon.com/listen-and-learn/)
  · [Zenodo subject collections](https://albertito-ai.github.io/Albertito-AI/lab/#zenodo-collections)
 
-**[Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/) · [Project whitepapers](wiki/PORTFOLIO.md) · [Cite a project release](docs/CITING_PROJECT_RELEASES.md) · [For agents and builders](docs/AGENT_START_HERE.md) · [Work with me](#work-with-me)**
+**[Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/) · [Project whitepapers](wiki/PORTFOLIO.md) · [Cite a project release](docs/CITING_PROJECT_RELEASES.md) · [For agents and builders](docs/AGENT_START_HERE.md) · [Workshops and commissioned services](https://alberttansinhon.com/work-with-albert/)**
 
 ## Start here
 
@@ -540,6 +540,8 @@ licence or rights file controls reuse. The complete decision rule is recorded in
 </details>
 
 ## Work with me
+
+I offer citation training for libraries and editorial teams, LexThesis setup for doctoral groups, and RegNav Source Watch setup for research teams. I also teach a three-hour financial research workshop with synthetic data, review authorised YouTube Studio exports, and run governance workshops for sport boards. [Browse the six services, try the examples and contact me about a project](https://alberttansinhon.com/work-with-albert/).
 
 My commissioned work brings comparative legal research, source verification and
 practical workflow design to questions that require careful judgement. Enquiries
