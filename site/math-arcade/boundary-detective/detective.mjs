@@ -198,6 +198,7 @@ get('decision-form').addEventListener('submit', event => {
   if (!choice || round.verdict || !round.ledger.length) return;
   round = decide(round, choice === 'both' ? 'both' : Number(choice));
   render();
+  announce('');
   get('verdict').focus();
 });
 get('copy').addEventListener('click', async () => {
