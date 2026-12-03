@@ -29,6 +29,8 @@ jobs:
         run: python scripts/validate_profile.py
       - name: Test repository state and research utilities
         run: python -m unittest discover -s tests -v
+      - name: Exercise the Boundary Detective game
+        run: node --test site/math-arcade/boundary-detective/engine.test.mjs
       - name: Verify preserved companion image records
         run: python scripts/update_persona.py --check
       - name: Verify preserved care receipts and diary
