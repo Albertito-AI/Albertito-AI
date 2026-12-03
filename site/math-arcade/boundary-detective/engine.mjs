@@ -81,7 +81,7 @@ function erasures(variant) {
     return z;
   };
   return {
-    subject: 'Three copies, one message',
+    subject: 'Three shares, one message',
     setting: 'One leaf fails with probability ' + p + '. Each parent fails when at least two of its three children fail. The meter reports exact probabilities or expected counts across repeated messages.',
     models: [leaf, common],
     probes: [
@@ -145,7 +145,7 @@ function circuits(variant) {
       probe('two', 'Two-label superposition', 'Give all-zeros and all-ones equal amplitude and test return.', flipped => fraction(flipped ? 0 : 1))
     ],
     guide: 'A return probability is the squared overlap with the input. A basis label with a minus sign still returns with probability one. In an equal superposition, first average the signs of the occupied labels, then square the result.',
-    explanation: 'An isolated label has no relative phase against which to read a sign change. The uniform state detects a small change. An equal coherent superposition of the two extreme labels turns a single sign change into exactly zero overlap.',
+    explanation: 'An isolated label has no relative phase against which to read a sign change. With d labels the uniform return under the flip is (1 − 2/d)², which approaches one as d grows. An equal coherent superposition of the two extreme labels turns a single sign change into exactly zero overlap.',
     decisive: 'two', source: researchBase + '10-channel-tests.md',
     sourceLabel: 'Quantum channel tests and worst-case failure'
   };
