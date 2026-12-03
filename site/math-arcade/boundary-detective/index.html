@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#11151d">
+  <meta name="description" content="Play Boundary Detective. Predict a hidden mathematical model, buy two measurements and decide what the evidence warrants.">
+  <title>Boundary Detective | Atlas Maths Arcade</title>
+  <link rel="canonical" href="https://albertito-ai.github.io/Albertito-AI/math-arcade/boundary-detective/">
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="./detective.css">
+  <script type="module" src="./detective.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the game</a>
+  <header class="mast"><nav class="frame" aria-label="Game navigation">
+    <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Atlas <strong>Arcade</strong></a>
+    <div class="nav-links"><a href="#classroom">Classroom play</a><a href="../#games">All games</a></div>
+  </nav></header>
+  <main id="main" class="frame" tabindex="-1">
+    <div class="intro">
+      <div><h1>Boundary <em>Detective</em></h1><p>Two possible systems. Two measurements. Which experiment will tell them apart?</p></div>
+      <div class="case-picker"><label for="family">Choose a case</label><div class="picker-controls"><select id="family">
+        <option value="springs">Spring layers</option><option value="erasures">Erasure tree</option><option value="spectra">Replica spectra</option><option value="circuits">Quantum phase gate</option>
+      </select><button type="button" id="new-case">New seed</button></div></div>
+    </div>
+    <noscript><p class="noscript">Enable JavaScript to operate the instruments. The <a href="#classroom">class activity</a> and <a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/holography">worked mathematics</a> are available without it.</p></noscript>
+    <section class="bench" aria-labelledby="case-title">
+      <div class="bench-head"><div><p class="seedline">Case <span id="seed">…</span></p><h2 id="case-title">Investigation bench</h2></div>
+        <div class="budget"><div class="cells" aria-hidden="true"><i></i><i></i></div><span id="allowance">2 probes left</span></div></div>
+      <div class="workspace">
+        <section class="models" aria-labelledby="model-heading">
+          <h3 id="model-heading">Make a prediction</h3><p id="setting" class="lead"></p>
+          <form id="predict-form">
+            <fieldset id="model-field"><legend class="screenreader">Which hidden model do you predict?</legend><div id="model-list" class="model-list"></div></fieldset>
+            <div class="predict-actions"><button id="predict" type="submit" class="primary" disabled>Record prediction</button><span id="initial" class="help">You can revise your prediction after a reading.</span></div>
+          </form>
+          <details id="guide-panel"><summary>How the instruments work</summary><p id="guide"></p></details>
+        </section>
+        <section class="instruments" aria-labelledby="instrument-heading">
+          <h3 id="instrument-heading" tabindex="-1">Choose a measurement</h3><p class="help" id="probe-help">Record a prediction to unlock the instruments. Each probe costs one credit.</p>
+          <div class="probes" id="probes" role="group" aria-label="Available measurements"></div>
+          <form id="decision-form" class="decision" hidden>
+            <label for="decision">What do your readings establish?</label>
+            <div class="decision-controls"><select id="decision" required><option value="" selected>Choose a conclusion</option><option value="0">Model A only</option><option value="1">Model B only</option><option value="both">Both models still fit</option></select><button id="submit-case" type="submit" class="primary">Close case</button></div>
+          </form>
+        </section>
+      </div>
+      <section class="record" aria-labelledby="ledger-title"><div class="record-head"><h3 id="ledger-title" tabindex="-1">Evidence log</h3><span id="log-count" class="mono">0 readings</span></div>
+        <p class="help" id="empty-record">Your instruments report exact values. Each reading will appear here.</p>
+        <div id="log-table-wrap" class="table-scroll" hidden><table><caption class="screenreader">Your measurements and exact readings</caption><thead id="table-head"></thead><tbody id="ledger"></tbody></table></div>
+      </section>
+      <section id="result" class="result" aria-labelledby="verdict" hidden><h3 id="verdict" tabindex="-1"></h3><p id="reason"></p><p id="counterfactual"></p><p id="insight"></p><a id="math-link" href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/holography">Read the worked mathematics</a></section>
+    </section>
+    <div class="round-tools"><div><button id="restart" type="button">Restart this case</button><a id="share-link" href="./">Starting case link</a><button id="copy" type="button">Copy link</button></div><span id="copy-status" role="status"></span></div>
+    <p class="screenreader" id="announcer" role="status" aria-live="polite" aria-atomic="true"></p>
+    <div class="learning">
+      <details><summary>How scoring works</summary><p>Identify the hidden model using a reading that rules out the alternative for 2 points. Save one credit to earn a third point. If your readings still allow either model, answering “Both models still fit” earns 1 point. A guess without evidence earns 0. Your initial prediction is unscored.</p></details>
+      <details id="classroom"><summary>Classroom play</summary><p>In pairs, open the same starting case link on two devices. Each partner records an initial prediction and chooses a different first probe. Before closing the case, compare the readings. Which result could both models have produced?</p><p>For a second round, give a classmate a pair of models and design one measurement they cannot use to distinguish them. Show the calculation.</p>
+        <p><a href="https://github.com/Albertito-AI/atlas-agent-school-public/blob/main/methods/boundary-detective/README.md">Open the Atlas Agent School lesson</a> · <a href="../teaching/">Maths Arcade teaching hub</a> · <a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/holography/experiments">Replay the research experiments</a></p></details>
+    </div>
+  </main>
+  <footer><nav class="frame" aria-label="More mathematics"><a href="../">Back to the Maths Arcade</a><a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/holography">All ten mathematical investigations</a></nav></footer>
+</body>
+</html>

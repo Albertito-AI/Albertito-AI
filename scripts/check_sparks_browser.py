@@ -86,6 +86,45 @@ def check_entry(browser, entry_url):
     fallback.close()
 
 
+def check_boundary_game(browser, entry_url):
+    """Follow the Arcade's own links and finish a round in each case family."""
+    context = browser.new_context(viewport={"width": 375, "height": 812})
+    page = context.new_page()
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        arcade = urljoin(entry_url, "math-arcade/")
+        page.goto(arcade)
+        page.get_by_role("link", name="Play Boundary Detective", exact=True).click()
+        expect(page.locator("#model-list input")).to_have_count(2)
+        for family in ("springs", "erasures", "spectra", "circuits"):
+            page.goto(urljoin(arcade, f"boundary-detective/?case={family}&seed=7"))
+            expect(page.locator("#family")).to_have_value(family)
+            expect(page.locator("#seed")).to_have_text("7")
+            expect(page.locator("#probes button").first).to_be_disabled()
+            page.locator("#model-list label").first.click()
+            page.locator("#predict").click()
+            page.locator("#probes button:enabled").first.click()
+            page.locator("#probes button:enabled").first.click()
+            expect(page.locator("#ledger tr")).to_have_count(2)
+            expect(page.locator("#probes button:enabled")).to_have_count(0)
+            page.locator("#decision").select_option("both")
+            page.locator("#submit-case").click()
+            expect(page.locator("#result")).to_be_visible()
+            expect(page.locator("#verdict")).to_contain_text("points")
+            expect(page.locator("#ledger tr").first.locator("td")).to_have_count(3)
+            require(page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"),
+                    f"The {family} evidence table fits a mobile viewport")
+            page.locator("#restart").click()
+            expect(page.locator("#ledger tr")).to_have_count(0)
+        page.goto(urljoin(arcade, "teaching/"))
+        page.get_by_role("link", name="Boundary Detective classroom round").click()
+        expect(page.locator("#classroom")).to_have_attribute("open", "")
+        require(not errors, "Four playable families and the classroom route load without page errors")
+    finally:
+        context.close()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--url", help="Verify the canonical published root instead of local files")
@@ -109,6 +148,7 @@ def main():
             browser = pw.chromium.launch()
             try:
                 check_entry(browser, entry_url)
+                check_boundary_game(browser, entry_url)
             finally:
                 browser.close()
     finally:
