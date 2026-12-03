@@ -20,7 +20,7 @@ In my book [*Insurance-Backed Offshore Liquidity* (free from University of Groni
  · [Listen & Learn](https://alberttansinhon.com/listen-and-learn/)
  · [Zenodo subject collections](https://albertito-ai.github.io/Albertito-AI/lab/#zenodo-collections)
 
-**[Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/) · [Project whitepapers](wiki/PORTFOLIO.md) · [Cite a project release](docs/CITING_PROJECT_RELEASES.md) · [For agents and builders](docs/AGENT_START_HERE.md) · [Work with me](#work-with-me)**
+**[Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/) · [Project whitepapers](wiki/PORTFOLIO.md) · [Cite a project release](docs/CITING_PROJECT_RELEASES.md) · [For agents and builders](docs/AGENT_START_HERE.md) · [Workshops and commissioned services](https://alberttansinhon.com/work-with-albert/)**
 
 ## Start here
 
@@ -29,6 +29,8 @@ In my book [*Insurance-Backed Offshore Liquidity* (free from University of Groni
 | [Selected scholarship](#selected-scholarship) | [Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/) | [Research and workshops](#work-with-me) |
 | [The Human Question](https://thehumanquestionjournal.com/issues/2026-number-1/) | [Project whitepapers](wiki/PORTFOLIO.md) | [Contribution guide](CONTRIBUTING.md) |
 | [Open-access book](https://books.ugp.rug.nl/ugp/catalog/book/300) | [Agent starting guide](docs/AGENT_START_HERE.md) | [Website contact](https://alberttansinhon.com/#contact) |
+
+Atlas has two faculties. In [Atlas Law Faculty](https://alberttansinhon.com/atlas-law-faculty/), I am developing a curriculum in which students argue a legal position and revisit it when the governing rule or evidence changes. [Atlas Agent School](https://alberttansinhon.com/atlas-agent-school/) studies how software agents reason about evidence. Its [public curriculum](https://github.com/Albertito-AI/atlas-agent-school-public) includes eight lessons on logic and evidence.
 
 **[What does the record prove?](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/)** In this fictional case, a ferry operator reports a 10% fall in emissions. Two ships left the fleet. Would you sign its statement? [Examine the figures](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#ferry-emissions).
 
@@ -538,6 +540,8 @@ licence or rights file controls reuse. The complete decision rule is recorded in
 </details>
 
 ## Work with me
+
+I offer citation training for libraries and editorial teams, LexThesis setup for doctoral groups, and RegNav Source Watch setup for research teams. I also teach a three-hour financial research workshop with synthetic data, review authorised YouTube Studio exports, and run governance workshops for sport boards. [Browse the six services, try the examples and contact me about a project](https://alberttansinhon.com/work-with-albert/).
 
 My commissioned work brings comparative legal research, source verification and
 practical workflow design to questions that require careful judgement. Enquiries
