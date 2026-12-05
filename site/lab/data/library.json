@@ -1,142 +1,139 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T01:15:14Z",
+  "generated_at": "2026-12-05T08:07:17Z",
   "refresh_mode": "network",
-  "service_day": "2026-12-04",
-  "last_successful_refresh": "2026-12-04T01:15:14Z",
+  "service_day": "2026-12-05",
+  "last_successful_refresh": "2026-12-05T08:07:17Z",
   "status": "ok",
   "scope_note": "Curated source references and automatically indexed publisher metadata have different review levels. Discovery does not verify article contents, legal currency, free access or independent usefulness.",
   "source_runs": [
     {
       "id": "esg-disclosure",
       "label": "ESG disclosure and accountability",
-      "checked_at": "2026-12-04T01:15:14Z",
-      "url": "https://api.crossref.org/works?query.title=sustainability+ESG+disclosure+reporting+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-04%2Cuntil-index-date%3A2026-12-04%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-04",
+      "checked_at": "2026-12-05T08:07:17Z",
+      "url": "https://api.crossref.org/works?query.title=sustainability+ESG+disclosure+reporting+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-05%2Cuntil-index-date%3A2026-12-05%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-05",
       "status": "ok",
       "discovered": 160,
       "accepted": 3,
       "rejected": {
-        "outside_topic": 145,
-        "unsupported_record_type": 3,
-        "missing_or_invalid_metadata": 3,
-        "update_notice": 1
+        "outside_topic": 126,
+        "unsupported_record_type": 7,
+        "missing_or_invalid_metadata": 4
       },
       "daily_limit": 3,
       "queries": [
         {
           "mode": "recent",
-          "url": "https://api.crossref.org/works?query.title=sustainability+ESG+disclosure+reporting+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-04%2Cuntil-index-date%3A2026-12-04%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-04",
+          "url": "https://api.crossref.org/works?query.title=sustainability+ESG+disclosure+reporting+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-05%2Cuntil-index-date%3A2026-12-05%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-05",
           "status": "ok",
-          "checked_at": "2026-12-04T01:15:14Z",
+          "checked_at": "2026-12-05T08:07:17Z",
           "returned": 80,
-          "response_sha256": "f5ba4eb8add6afb4ff8a8e509c739727bd0810cdef19dfb4ec8af66528d129ff",
-          "reported_total": 106135
+          "response_sha256": "385359ffb61cb69cc2dd48e4c8f836efe7bb9e1c13f850260731a73ad4035521",
+          "reported_total": 106247
         },
         {
           "mode": "historical",
-          "url": "https://api.crossref.org/works?query.title=sustainability+ESG+disclosure+reporting+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=published&offset=320&filter=from-pub-date%3A2020-01-01%2Cuntil-pub-date%3A2020-12-31",
+          "url": "https://api.crossref.org/works?query.title=sustainability+ESG+disclosure+reporting+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=published&offset=400&filter=from-pub-date%3A2020-01-01%2Cuntil-pub-date%3A2020-12-31",
           "status": "ok",
-          "checked_at": "2026-12-04T01:15:14Z",
+          "checked_at": "2026-12-05T08:07:17Z",
           "returned": 80,
-          "response_sha256": "4f6fdd28fc536aef52f59f1e8d30e19df6ca7ef178a665a4107cb1830458ab3a",
-          "reported_total": 21203,
+          "response_sha256": "2e2e4b3f65ff138735ac83a237482f3e7493e3b36408658a7780f74c7a04019e",
+          "reported_total": 21204,
           "position": {
             "year": 2020,
-            "offset": 320
+            "offset": 400
           }
         }
       ],
-      "last_successful_check": "2026-12-04T01:15:14Z",
-      "queued_by_daily_limit": 125,
+      "last_successful_check": "2026-12-05T08:07:17Z",
+      "queued_by_daily_limit": 140,
       "pending_limit": 120,
       "pending_count": 120,
-      "pending_overflow": 5
+      "pending_overflow": 20
     },
     {
       "id": "ai-agent-governance",
       "label": "AI governance and agent evaluation",
-      "checked_at": "2026-12-04T01:15:14Z",
-      "url": "https://api.crossref.org/works?query.title=artificial+intelligence+agent+governance+evaluation+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-04%2Cuntil-index-date%3A2026-12-04%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-04",
+      "checked_at": "2026-12-05T08:07:17Z",
+      "url": "https://api.crossref.org/works?query.title=artificial+intelligence+agent+governance+evaluation+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-05%2Cuntil-index-date%3A2026-12-05%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-05",
       "status": "ok",
       "discovered": 160,
       "accepted": 3,
       "rejected": {
-        "outside_topic": 122,
-        "unsupported_record_type": 20,
-        "update_notice": 2,
-        "missing_or_invalid_metadata": 15
+        "outside_topic": 128,
+        "unsupported_record_type": 6,
+        "missing_or_invalid_metadata": 22
       },
       "daily_limit": 3,
       "queries": [
         {
           "mode": "recent",
-          "url": "https://api.crossref.org/works?query.title=artificial+intelligence+agent+governance+evaluation+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-04%2Cuntil-index-date%3A2026-12-04%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-04",
+          "url": "https://api.crossref.org/works?query.title=artificial+intelligence+agent+governance+evaluation+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-05%2Cuntil-index-date%3A2026-12-05%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-05",
           "status": "ok",
-          "checked_at": "2026-12-04T01:15:14Z",
+          "checked_at": "2026-12-05T08:07:17Z",
           "returned": 80,
-          "response_sha256": "53073f2e61880067fa12eb3ab5bb57d15bd227fa0d94e47761620e26d00455b3",
-          "reported_total": 449262
+          "response_sha256": "b3b5bb81df26c13a3932bafac30cd492fabe2303cfe3db0ae3b77e466ee6ef31",
+          "reported_total": 450739
         },
         {
           "mode": "historical",
-          "url": "https://api.crossref.org/works?query.title=artificial+intelligence+agent+governance+evaluation+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=published&offset=320&filter=from-pub-date%3A2020-01-01%2Cuntil-pub-date%3A2020-12-31",
+          "url": "https://api.crossref.org/works?query.title=artificial+intelligence+agent+governance+evaluation+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=published&offset=400&filter=from-pub-date%3A2020-01-01%2Cuntil-pub-date%3A2020-12-31",
           "status": "ok",
-          "checked_at": "2026-12-04T01:15:14Z",
+          "checked_at": "2026-12-05T08:07:17Z",
           "returned": 80,
-          "response_sha256": "86467abee5c81a8fc7b002862f5c2dcf6c482a6cfecd7501aaffb4f1f8d99e8c",
+          "response_sha256": "29078a0e876a1939b73dc88c4bfb1739d4a095b3945618b0a67f283259017734",
           "reported_total": 139990,
           "position": {
             "year": 2020,
-            "offset": 320
+            "offset": 400
           }
         }
       ],
-      "last_successful_check": "2026-12-04T01:15:14Z",
-      "queued_by_daily_limit": 38,
+      "last_successful_check": "2026-12-05T08:07:17Z",
+      "queued_by_daily_limit": 39,
       "pending_limit": 120,
-      "pending_count": 38,
+      "pending_count": 39,
       "pending_overflow": 0
     },
     {
       "id": "legal-evidence-provenance",
       "label": "Legal evidence and provenance",
-      "checked_at": "2026-12-04T01:15:14Z",
-      "url": "https://api.crossref.org/works?query.title=legal+evidence+provenance+verification&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-04%2Cuntil-index-date%3A2026-12-04%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-04",
+      "checked_at": "2026-12-05T08:07:17Z",
+      "url": "https://api.crossref.org/works?query.title=legal+evidence+provenance+verification&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-05%2Cuntil-index-date%3A2026-12-05%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-05",
       "status": "ok",
       "discovered": 160,
       "accepted": 1,
       "rejected": {
-        "outside_topic": 118,
-        "update_notice": 3,
-        "unsupported_record_type": 5,
-        "missing_or_invalid_metadata": 33
+        "outside_topic": 120,
+        "unsupported_record_type": 3,
+        "missing_or_invalid_metadata": 36
       },
       "daily_limit": 3,
       "queries": [
         {
           "mode": "recent",
-          "url": "https://api.crossref.org/works?query.title=legal+evidence+provenance+verification&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-04%2Cuntil-index-date%3A2026-12-04%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-04",
+          "url": "https://api.crossref.org/works?query.title=legal+evidence+provenance+verification&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-05%2Cuntil-index-date%3A2026-12-05%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-05",
           "status": "ok",
-          "checked_at": "2026-12-04T01:15:14Z",
+          "checked_at": "2026-12-05T08:07:17Z",
           "returned": 80,
-          "response_sha256": "6739f8c93cf4eedef05d7f55bc9ee822b62d7e4fadc90c59e9bc5398063800cc",
-          "reported_total": 195590
+          "response_sha256": "9ae67056b35621503989a8eb604f05cd1b93d449b595ffd58362fdf827c3591c",
+          "reported_total": 196445
         },
         {
           "mode": "historical",
-          "url": "https://api.crossref.org/works?query.title=legal+evidence+provenance+verification&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=published&offset=320&filter=from-pub-date%3A2020-01-01%2Cuntil-pub-date%3A2020-12-31",
+          "url": "https://api.crossref.org/works?query.title=legal+evidence+provenance+verification&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=published&offset=400&filter=from-pub-date%3A2020-01-01%2Cuntil-pub-date%3A2020-12-31",
           "status": "ok",
-          "checked_at": "2026-12-04T01:15:14Z",
+          "checked_at": "2026-12-05T08:07:17Z",
           "returned": 80,
-          "response_sha256": "8d9c6683de105d2018cddcc2a99c7f8a5b171d8ea020a17fe04e604576707248",
+          "response_sha256": "9b1a288c520496d8e3733a8d505dd3d47d25cddff650a17747a053aaaa8f6861",
           "reported_total": 66542,
           "position": {
             "year": 2020,
-            "offset": 320
+            "offset": 400
           }
         }
       ],
-      "last_successful_check": "2026-12-04T01:15:14Z",
+      "last_successful_check": "2026-12-05T08:07:17Z",
       "pending_limit": 120,
       "pending_count": 0,
       "pending_overflow": 0
@@ -145,7 +142,7 @@
       "id": "known-record-rechecks",
       "label": "Previously indexed records",
       "status": "ok",
-      "checked_at": "2026-12-04T01:15:14Z",
+      "checked_at": "2026-12-05T08:07:17Z",
       "discovered": 6,
       "accepted": 0,
       "failed_checks": 0,
@@ -155,19 +152,19 @@
   "coverage": {
     "sources": {
       "esg-disclosure": {
-        "year": 2020,
-        "offset": 400,
-        "last_advanced_at": "2026-12-04T01:15:14Z"
+        "year": 2019,
+        "offset": 0,
+        "last_advanced_at": "2026-12-05T08:07:17Z"
       },
       "ai-agent-governance": {
-        "year": 2020,
-        "offset": 400,
-        "last_advanced_at": "2026-12-04T01:15:14Z"
+        "year": 2019,
+        "offset": 0,
+        "last_advanced_at": "2026-12-05T08:07:17Z"
       },
       "legal-evidence-provenance": {
-        "year": 2020,
-        "offset": 400,
-        "last_advanced_at": "2026-12-04T01:15:14Z"
+        "year": 2019,
+        "offset": 0,
+        "last_advanced_at": "2026-12-05T08:07:17Z"
       }
     },
     "mode": "bounded_discovery",
@@ -181,223 +178,6 @@
     }
   },
   "pending": [
-    {
-      "id": "discovery-42258c85dfffa92cf5fd",
-      "title": "Corporate ESG reporting quantity, quality and performance: Where to now for environmental policy and practice?",
-      "type": "research",
-      "work_type": "journal-article",
-      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
-      "maturity": "Bibliographic record; content review pending",
-      "topics": [
-        "ESG disclosure and accountability"
-      ],
-      "authors": [
-        "Susanne Arvidsson",
-        "John Dumay"
-      ],
-      "publisher": "Wiley",
-      "venue": "Business Strategy and the Environment",
-      "year": 2021,
-      "publication_date": "2021-11-24",
-      "publication_date_precision": "day",
-      "publication_date_source": "issued",
-      "doi": "10.1002/bse.2937",
-      "origin": "crossref",
-      "review_status": "metadata_only",
-      "discovery_source_id": "esg-disclosure",
-      "added_at": "2026-11-04T06:44:21Z",
-      "last_metadata_check": "2026-11-26T08:11:11Z",
-      "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
-      "relevance": {
-        "basis": "Title and publisher-supplied subject terms",
-        "matched_groups": [
-          [
-            "esg",
-            "environmental"
-          ],
-          [
-            "reporting"
-          ]
-        ],
-        "source_id": "esg-disclosure"
-      },
-      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
-      "links": [
-        {
-          "label": "Open publication via DOI",
-          "url": "https://doi.org/10.1002/bse.2937",
-          "kind": "publication"
-        },
-        {
-          "label": "Inspect registry metadata",
-          "url": "https://api.crossref.org/works/10.1002%2Fbse.2937",
-          "kind": "source"
-        }
-      ],
-      "verification": {
-        "checked_at": "2026-11-26T08:11:11Z",
-        "source_url": "https://api.crossref.org/works/10.1002%2Fbse.2937",
-        "revision": null,
-        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
-      },
-      "citation": {
-        "available": true,
-        "format": "text",
-        "url": "https://doi.org/10.1002/bse.2937",
-        "text": "Susanne Arvidsson; John Dumay (2021). Corporate ESG reporting quantity, quality and performance: Where to now for environmental policy and practice?. Business Strategy and the Environment. https://doi.org/10.1002/bse.2937",
-        "doi": "10.1002/bse.2937"
-      },
-      "rights": {
-        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
-      },
-      "related_item_ids": [],
-      "metadata_sha256": "2c152809f4e9f20bad08884169f058204d8fc8b589dc13ea328fbd85341ac255",
-      "discovered_at": "2026-11-04T06:44:21Z"
-    },
-    {
-      "id": "discovery-8aa46a6a1daa9295ff53",
-      "title": "Can ESG Performance Mitigate Information Asymmetry? Moderating Effect of Assurance Services",
-      "type": "research",
-      "work_type": "journal-article",
-      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
-      "maturity": "Bibliographic record; content review pending",
-      "topics": [
-        "ESG disclosure and accountability"
-      ],
-      "authors": [
-        "Jin Wook Kim",
-        "Cheong Kyu Park"
-      ],
-      "publisher": "Informa UK Limited",
-      "venue": "Applied Economics",
-      "year": 2022,
-      "publication_date": "2022-08-15",
-      "publication_date_precision": "day",
-      "publication_date_source": "issued",
-      "doi": "10.1080/00036846.2022.2107991",
-      "origin": "crossref",
-      "review_status": "metadata_only",
-      "discovery_source_id": "esg-disclosure",
-      "added_at": "2026-11-04T06:44:21Z",
-      "last_metadata_check": "2026-11-04T06:44:21Z",
-      "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
-      "relevance": {
-        "basis": "Title and publisher-supplied subject terms",
-        "matched_groups": [
-          [
-            "esg"
-          ],
-          [
-            "assurance"
-          ]
-        ],
-        "source_id": "esg-disclosure"
-      },
-      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
-      "links": [
-        {
-          "label": "Open publication via DOI",
-          "url": "https://doi.org/10.1080/00036846.2022.2107991",
-          "kind": "publication"
-        },
-        {
-          "label": "Inspect registry metadata",
-          "url": "https://api.crossref.org/works/10.1080%2F00036846.2022.2107991",
-          "kind": "source"
-        }
-      ],
-      "verification": {
-        "checked_at": "2026-11-04T06:44:21Z",
-        "source_url": "https://api.crossref.org/works/10.1080%2F00036846.2022.2107991",
-        "revision": null,
-        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
-      },
-      "citation": {
-        "available": true,
-        "format": "text",
-        "url": "https://doi.org/10.1080/00036846.2022.2107991",
-        "text": "Jin Wook Kim; Cheong Kyu Park (2022). Can ESG Performance Mitigate Information Asymmetry? Moderating Effect of Assurance Services. Applied Economics. https://doi.org/10.1080/00036846.2022.2107991",
-        "doi": "10.1080/00036846.2022.2107991"
-      },
-      "rights": {
-        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
-      },
-      "related_item_ids": [],
-      "metadata_sha256": "d3b9bae1c170738ff4872ef2313713602ec97d8ed94d8d9ab58f8f15e250d88c",
-      "discovered_at": "2026-11-04T06:44:21Z"
-    },
-    {
-      "id": "discovery-97cff02d093a3922f9d2",
-      "title": "Stock market reactions to adverse ESG disclosure via media channels",
-      "type": "research",
-      "work_type": "journal-article",
-      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
-      "maturity": "Bibliographic record; content review pending",
-      "topics": [
-        "ESG disclosure and accountability"
-      ],
-      "authors": [
-        "Jin Boon Wong",
-        "Qin Zhang"
-      ],
-      "publisher": "Elsevier BV",
-      "venue": "The British Accounting Review",
-      "year": 2022,
-      "publication_date": "2022-01",
-      "publication_date_precision": "month",
-      "publication_date_source": "issued",
-      "doi": "10.1016/j.bar.2021.101045",
-      "origin": "crossref",
-      "review_status": "metadata_only",
-      "discovery_source_id": "esg-disclosure",
-      "added_at": "2026-11-04T06:44:21Z",
-      "last_metadata_check": "2026-11-04T06:44:21Z",
-      "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
-      "relevance": {
-        "basis": "Title and publisher-supplied subject terms",
-        "matched_groups": [
-          [
-            "esg"
-          ],
-          [
-            "disclosure"
-          ]
-        ],
-        "source_id": "esg-disclosure"
-      },
-      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
-      "links": [
-        {
-          "label": "Open publication via DOI",
-          "url": "https://doi.org/10.1016/j.bar.2021.101045",
-          "kind": "publication"
-        },
-        {
-          "label": "Inspect registry metadata",
-          "url": "https://api.crossref.org/works/10.1016%2Fj.bar.2021.101045",
-          "kind": "source"
-        }
-      ],
-      "verification": {
-        "checked_at": "2026-11-04T06:44:21Z",
-        "source_url": "https://api.crossref.org/works/10.1016%2Fj.bar.2021.101045",
-        "revision": null,
-        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
-      },
-      "citation": {
-        "available": true,
-        "format": "text",
-        "url": "https://doi.org/10.1016/j.bar.2021.101045",
-        "text": "Jin Boon Wong; Qin Zhang (2022). Stock market reactions to adverse ESG disclosure via media channels. The British Accounting Review. https://doi.org/10.1016/j.bar.2021.101045",
-        "doi": "10.1016/j.bar.2021.101045"
-      },
-      "rights": {
-        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
-      },
-      "related_item_ids": [],
-      "metadata_sha256": "05bebc7e68d0c35b74962fac9f3a2c8eb5c3fb87d3ec6f78a31f0a64c1e8d5ea",
-      "discovered_at": "2026-11-04T06:44:21Z"
-    },
     {
       "id": "discovery-e4c42fa7a1c4deb012a6",
       "title": "Empirical analysis of the effect of the joint provision of audit and sustainability assurance services on assurance quality",
@@ -6559,77 +6339,6 @@
       "discovered_at": "2026-11-22T07:08:43Z"
     },
     {
-      "id": "discovery-0fe85d7ddd2a5339524e",
-      "title": "Verifiable Journalism in the Generative AI Era<br>—A Provenance-by-Design Architecture for News Authenticity, AI Disclosure, and Editorial Accountability",
-      "type": "research",
-      "work_type": "journal-article",
-      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
-      "maturity": "Bibliographic record; content review pending",
-      "topics": [
-        "AI governance and agent evaluation"
-      ],
-      "authors": [
-        "ASM Johirul Islam"
-      ],
-      "publisher": "Scientific Research Publishing, Inc.",
-      "venue": "Open Journal of Social Sciences",
-      "year": 2026,
-      "publication_date": "2026",
-      "publication_date_precision": "year",
-      "publication_date_source": "issued",
-      "doi": "10.4236/jss.2026.1411020",
-      "origin": "crossref",
-      "review_status": "metadata_only",
-      "discovery_source_id": "ai-agent-governance",
-      "added_at": "2026-11-23T07:55:00Z",
-      "last_metadata_check": "2026-11-23T07:55:00Z",
-      "use_for": "Locate and assess this publication for ai governance and agent evaluation. The relevance match is available in the exported record.",
-      "relevance": {
-        "basis": "Title and publisher-supplied subject terms",
-        "matched_groups": [
-          [
-            "ai"
-          ],
-          [
-            "accountability"
-          ]
-        ],
-        "source_id": "ai-agent-governance"
-      },
-      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
-      "links": [
-        {
-          "label": "Open publication via DOI",
-          "url": "https://doi.org/10.4236/jss.2026.1411020",
-          "kind": "publication"
-        },
-        {
-          "label": "Inspect registry metadata",
-          "url": "https://api.crossref.org/works/10.4236%2Fjss.2026.1411020",
-          "kind": "source"
-        }
-      ],
-      "verification": {
-        "checked_at": "2026-11-23T07:55:00Z",
-        "source_url": "https://api.crossref.org/works/10.4236%2Fjss.2026.1411020",
-        "revision": null,
-        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
-      },
-      "citation": {
-        "available": true,
-        "format": "text",
-        "url": "https://doi.org/10.4236/jss.2026.1411020",
-        "text": "ASM Johirul Islam (2026). Verifiable Journalism in the Generative AI Era<br>—A Provenance-by-Design Architecture for News Authenticity, AI Disclosure, and Editorial Accountability. Open Journal of Social Sciences. https://doi.org/10.4236/jss.2026.1411020",
-        "doi": "10.4236/jss.2026.1411020"
-      },
-      "rights": {
-        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
-      },
-      "related_item_ids": [],
-      "metadata_sha256": "1736511fd9d122284b048f067726f8155f26e5df371a368da391395261ecbefc",
-      "discovered_at": "2026-11-23T07:55:00Z"
-    },
-    {
       "id": "discovery-4829f6f487946a6ccbb8",
       "title": "Development of AI-Based Water Pipe Aging Condition Evaluation Algorithm",
       "type": "research",
@@ -6774,148 +6483,6 @@
       },
       "related_item_ids": [],
       "metadata_sha256": "40019223e0a1afe036c1ab87a6eab9bd9f7c22359a585a03c6c8a89a4389045d",
-      "discovered_at": "2026-11-23T07:55:00Z"
-    },
-    {
-      "id": "discovery-a9fd963af675e592f091",
-      "title": "Research on Collaborative Governance Optimization of the AI-Enabled “Time Bank” Mutual-Aid Elderly Care Model",
-      "type": "research",
-      "work_type": "journal-article",
-      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
-      "maturity": "Bibliographic record; content review pending",
-      "topics": [
-        "AI governance and agent evaluation"
-      ],
-      "authors": [
-        "修华 潘"
-      ],
-      "publisher": "Hans Publishers",
-      "venue": "Aging Research",
-      "year": 2026,
-      "publication_date": "2026",
-      "publication_date_precision": "year",
-      "publication_date_source": "issued",
-      "doi": "10.12677/ar.2026.1311851",
-      "origin": "crossref",
-      "review_status": "metadata_only",
-      "discovery_source_id": "ai-agent-governance",
-      "added_at": "2026-11-23T07:55:00Z",
-      "last_metadata_check": "2026-11-23T07:55:00Z",
-      "use_for": "Locate and assess this publication for ai governance and agent evaluation. The relevance match is available in the exported record.",
-      "relevance": {
-        "basis": "Title and publisher-supplied subject terms",
-        "matched_groups": [
-          [
-            "ai"
-          ],
-          [
-            "governance"
-          ]
-        ],
-        "source_id": "ai-agent-governance"
-      },
-      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
-      "links": [
-        {
-          "label": "Open publication via DOI",
-          "url": "https://doi.org/10.12677/ar.2026.1311851",
-          "kind": "publication"
-        },
-        {
-          "label": "Inspect registry metadata",
-          "url": "https://api.crossref.org/works/10.12677%2Far.2026.1311851",
-          "kind": "source"
-        }
-      ],
-      "verification": {
-        "checked_at": "2026-11-23T07:55:00Z",
-        "source_url": "https://api.crossref.org/works/10.12677%2Far.2026.1311851",
-        "revision": null,
-        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
-      },
-      "citation": {
-        "available": true,
-        "format": "text",
-        "url": "https://doi.org/10.12677/ar.2026.1311851",
-        "text": "修华 潘 (2026). Research on Collaborative Governance Optimization of the AI-Enabled “Time Bank” Mutual-Aid Elderly Care Model. Aging Research. https://doi.org/10.12677/ar.2026.1311851",
-        "doi": "10.12677/ar.2026.1311851"
-      },
-      "rights": {
-        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
-      },
-      "related_item_ids": [],
-      "metadata_sha256": "7d562aa3f75cb1e02a6e6a3a2e9114f1bfce12ae2d57e9189342290cfe6570c0",
-      "discovered_at": "2026-11-23T07:55:00Z"
-    },
-    {
-      "id": "discovery-eeeb34fd92df4ea3ebfa",
-      "title": "Algorithmic Environmental Governance: Legitimacy Construction in AI‐Driven Sustainability",
-      "type": "research",
-      "work_type": "journal-article",
-      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
-      "maturity": "Bibliographic record; content review pending",
-      "topics": [
-        "AI governance and agent evaluation"
-      ],
-      "authors": [
-        "Kyle Nash"
-      ],
-      "publisher": "Wiley",
-      "venue": "Business Strategy and the Environment",
-      "year": 2026,
-      "publication_date": "2026-11-22",
-      "publication_date_precision": "day",
-      "publication_date_source": "issued",
-      "doi": "10.1002/bse.71926",
-      "origin": "crossref",
-      "review_status": "metadata_only",
-      "discovery_source_id": "ai-agent-governance",
-      "added_at": "2026-11-23T07:55:00Z",
-      "last_metadata_check": "2026-11-23T07:55:00Z",
-      "use_for": "Locate and assess this publication for ai governance and agent evaluation. The relevance match is available in the exported record.",
-      "relevance": {
-        "basis": "Title and publisher-supplied subject terms",
-        "matched_groups": [
-          [
-            "ai"
-          ],
-          [
-            "governance"
-          ]
-        ],
-        "source_id": "ai-agent-governance"
-      },
-      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
-      "links": [
-        {
-          "label": "Open publication via DOI",
-          "url": "https://doi.org/10.1002/bse.71926",
-          "kind": "publication"
-        },
-        {
-          "label": "Inspect registry metadata",
-          "url": "https://api.crossref.org/works/10.1002%2Fbse.71926",
-          "kind": "source"
-        }
-      ],
-      "verification": {
-        "checked_at": "2026-11-23T07:55:00Z",
-        "source_url": "https://api.crossref.org/works/10.1002%2Fbse.71926",
-        "revision": null,
-        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
-      },
-      "citation": {
-        "available": true,
-        "format": "text",
-        "url": "https://doi.org/10.1002/bse.71926",
-        "text": "Kyle Nash (2026). Algorithmic Environmental Governance: Legitimacy Construction in AI‐Driven Sustainability. Business Strategy and the Environment. https://doi.org/10.1002/bse.71926",
-        "doi": "10.1002/bse.71926"
-      },
-      "rights": {
-        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
-      },
-      "related_item_ids": [],
-      "metadata_sha256": "0838aaaf722d3dcf547d4f91b78f9a0132ec2bacb11205ed0b06ad78068f35bd",
       "discovered_at": "2026-11-23T07:55:00Z"
     },
     {
@@ -11830,6 +11397,512 @@
       "related_item_ids": [],
       "metadata_sha256": "ebf96077f04ee3b844f1efb9c893ddc319b77b5b04c95b2d80154e8c599d92d7",
       "discovered_at": "2026-12-04T01:15:14Z"
+    },
+    {
+      "id": "discovery-04293edbcf175e42eea3",
+      "title": "Understanding the Sustainability Reporting Landscape and Research Opportunities in Accounting",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "ESG disclosure and accountability"
+      ],
+      "authors": [
+        "Patricia M. Dechow"
+      ],
+      "publisher": "American Accounting Association",
+      "venue": "The Accounting Review",
+      "year": 2023,
+      "publication_date": "2023-08-31",
+      "publication_date_precision": "day",
+      "publication_date_source": "issued",
+      "doi": "10.2308/tar-2023-0145",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "esg-disclosure",
+      "added_at": "2026-12-05T08:07:17Z",
+      "last_metadata_check": "2026-12-05T08:07:17Z",
+      "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "sustainability"
+          ],
+          [
+            "reporting"
+          ]
+        ],
+        "source_id": "esg-disclosure"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.2308/tar-2023-0145",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.2308%2Ftar-2023-0145",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-12-05T08:07:17Z",
+        "source_url": "https://api.crossref.org/works/10.2308%2Ftar-2023-0145",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.2308/tar-2023-0145",
+        "text": "Patricia M. Dechow (2023). Understanding the Sustainability Reporting Landscape and Research Opportunities in Accounting. The Accounting Review. https://doi.org/10.2308/tar-2023-0145",
+        "doi": "10.2308/tar-2023-0145"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "509a9f3341a7370880afad784c5f4eabf5b51b93e93cefd95570bfb5926c6828",
+      "discovered_at": "2026-12-05T08:07:17Z"
+    },
+    {
+      "id": "discovery-19a594f727630adb0e97",
+      "title": "Ta’lim boshqaruv tizimlarida muloqot samaradorligini baholash uchun ko‘p- agentli va mustahkamlovchi o‘rganishga asoslangan adaptiv model",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "AI governance and agent evaluation"
+      ],
+      "authors": [
+        "Hamza Ilxomovich Eshankulov",
+        "Sevinch Oybek qizi Abduvoxidova"
+      ],
+      "publisher": "Namangan State Technical University",
+      "venue": "Mexanika va texnologiya ilmiy jurnali",
+      "year": 2026,
+      "publication_date": "2026-06-20",
+      "publication_date_precision": "day",
+      "publication_date_source": "issued",
+      "doi": "10.65322/mt.7m12026.56",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "ai-agent-governance",
+      "added_at": "2026-12-05T08:07:17Z",
+      "last_metadata_check": "2026-12-05T08:07:17Z",
+      "use_for": "Locate and assess this publication for ai governance and agent evaluation. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "multi agent"
+          ],
+          [
+            "evaluating"
+          ]
+        ],
+        "source_id": "ai-agent-governance"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.65322/mt.7m12026.56",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.65322%2Fmt.7m12026.56",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-12-05T08:07:17Z",
+        "source_url": "https://api.crossref.org/works/10.65322%2Fmt.7m12026.56",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.65322/mt.7m12026.56",
+        "text": "Hamza Ilxomovich Eshankulov; Sevinch Oybek qizi Abduvoxidova (2026). Ta’lim boshqaruv tizimlarida muloqot samaradorligini baholash uchun ko‘p- agentli va mustahkamlovchi o‘rganishga asoslangan adaptiv model. Mexanika va texnologiya ilmiy jurnali. https://doi.org/10.65322/mt.7m12026.56",
+        "doi": "10.65322/mt.7m12026.56"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "69cf533c862e171ea7a4ff7b94ed805bb5cb1d0358b35b37e2625e8673e5817c",
+      "discovered_at": "2026-12-05T08:07:17Z"
+    },
+    {
+      "id": "discovery-1c6f07fe44e1e9d576d5",
+      "title": "GRI-Based ESG Disclosure and Stock Return Volatility: Evidence from Vietnam's Manufacturing Sector",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "ESG disclosure and accountability"
+      ],
+      "authors": [
+        "Hoang Thi Du",
+        "Nguyen Xuan Tho"
+      ],
+      "publisher": "Asian Online Journal Publishing Group",
+      "venue": "Indonesian Journal of Sustainability Accounting and Management",
+      "year": 2026,
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_date_source": "issued",
+      "doi": "10.20448/ijsam.v10i2.9861",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "esg-disclosure",
+      "added_at": "2026-12-05T08:07:17Z",
+      "last_metadata_check": "2026-12-05T08:07:17Z",
+      "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "esg"
+          ],
+          [
+            "disclosure"
+          ]
+        ],
+        "source_id": "esg-disclosure"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.20448/ijsam.v10i2.9861",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.20448%2Fijsam.v10i2.9861",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-12-05T08:07:17Z",
+        "source_url": "https://api.crossref.org/works/10.20448%2Fijsam.v10i2.9861",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.20448/ijsam.v10i2.9861",
+        "text": "Hoang Thi Du; Nguyen Xuan Tho (2026). GRI-Based ESG Disclosure and Stock Return Volatility: Evidence from Vietnam's Manufacturing Sector. Indonesian Journal of Sustainability Accounting and Management. https://doi.org/10.20448/ijsam.v10i2.9861",
+        "doi": "10.20448/ijsam.v10i2.9861"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "f03e6c6b789959bf7a9aeec462ea1234054d5b9938e30bc89c842fc0e47a04b4",
+      "discovered_at": "2026-12-05T08:07:17Z"
+    },
+    {
+      "id": "discovery-2365185aea6df286ea49",
+      "title": "The Environmental Sustainability Reporting Among Malaysia Best-Governed Companies",
+      "type": "research",
+      "work_type": "proceedings-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "ESG disclosure and accountability"
+      ],
+      "authors": [
+        "Bakhtiar Alrazi"
+      ],
+      "publisher": "European Publisher",
+      "venue": "European Proceedings of Social and Behavioural Sciences",
+      "year": 2020,
+      "publication_date": "2020-12-28",
+      "publication_date_precision": "day",
+      "publication_date_source": "issued",
+      "doi": "10.15405/epsbs.2020.12.05.29",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "esg-disclosure",
+      "added_at": "2026-12-05T08:07:17Z",
+      "last_metadata_check": "2026-12-05T08:07:17Z",
+      "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "sustainability",
+            "environmental"
+          ],
+          [
+            "reporting"
+          ]
+        ],
+        "source_id": "esg-disclosure"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.15405/epsbs.2020.12.05.29",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.15405%2Fepsbs.2020.12.05.29",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-12-05T08:07:17Z",
+        "source_url": "https://api.crossref.org/works/10.15405%2Fepsbs.2020.12.05.29",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.15405/epsbs.2020.12.05.29",
+        "text": "Bakhtiar Alrazi (2020). The Environmental Sustainability Reporting Among Malaysia Best-Governed Companies. European Proceedings of Social and Behavioural Sciences. https://doi.org/10.15405/epsbs.2020.12.05.29",
+        "doi": "10.15405/epsbs.2020.12.05.29"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "04acd6bb66e7b27083c0accb64d828e6ed7985e5304709c38d3bba397eed9d13",
+      "discovered_at": "2026-12-05T08:07:17Z"
+    },
+    {
+      "id": "discovery-489b2ee2cafcebab69be",
+      "title": "Beyond Algorithmic Efficiency: Employee Acceptance and Responsible AI Governance in Performance Appraisal",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "AI governance and agent evaluation"
+      ],
+      "authors": [
+        "Sana Akram",
+        "Haixia Wang",
+        "Muqadass Bibi",
+        "Maria Zia",
+        "Muhammad Rehan"
+      ],
+      "publisher": "South Punjab Center for Research and Development (SPCRD)",
+      "venue": "Review of Economics and Development Studies",
+      "year": 2026,
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_date_source": "issued",
+      "doi": "10.47067/reads.v12i4.612",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "ai-agent-governance",
+      "added_at": "2026-12-05T08:07:17Z",
+      "last_metadata_check": "2026-12-05T08:07:17Z",
+      "use_for": "Locate and assess this publication for ai governance and agent evaluation. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "ai"
+          ],
+          [
+            "governance"
+          ]
+        ],
+        "source_id": "ai-agent-governance"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.47067/reads.v12i4.612",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.47067%2Freads.v12i4.612",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-12-05T08:07:17Z",
+        "source_url": "https://api.crossref.org/works/10.47067%2Freads.v12i4.612",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.47067/reads.v12i4.612",
+        "text": "Sana Akram; Haixia Wang; Muqadass Bibi; Maria Zia; Muhammad Rehan (2026). Beyond Algorithmic Efficiency: Employee Acceptance and Responsible AI Governance in Performance Appraisal. Review of Economics and Development Studies. https://doi.org/10.47067/reads.v12i4.612",
+        "doi": "10.47067/reads.v12i4.612"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "123e58c01cc9c134e3960afef6fe1cafdbd05f441e3b3387aae07397a817a252",
+      "discovered_at": "2026-12-05T08:07:17Z"
+    },
+    {
+      "id": "discovery-9c52e7d2e27ae5ee510f",
+      "title": "An Evaluation of AI‐Generated Clinical Notes in the OpenNotes Era: A Thematic Analysis of Clinician Discourse",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "AI governance and agent evaluation"
+      ],
+      "authors": [
+        "Samuel Atiku",
+        "Olufisayo Olakotan"
+      ],
+      "publisher": "Wiley",
+      "venue": "Journal of Evaluation in Clinical Practice",
+      "year": 2026,
+      "publication_date": "2026-06-30",
+      "publication_date_precision": "day",
+      "publication_date_source": "issued",
+      "doi": "10.1111/jep.70516",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "ai-agent-governance",
+      "added_at": "2026-12-05T08:07:17Z",
+      "last_metadata_check": "2026-12-05T08:07:17Z",
+      "use_for": "Locate and assess this publication for ai governance and agent evaluation. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "ai"
+          ],
+          [
+            "evaluation"
+          ]
+        ],
+        "source_id": "ai-agent-governance"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.1111/jep.70516",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.1111%2Fjep.70516",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-12-05T08:07:17Z",
+        "source_url": "https://api.crossref.org/works/10.1111%2Fjep.70516",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.1111/jep.70516",
+        "text": "Samuel Atiku; Olufisayo Olakotan (2026). An Evaluation of AI‐Generated Clinical Notes in the OpenNotes Era: A Thematic Analysis of Clinician Discourse. Journal of Evaluation in Clinical Practice. https://doi.org/10.1111/jep.70516",
+        "doi": "10.1111/jep.70516"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "9115449d1acfd87963bd74cbc3cd83c1bdba1dbe74a0fa8375e08bc13442b867",
+      "discovered_at": "2026-12-05T08:07:17Z"
+    },
+    {
+      "id": "discovery-b54e8ec14108f18feb82",
+      "title": "RESPONSIBLE GOVERNANCE OF GENERATIVE ARTIFICIAL INTELLIGENCE IN UNIVERSITY RESEARCH: A QUALITATIVE STUDY FROM AIOU",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "AI governance and agent evaluation"
+      ],
+      "authors": [
+        "Dr. Munazza Ambreen",
+        "Mohsin Abid"
+      ],
+      "publisher": "Ali Institute of Research & Skills Development",
+      "venue": "JOURNAL OF SOCIAL RESEARCH DEVELOPMENT",
+      "year": 2026,
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_date_source": "issued",
+      "doi": "10.59075/jsrd.v7i10.705",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "ai-agent-governance",
+      "added_at": "2026-12-05T08:07:17Z",
+      "last_metadata_check": "2026-12-05T08:07:17Z",
+      "use_for": "Locate and assess this publication for ai governance and agent evaluation. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "artificial intelligence"
+          ],
+          [
+            "governance"
+          ]
+        ],
+        "source_id": "ai-agent-governance"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.59075/jsrd.v7i10.705",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.59075%2Fjsrd.v7i10.705",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-12-05T08:07:17Z",
+        "source_url": "https://api.crossref.org/works/10.59075%2Fjsrd.v7i10.705",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.59075/jsrd.v7i10.705",
+        "text": "Dr. Munazza Ambreen; Mohsin Abid (2026). RESPONSIBLE GOVERNANCE OF GENERATIVE ARTIFICIAL INTELLIGENCE IN UNIVERSITY RESEARCH: A QUALITATIVE STUDY FROM AIOU. JOURNAL OF SOCIAL RESEARCH DEVELOPMENT. https://doi.org/10.59075/jsrd.v7i10.705",
+        "doi": "10.59075/jsrd.v7i10.705"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "bb227e23d32bcce92b9b31c180b191c82accd73bd80a869621e1cf36ef839d47",
+      "discovered_at": "2026-12-05T08:07:17Z"
     }
   ],
   "superseded_records": [
@@ -11993,6 +12066,509 @@
   ],
   "items": [
     {
+      "id": "discovery-eeeb34fd92df4ea3ebfa",
+      "title": "Algorithmic Environmental Governance: Legitimacy Construction in AI‐Driven Sustainability",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "AI governance and agent evaluation"
+      ],
+      "authors": [
+        "Kyle Nash"
+      ],
+      "publisher": "Wiley",
+      "venue": "Business Strategy and the Environment",
+      "year": 2026,
+      "publication_date": "2026-11-22",
+      "publication_date_precision": "day",
+      "publication_date_source": "issued",
+      "doi": "10.1002/bse.71926",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "ai-agent-governance",
+      "added_at": "2026-12-05T08:07:17Z",
+      "last_metadata_check": "2026-11-23T07:55:00Z",
+      "use_for": "Locate and assess this publication for ai governance and agent evaluation. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "ai"
+          ],
+          [
+            "governance"
+          ]
+        ],
+        "source_id": "ai-agent-governance"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.1002/bse.71926",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.1002%2Fbse.71926",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-11-23T07:55:00Z",
+        "source_url": "https://api.crossref.org/works/10.1002%2Fbse.71926",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.1002/bse.71926",
+        "text": "Kyle Nash (2026). Algorithmic Environmental Governance: Legitimacy Construction in AI‐Driven Sustainability. Business Strategy and the Environment. https://doi.org/10.1002/bse.71926",
+        "doi": "10.1002/bse.71926"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "0838aaaf722d3dcf547d4f91b78f9a0132ec2bacb11205ed0b06ad78068f35bd",
+      "discovered_at": "2026-11-23T07:55:00Z"
+    },
+    {
+      "id": "discovery-a9fd963af675e592f091",
+      "title": "Research on Collaborative Governance Optimization of the AI-Enabled “Time Bank” Mutual-Aid Elderly Care Model",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "AI governance and agent evaluation"
+      ],
+      "authors": [
+        "修华 潘"
+      ],
+      "publisher": "Hans Publishers",
+      "venue": "Aging Research",
+      "year": 2026,
+      "publication_date": "2026",
+      "publication_date_precision": "year",
+      "publication_date_source": "issued",
+      "doi": "10.12677/ar.2026.1311851",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "ai-agent-governance",
+      "added_at": "2026-12-05T08:07:17Z",
+      "last_metadata_check": "2026-11-23T07:55:00Z",
+      "use_for": "Locate and assess this publication for ai governance and agent evaluation. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "ai"
+          ],
+          [
+            "governance"
+          ]
+        ],
+        "source_id": "ai-agent-governance"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.12677/ar.2026.1311851",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.12677%2Far.2026.1311851",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-11-23T07:55:00Z",
+        "source_url": "https://api.crossref.org/works/10.12677%2Far.2026.1311851",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.12677/ar.2026.1311851",
+        "text": "修华 潘 (2026). Research on Collaborative Governance Optimization of the AI-Enabled “Time Bank” Mutual-Aid Elderly Care Model. Aging Research. https://doi.org/10.12677/ar.2026.1311851",
+        "doi": "10.12677/ar.2026.1311851"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "7d562aa3f75cb1e02a6e6a3a2e9114f1bfce12ae2d57e9189342290cfe6570c0",
+      "discovered_at": "2026-11-23T07:55:00Z"
+    },
+    {
+      "id": "discovery-97cff02d093a3922f9d2",
+      "title": "Stock market reactions to adverse ESG disclosure via media channels",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "ESG disclosure and accountability"
+      ],
+      "authors": [
+        "Jin Boon Wong",
+        "Qin Zhang"
+      ],
+      "publisher": "Elsevier BV",
+      "venue": "The British Accounting Review",
+      "year": 2022,
+      "publication_date": "2022-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "issued",
+      "doi": "10.1016/j.bar.2021.101045",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "esg-disclosure",
+      "added_at": "2026-12-05T08:07:17Z",
+      "last_metadata_check": "2026-11-04T06:44:21Z",
+      "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "esg"
+          ],
+          [
+            "disclosure"
+          ]
+        ],
+        "source_id": "esg-disclosure"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.1016/j.bar.2021.101045",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.1016%2Fj.bar.2021.101045",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-11-04T06:44:21Z",
+        "source_url": "https://api.crossref.org/works/10.1016%2Fj.bar.2021.101045",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.1016/j.bar.2021.101045",
+        "text": "Jin Boon Wong; Qin Zhang (2022). Stock market reactions to adverse ESG disclosure via media channels. The British Accounting Review. https://doi.org/10.1016/j.bar.2021.101045",
+        "doi": "10.1016/j.bar.2021.101045"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "05bebc7e68d0c35b74962fac9f3a2c8eb5c3fb87d3ec6f78a31f0a64c1e8d5ea",
+      "discovered_at": "2026-11-04T06:44:21Z"
+    },
+    {
+      "id": "discovery-8aa46a6a1daa9295ff53",
+      "title": "Can ESG Performance Mitigate Information Asymmetry? Moderating Effect of Assurance Services",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "ESG disclosure and accountability"
+      ],
+      "authors": [
+        "Jin Wook Kim",
+        "Cheong Kyu Park"
+      ],
+      "publisher": "Informa UK Limited",
+      "venue": "Applied Economics",
+      "year": 2022,
+      "publication_date": "2022-08-15",
+      "publication_date_precision": "day",
+      "publication_date_source": "issued",
+      "doi": "10.1080/00036846.2022.2107991",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "esg-disclosure",
+      "added_at": "2026-12-05T08:07:17Z",
+      "last_metadata_check": "2026-11-04T06:44:21Z",
+      "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "esg"
+          ],
+          [
+            "assurance"
+          ]
+        ],
+        "source_id": "esg-disclosure"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.1080/00036846.2022.2107991",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.1080%2F00036846.2022.2107991",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-11-04T06:44:21Z",
+        "source_url": "https://api.crossref.org/works/10.1080%2F00036846.2022.2107991",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.1080/00036846.2022.2107991",
+        "text": "Jin Wook Kim; Cheong Kyu Park (2022). Can ESG Performance Mitigate Information Asymmetry? Moderating Effect of Assurance Services. Applied Economics. https://doi.org/10.1080/00036846.2022.2107991",
+        "doi": "10.1080/00036846.2022.2107991"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "d3b9bae1c170738ff4872ef2313713602ec97d8ed94d8d9ab58f8f15e250d88c",
+      "discovered_at": "2026-11-04T06:44:21Z"
+    },
+    {
+      "id": "discovery-42258c85dfffa92cf5fd",
+      "title": "Corporate ESG reporting quantity, quality and performance: Where to now for environmental policy and practice?",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "ESG disclosure and accountability"
+      ],
+      "authors": [
+        "Susanne Arvidsson",
+        "John Dumay"
+      ],
+      "publisher": "Wiley",
+      "venue": "Business Strategy and the Environment",
+      "year": 2021,
+      "publication_date": "2021-11-24",
+      "publication_date_precision": "day",
+      "publication_date_source": "issued",
+      "doi": "10.1002/bse.2937",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "esg-disclosure",
+      "added_at": "2026-12-05T08:07:17Z",
+      "last_metadata_check": "2026-11-26T08:11:11Z",
+      "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "esg",
+            "environmental"
+          ],
+          [
+            "reporting"
+          ]
+        ],
+        "source_id": "esg-disclosure"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.1002/bse.2937",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.1002%2Fbse.2937",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-11-26T08:11:11Z",
+        "source_url": "https://api.crossref.org/works/10.1002%2Fbse.2937",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.1002/bse.2937",
+        "text": "Susanne Arvidsson; John Dumay (2021). Corporate ESG reporting quantity, quality and performance: Where to now for environmental policy and practice?. Business Strategy and the Environment. https://doi.org/10.1002/bse.2937",
+        "doi": "10.1002/bse.2937"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "2c152809f4e9f20bad08884169f058204d8fc8b589dc13ea328fbd85341ac255",
+      "discovered_at": "2026-11-04T06:44:21Z"
+    },
+    {
+      "id": "discovery-16a520d2fb05f0958d68",
+      "title": "HONEY TRACEABILITY IN THE EUROPEAN UNION: BRIDGING TECHNOLOGICAL CAPABILITY, LEGAL ENFORCEABILITY, AND INSTITUTIONAL IMPLEMENTATION IN DOMESTIC AND IMPORTED SUPPLY CHAINS",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "Legal evidence and provenance"
+      ],
+      "authors": [
+        "Andreas Thrasyvoulou",
+        "Vasilios Liolios",
+        "Georgios Goras"
+      ],
+      "publisher": "Elsevier BV",
+      "venue": "Trends in Food Science & Technology",
+      "year": 2026,
+      "publication_date": "2026-12",
+      "publication_date_precision": "month",
+      "publication_date_source": "issued",
+      "doi": "10.1016/j.tifs.2026.106290",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "legal-evidence-provenance",
+      "added_at": "2026-12-05T08:07:17Z",
+      "last_metadata_check": "2026-12-05T08:07:17Z",
+      "use_for": "Locate and assess this publication for legal evidence and provenance. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "traceability"
+          ],
+          [
+            "legal"
+          ]
+        ],
+        "source_id": "legal-evidence-provenance"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.1016/j.tifs.2026.106290",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.1016%2Fj.tifs.2026.106290",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-12-05T08:07:17Z",
+        "source_url": "https://api.crossref.org/works/10.1016%2Fj.tifs.2026.106290",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.1016/j.tifs.2026.106290",
+        "text": "Andreas Thrasyvoulou; Vasilios Liolios; Georgios Goras (2026). HONEY TRACEABILITY IN THE EUROPEAN UNION: BRIDGING TECHNOLOGICAL CAPABILITY, LEGAL ENFORCEABILITY, AND INSTITUTIONAL IMPLEMENTATION IN DOMESTIC AND IMPORTED SUPPLY CHAINS. Trends in Food Science & Technology. https://doi.org/10.1016/j.tifs.2026.106290",
+        "doi": "10.1016/j.tifs.2026.106290"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "95e6971827b79c9c8fd7ea2d74c1a6657792d8c1542e57c20a1d3c9017dd2ed3",
+      "discovered_at": "2026-12-05T08:07:17Z"
+    },
+    {
+      "id": "discovery-0fe85d7ddd2a5339524e",
+      "title": "Verifiable Journalism in the Generative AI Era<br>—A Provenance-by-Design Architecture for News Authenticity, AI Disclosure, and Editorial Accountability",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "AI governance and agent evaluation"
+      ],
+      "authors": [
+        "ASM Johirul Islam"
+      ],
+      "publisher": "Scientific Research Publishing, Inc.",
+      "venue": "Open Journal of Social Sciences",
+      "year": 2026,
+      "publication_date": "2026",
+      "publication_date_precision": "year",
+      "publication_date_source": "issued",
+      "doi": "10.4236/jss.2026.1411020",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "ai-agent-governance",
+      "added_at": "2026-12-05T08:07:17Z",
+      "last_metadata_check": "2026-11-23T07:55:00Z",
+      "use_for": "Locate and assess this publication for ai governance and agent evaluation. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "ai"
+          ],
+          [
+            "accountability"
+          ]
+        ],
+        "source_id": "ai-agent-governance"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.4236/jss.2026.1411020",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.4236%2Fjss.2026.1411020",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-11-23T07:55:00Z",
+        "source_url": "https://api.crossref.org/works/10.4236%2Fjss.2026.1411020",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.4236/jss.2026.1411020",
+        "text": "ASM Johirul Islam (2026). Verifiable Journalism in the Generative AI Era<br>—A Provenance-by-Design Architecture for News Authenticity, AI Disclosure, and Editorial Accountability. Open Journal of Social Sciences. https://doi.org/10.4236/jss.2026.1411020",
+        "doi": "10.4236/jss.2026.1411020"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "1736511fd9d122284b048f067726f8155f26e5df371a368da391395261ecbefc",
+      "discovered_at": "2026-11-23T07:55:00Z"
+    },
+    {
       "id": "discovery-e5b0263e781bf703f37a",
       "title": "CSR and idiosyncratic risk: Evidence from ESG information disclosure",
       "type": "research",
@@ -12019,7 +12595,7 @@
       "review_status": "metadata_only",
       "discovery_source_id": "esg-disclosure",
       "added_at": "2026-12-04T01:15:14Z",
-      "last_metadata_check": "2026-11-04T06:44:21Z",
+      "last_metadata_check": "2026-12-05T08:07:17Z",
       "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
       "relevance": {
         "basis": "Title and publisher-supplied subject terms",
@@ -12047,7 +12623,7 @@
         }
       ],
       "verification": {
-        "checked_at": "2026-11-04T06:44:21Z",
+        "checked_at": "2026-12-05T08:07:17Z",
         "source_url": "https://api.crossref.org/works/10.1016%2Fj.frl.2022.102936",
         "revision": null,
         "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
@@ -12064,6 +12640,7 @@
       },
       "related_item_ids": [],
       "metadata_sha256": "de58eee26b8406b74776e0f697d15ed77b050e597f31893f01bf534edf16d20d",
+      "last_metadata_attempt": "2026-12-05T08:07:17Z",
       "discovered_at": "2026-11-04T06:44:21Z"
     },
     {
@@ -12174,7 +12751,7 @@
       "review_status": "metadata_only",
       "discovery_source_id": "esg-disclosure",
       "added_at": "2026-12-04T01:15:14Z",
-      "last_metadata_check": "2026-11-04T06:44:21Z",
+      "last_metadata_check": "2026-12-05T08:07:17Z",
       "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
       "relevance": {
         "basis": "Title and publisher-supplied subject terms",
@@ -12203,7 +12780,7 @@
         }
       ],
       "verification": {
-        "checked_at": "2026-11-04T06:44:21Z",
+        "checked_at": "2026-12-05T08:07:17Z",
         "source_url": "https://api.crossref.org/works/10.1057%2Fs41299-024-00185-3",
         "revision": null,
         "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
@@ -12220,6 +12797,7 @@
       },
       "related_item_ids": [],
       "metadata_sha256": "2f6eda6b2295ccb89b5fefea6e6a36c53166a71f5d86a6268b9017aaed20e005",
+      "last_metadata_attempt": "2026-12-05T08:07:17Z",
       "discovered_at": "2026-11-04T06:44:21Z"
     },
     {
@@ -12397,7 +12975,7 @@
       "review_status": "metadata_only",
       "discovery_source_id": "esg-disclosure",
       "added_at": "2026-12-04T01:15:14Z",
-      "last_metadata_check": "2026-11-04T06:44:21Z",
+      "last_metadata_check": "2026-12-05T08:07:17Z",
       "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
       "relevance": {
         "basis": "Title and publisher-supplied subject terms",
@@ -12425,7 +13003,7 @@
         }
       ],
       "verification": {
-        "checked_at": "2026-11-04T06:44:21Z",
+        "checked_at": "2026-12-05T08:07:17Z",
         "source_url": "https://api.crossref.org/works/10.1111%2Fhequ.12513",
         "revision": null,
         "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
@@ -12442,6 +13020,7 @@
       },
       "related_item_ids": [],
       "metadata_sha256": "227fec4fd98ab559569f76669d3d29dc38a235117a619fadf22e123f257475d5",
+      "last_metadata_attempt": "2026-12-05T08:07:17Z",
       "discovered_at": "2026-11-04T06:44:21Z"
     },
     {
@@ -29533,7 +30112,7 @@
       "review_status": "metadata_only",
       "discovery_source_id": "esg-disclosure",
       "added_at": "2026-10-31T05:58:34Z",
-      "last_metadata_check": "2026-11-07T06:16:19Z",
+      "last_metadata_check": "2026-12-05T08:07:17Z",
       "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
       "relevance": {
         "basis": "Title and publisher-supplied subject terms",
@@ -29562,7 +30141,7 @@
         }
       ],
       "verification": {
-        "checked_at": "2026-11-07T06:16:19Z",
+        "checked_at": "2026-12-05T08:07:17Z",
         "source_url": "https://api.crossref.org/works/10.36713%2Fepra31953",
         "revision": null,
         "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
@@ -29579,7 +30158,7 @@
       },
       "related_item_ids": [],
       "metadata_sha256": "bc8d58dc003d95dace829d8caa52cae0a401a252d83170b4e032f8655d63e1db",
-      "last_metadata_attempt": "2026-11-07T06:16:19Z",
+      "last_metadata_attempt": "2026-12-05T08:07:17Z",
       "discovered_at": "2026-10-29T00:13:11Z"
     },
     {
@@ -29606,7 +30185,7 @@
       "review_status": "metadata_only",
       "discovery_source_id": "legal-evidence-provenance",
       "added_at": "2026-10-31T05:58:34Z",
-      "last_metadata_check": "2026-11-07T06:16:19Z",
+      "last_metadata_check": "2026-12-05T08:07:17Z",
       "use_for": "Locate and assess this publication for legal evidence and provenance. The relevance match is available in the exported record.",
       "relevance": {
         "basis": "Title and publisher-supplied subject terms",
@@ -29634,7 +30213,7 @@
         }
       ],
       "verification": {
-        "checked_at": "2026-11-07T06:16:19Z",
+        "checked_at": "2026-12-05T08:07:17Z",
         "source_url": "https://api.crossref.org/works/10.21855%2Fresnonverba.v16i2.1225",
         "revision": null,
         "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
@@ -29651,7 +30230,7 @@
       },
       "related_item_ids": [],
       "metadata_sha256": "684c3c9dfc6c84ad027f9784d8cdd3ec71ecb29808522cb7dc912b8b94823c08",
-      "last_metadata_attempt": "2026-11-07T06:16:19Z",
+      "last_metadata_attempt": "2026-12-05T08:07:17Z",
       "discovered_at": "2026-10-31T05:58:34Z"
     },
     {
@@ -29679,7 +30258,7 @@
       "review_status": "metadata_only",
       "discovery_source_id": "legal-evidence-provenance",
       "added_at": "2026-10-31T05:58:34Z",
-      "last_metadata_check": "2026-11-07T06:16:19Z",
+      "last_metadata_check": "2026-12-05T08:07:17Z",
       "use_for": "Locate and assess this publication for legal evidence and provenance. The relevance match is available in the exported record.",
       "relevance": {
         "basis": "Title and publisher-supplied subject terms",
@@ -29707,7 +30286,7 @@
         }
       ],
       "verification": {
-        "checked_at": "2026-11-07T06:16:19Z",
+        "checked_at": "2026-12-05T08:07:17Z",
         "source_url": "https://api.crossref.org/works/10.3389%2Ffcomm.2021.779227",
         "revision": null,
         "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
@@ -29724,7 +30303,7 @@
       },
       "related_item_ids": [],
       "metadata_sha256": "de7487ff5fd2b947d64a390b7643550264aff181f7710b2d5fe55fd160f07104",
-      "last_metadata_attempt": "2026-11-07T06:16:19Z",
+      "last_metadata_attempt": "2026-12-05T08:07:17Z",
       "discovered_at": "2026-10-31T05:58:34Z"
     },
     {
@@ -31513,34 +32092,33 @@
   ],
   "changes": {
     "added": [
-      "discovery-0240dea34bae1e727c41",
-      "discovery-31ea69f3615d04a0d507",
-      "discovery-38fc62bd07d3557d26c3",
-      "discovery-85fac1a0ee846add4d69",
-      "discovery-8d4347beb6678f6cbe9e",
-      "discovery-9a91eeda9f58faab1bbe",
-      "discovery-e5b0263e781bf703f37a"
+      "discovery-0fe85d7ddd2a5339524e",
+      "discovery-16a520d2fb05f0958d68",
+      "discovery-42258c85dfffa92cf5fd",
+      "discovery-8aa46a6a1daa9295ff53",
+      "discovery-97cff02d093a3922f9d2",
+      "discovery-a9fd963af675e592f091",
+      "discovery-eeeb34fd92df4ea3ebfa"
     ],
     "updated": [],
     "flagged": [],
     "superseded": [],
     "rejected": {
-      "outside_topic": 385,
-      "unsupported_record_type": 28,
-      "missing_or_invalid_metadata": 51,
-      "update_notice": 6
+      "outside_topic": 374,
+      "unsupported_record_type": 16,
+      "missing_or_invalid_metadata": 62
     }
   },
   "stats": {
-    "total": 265,
+    "total": 272,
     "curated_references": 13,
-    "metadata_records": 252,
+    "metadata_records": 259,
     "needs_review": 0,
     "added_this_run": 7,
     "new_metadata_today": 7,
-    "pending": 158,
-    "pending_overflow_this_run": 5,
+    "pending": 159,
+    "pending_overflow_this_run": 20,
     "superseded_records": 2
   },
-  "workflow_url": "https://github.com/Albertito-AI/Albertito-AI/actions/runs/47241718486"
+  "workflow_url": "https://github.com/Albertito-AI/Albertito-AI/actions/runs/47497446323"
 }
