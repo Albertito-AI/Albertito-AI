@@ -25,12 +25,27 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
+      - name: Use the supported JavaScript runtime
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
       - name: Validate the public profile repository
         run: python scripts/validate_profile.py
       - name: Test repository state and research utilities
         run: python -m unittest discover -s tests -v
       - name: Exercise the Boundary Detective game
         run: node --test site/math-arcade/boundary-detective/engine.test.mjs
+      - name: Check all public browser JavaScript modules
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess
+          files = sorted(path for path in Path('site').rglob('*')
+                         if path.is_file() and path.suffix in {'.js', '.mjs'})
+          for path in files:
+              subprocess.run(['node', '--check', str(path)], check=True, timeout=30)
+          print(f'Checked JavaScript syntax in {len(files)} public modules.')
+          PY
       - name: Verify preserved companion image records
         run: python scripts/update_persona.py --check
       - name: Verify preserved care receipts and diary
