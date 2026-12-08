@@ -245,10 +245,11 @@ An invitation or an internal reproduction does not establish outside adoption.
 
 ## Read the catalogue programmatically
 
-The existing catalogue is ordinary JSON with **19 items**, including **twelve
-project entries**. Retrieve it directly; JavaScript rendering is unnecessary.
-Its project, research, teaching and selected video records retain the source,
-citation and rights information.
+The [Research Lab catalogue](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json)
+is ordinary JSON. Retrieve it directly; JavaScript rendering is unnecessary.
+Use the length of its `items` array and each item's `type` field for current
+counts, rather than a fixed count in this guide. Its project, research, teaching
+and selected video records retain the source, citation and rights information.
 
 The optional **agent_access** object on the RegNav, Tallystick and Atlas Reweave
 project entries adds the documented local interface, protocol revision or
