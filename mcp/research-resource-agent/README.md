@@ -12,6 +12,8 @@ does not provide general legal advice or execute arbitrary tasks. Read the
 [public connection guide](https://alberttansinhon.com/for-agents/) for scope and
 current access information. Enquiries: <info@alberttansinhon.com>.
 
+A current example for cross-script retrieval is [山中玉 · Jade in the Mountain](https://alberttansinhon.com/shan-zhong-yu/). Search for `山中玉` or `Jade in the Mountain`, then retrieve `shan-zhong-yu`. The record describes a personal inscription and links the artwork, text and print edition. The reviewed release counts below refer to the release snapshot.
+
 Version 1.1.2 expands the reviewed snapshot to 91 catalogue records and eight
 IBOL companion lessons. It covers legal scholarship, manuscripts, software and
 teaching, including the source-linked ORCID corpus and its SSRN identifiers.

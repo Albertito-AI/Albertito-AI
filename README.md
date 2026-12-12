@@ -4,6 +4,10 @@ I’m Albert, a law researcher from Singapore. I’m doing my PhD at the Univers
 
 One of my papers begins with a different problem. An older person depends on a live-in carer who cannot travel. Who has to find help for tomorrow morning? I followed that question through the law in Singapore and Austria. Away from my desk I coach rugby, practise Brazilian jiu-jitsu and make music as Bert Chan (陳信宏).
 
+> **流水爭先，青山爭久。**<br>
+> *Flowing waters compete to arrive first. Green mountains compete to endure.*<br>
+> [山中玉 · Jade in the Mountain](https://alberttansinhon.com/shan-zhong-yu/) · [Read the inscription on GitHub](docs/SHAN_ZHONG_YU.md)
+
 [Read the disclosure article](https://doi.org/10.1163/22134514-bja10122) · [Explore the Singapore and Thailand source data](https://github.com/Albertito-AI/sg-th-disclosure-data) · [Read the eldercare article](https://doi.org/10.35295/osls.iisl.2833) · [Listen to Bert Chan](https://www.youtube.com/@chanxinghong)
 
 [University of Groningen](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/) · [ORCID](https://orcid.org/0009-0001-8996-7933) · [SSRN papers](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3025132) · [Zenodo records](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0001-8996-7933%22&l=list&p=1&s=20&sort=bestmatch) · [GitHub projects](https://github.com/Albertito-AI)
@@ -621,7 +625,7 @@ explains how to retain source attribution and review status.
 
 [Website](https://alberttansinhon.com/) · [info@alberttansinhon.com](mailto:info@alberttansinhon.com) · [Research profile](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/) · [ORCID](https://orcid.org/0009-0001-8996-7933) · [Profile maintenance](docs/PROFILE_EVOLUTION.md) · [Change record](docs/PROFILE_PROGRESS.md)
 
-Last substantive profile update: **20 November 2026**.
+Last substantive profile update: **13 December 2026**.
 
 ![Law, institutions and human capability. Research you can inspect. Tools you can try.](assets/profile-overview.svg)
 
