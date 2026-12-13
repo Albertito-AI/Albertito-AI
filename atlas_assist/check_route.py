@@ -48,3 +48,28 @@ class RoutingTests(unittest.TestCase):
                 (folder / file).write_text("raise AssertionError()", encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "changed companion"):
                 configuration([Path(tmp)])
+
+    def test_every_public_project_has_an_exact_lookup(self):
+        rows = json.loads(Path(__file__).with_name("directory.json").read_text(encoding="utf-8"))
+        for row in rows:
+            query = " " + row["project"].swapcase() + " "
+            result = assist.invoke("route", {"query": query})["result"]
+            self.assertEqual([m["project"] for m in result["matches"]], [row["project"]])
+            self.assertEqual(result["matches"][0]["basis"], "project name")
+
+    def test_incidental_language_is_insufficient(self):
+        for prompt in ("I would like to fly to Singapore", "What is new?",
+                       "Help me write a report", "2025 2023", "Singapore Singapore"):
+            with self.subTest(prompt=prompt):
+                result = assist.invoke("route", {"query": prompt})["result"]
+                self.assertEqual(result["matches"], [])
+
+    def test_variants_and_unicode_width(self):
+        for prompt, target in [("ＥＳＧ disclosure Thailand", "sg-th-disclosure-data"),
+                               ("programme attendance", "sport-governance-and-administration"),
+                               ("program attendance", "sport-governance-and-administration")]:
+            result = assist.invoke("route", {"query": prompt})["result"]
+            match = result["matches"][0]
+            self.assertEqual(match["project"], target)
+            self.assertEqual(match["basis"], "task vocabulary")
+            self.assertGreaterEqual(len(match["matched"]), 2)
