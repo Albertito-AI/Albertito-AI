@@ -1,6 +1,6 @@
 # Albert Tan Sin Hon | Public resource library
 
-Snapshot of 30 November 2026. This directory contains 103 public catalogue records, including captured work entries. Publication versions and software records retain separate identities. The source inventory contains 65 captured ORCID work groups, including 34 SSRN-linked items.
+Edition of 13 December 2026. The 103 records captured on 30 November are joined by one preprint from Zenodo, bringing the total to 104. Publication versions and software records retain separate identities. The source inventory contains 65 captured ORCID work groups, including 34 SSRN-linked items.
 
 [Read the human directory](https://albertito-ai.github.io/Albertito-AI/public-library/) · [Download the machine-readable catalogue](https://albertito-ai.github.io/Albertito-AI/public-library/catalogue.json) · [Download the offline directory](https://albertito-ai.github.io/Albertito-AI/public-library/public-library-offline.zip)
 
@@ -140,7 +140,18 @@ Rights: CC BY-NC-ND 4.0; consult the source and licence for conditions.
 
 [Citation record](https://doi.org/10.35295/osls.iisl.2833) · [Citation and contributor details](https://alberttansinhon.com/writings/migrant-care-labour-singapore-austria/) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/232953328)
 
-## Research manuscripts (33)
+## Research manuscripts (34)
+
+### In Whose Keeping? On Recognition and the Custody of Other People’s Words
+
+所託何人？論知人與引言之責 · Who may put another person’s words or likeness to work? Albert Tan Sin Hon follows a painted landscape, a disputed quotation in the Book of Odes commentary and a photograph used to sell coats.
+
+[Read the preprint](https://doi.org/10.5281/zenodo.25156627) · Zenodo preprint, version 1, 13 December 2026
+
+Albert Tan Sin Hon (ORCID 0009-0001-8996-7933). Cite version 1 as a preprint.  
+Copyright © 2026 Albert Tan Sin Hon. All rights reserved. The PDF is publicly readable on Zenodo.
+
+[Read the preprint on Zenodo](https://zenodo.org/records/25156627) · [Jade in the Mountain · 山中玉](https://github.com/Albertito-AI/Albertito-AI/blob/main/docs/SHAN_ZHONG_YU.md)
 
 ### Advocacy and Summary Contempt
 

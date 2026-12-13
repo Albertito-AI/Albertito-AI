@@ -30,6 +30,12 @@ evidence.
 - [Bilingual text](https://alberttansinhon.com/shan-zhong-yu/poem.txt) · [Artwork record](https://alberttansinhon.com/shan-zhong-yu/poem.json) · [GitHub edition](https://github.com/Albertito-AI/Albertito-AI/blob/main/docs/SHAN_ZHONG_YU.md)
 - Research Resource Agent ID `shan-zhong-yu`. Search terms include “山中玉”, “流水爭先，青山爭久” and “Jade in the Mountain”.
 
+## Law and the humanities
+
+[In Whose Keeping? On Recognition and the Custody of Other People’s Words](https://doi.org/10.5281/zenodo.25156627) · 所託何人？論知人與引言之責. Albert Tan Sin Hon, [ORCID 0009-0001-8996-7933](https://orcid.org/0009-0001-8996-7933). Zenodo preprint, version 1, 13 December 2026. [Record and full text](https://zenodo.org/records/25156627). Copyright © 2026 Albert Tan Sin Hon. All rights reserved.
+
+The essay begins with *Jade in the Mountain* and asks how quotation and the use of a person’s likeness can put them to work without their consent. It considers Chinese painting, the Book of Odes, Wang Su and privacy law. The artwork and the preprint have separate records. Cite the preprint by its version DOI, `10.5281/zenodo.25156627`.
+
 ## Workshops and professional enquiries
 
 [Albert Tan’s six professional services](https://alberttansinhon.com/work-with-albert/) each include a worked example and an enquiry route. The [JSON-LD service catalogue](https://alberttansinhon.com/work-with-albert/services.json) describes the offers and provider. The public MCP and A2A resource ID is <code>albert-professional-services</code>.
