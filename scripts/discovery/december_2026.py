@@ -1,5 +1,7 @@
 """Verify the December discovery release before notifying IndexNow once."""
 import argparse
+import contextlib
+import io
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -15,7 +17,7 @@ RELEASE = {
         "work-with-albert/": "commissioned-writing",
         "for-agents/": "Follow the JSON Feed",
         "writings/migrant-care-labour-singapore-austria/": "2926",
-        "catalogue/": "commissioned-writing",
+        "catalogue/": "Commission an article or research brief from Albert",
     }),
     "github": ("albertito-ai.github.io", "/Albertito-AI/", {
         "lab/": "In Whose Keeping",
@@ -29,9 +31,13 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
-def verify_and_submit(target, fetch, send=False):
+def verify_and_submit(target, fetch, send=False, catalogue_only=False):
     host, prefix, pages = RELEASE[target]
     base = "https://" + host + prefix
+    if catalogue_only:
+        if target != "official":
+            raise ValueError("The outstanding page belongs to the author site")
+        pages = {"catalogue/": pages["catalogue/"]}
     key = PROOF[target]["key"]
     if len(key) != 32 or any(c not in "0123456789abcdef" for c in key):
         raise ValueError("Invalid public proof format")
@@ -90,6 +96,9 @@ def test():
         fixture[base + next(iter(markers))] = b"old content"
         assert verify_and_submit(name, offline, True) == (202, len(markers) - 1)
         assert posts[0]["urlList"] == [base + path for path in list(markers)[1:]]
+        if name == "official":
+            assert verify_and_submit(name, offline, True, True) == (202, 1)
+            assert posts.pop()["urlList"] == [base + "catalogue/"]
         fixture[base + key + ".txt"] = b"invalid"
         try:
             verify_and_submit(name, offline, True)
@@ -101,18 +110,16 @@ def test():
 
 if __name__ == "__main__":
     opts = argparse.ArgumentParser(description=__doc__)
-    opts.add_argument("--submit", action="store_true")
-    args = opts.parse_args()
-    if not args.submit:
-        print("OFFLINE TESTS ONLY. Response codes below are simulated.")
-        test()
+    opts.add_argument("--submit-catalogue", action="store_true")
+    if not opts.parse_args().submit_catalogue:
+        with contextlib.redirect_stdout(io.StringIO()):
+            test()
+        print("Offline checks passed, including the single-URL retry. No notifications sent.")
     else:
-        failed = False
-        for name in RELEASE:
-            try:
-                status, count = verify_and_submit(name, request, True)
-                failed |= status not in (200, 202) or count != len(RELEASE[name][2])
-            except (HTTPError, OSError, ValueError) as exc:
-                print(name, type(exc).__name__, getattr(exc, "code", "no response"))
-                failed = True
-        raise SystemExit(int(failed))
+        # The original six pages already returned 200. Never retry them here.
+        try:
+            status, count = verify_and_submit("official", request, True, True)
+            raise SystemExit(int(status not in (200, 202) or count != 1))
+        except (HTTPError, OSError, ValueError) as exc:
+            print("Catalogue notification failed", type(exc).__name__, getattr(exc, "code", "no response"))
+            raise SystemExit(1)

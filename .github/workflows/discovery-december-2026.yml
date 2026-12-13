@@ -24,6 +24,6 @@ jobs:
           persist-credentials: false
       - name: Validate release boundaries offline
         run: python3 -ISB scripts/discovery/december_2026.py
-      - name: Notify IndexNow about the verified release once
-        if: github.event_name == 'push' && github.event.before == 'dba5a1716edd55d822b06ddceaa523c84e32bc3c' && github.run_attempt == 1
-        run: python3 -ISB scripts/discovery/december_2026.py --submit
+      - name: Notify IndexNow only about the outstanding catalogue page
+        if: github.event_name == 'push' && github.event.before == 'c22a63de0600095184fdd8a8b75a76d4933c2f94' && github.run_attempt == 1
+        run: python3 -ISB scripts/discovery/december_2026.py --submit-catalogue
