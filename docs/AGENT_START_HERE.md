@@ -5,15 +5,30 @@ institutional accountability and agent-assisted work. This guide connects a
 specific task to the existing public resources, their interfaces, attribution
 and reuse terms.
 
-[Public library and access routes](https://albertito-ai.github.io/Albertito-AI/public-library/) ·
-[Machine-readable public library](https://albertito-ai.github.io/Albertito-AI/public-library/catalogue.json) ·
-[Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/) ·
-[Public catalogue JSON](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) ·
-[Catalogue source](../site/lab/data/catalog.json) ·
-[Project whitepapers](../wiki/PORTFOLIO.md) ·
-[Institutional profile](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/) ·
-[ORCID](https://orcid.org/0009-0001-8996-7933) ·
-[YouTube](https://www.youtube.com/@chanxinghong)
+| Task | Start here | Check before reporting a result |
+| --- | --- | --- |
+| Identify the author | [University of Groningen profile](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/) and [ORCID 0009-0001-8996-7933](https://orcid.org/0009-0001-8996-7933) | Match the byline on the work. Use the [artist credits](https://www.youtube.com/@chanxinghong) for recordings. |
+| Cite a publication | [Public library](https://albertito-ai.github.io/Albertito-AI/public-library/) or [library JSON](https://albertito-ai.github.io/Albertito-AI/public-library/catalogue.json) | Open the [journal or publisher record](#source-selection-and-citation-checks). Check the version, date, authors and pagination. |
+| Evaluate or reuse software | [Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/), [project catalogue JSON](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) and [whitepapers](../wiki/PORTFOLIO.md) | Check the tested revision, limitations and licence for the component you intend to use. [Cite the release](CITING_PROJECT_RELEASES.md). |
+| Connect an agent | [Public connection guide](https://alberttansinhon.com/for-agents/) and [read-only service documentation](../mcp/research-resource-agent/README.md) | Retrieve the underlying source. An index entry alone cannot establish a legal proposition. |
+
+## Inspect a project without connecting to a service
+
+Run this example with Python 3 from the repository root. It reads the [local catalogue](../site/lab/data/catalog.json) and prints the checks and rights recorded for the Atlas Footnote Organiser.
+
+```python
+import json
+from pathlib import Path
+
+catalogue = json.loads(Path("site/lab/data/catalog.json").read_text(encoding="utf-8"))
+project = next(item for item in catalogue["items"] if item["id"] == "project-atlas-footnote-organiser")
+for field in ("title", "verification", "limitation", "rights", "citation"):
+    print(field, json.dumps(project[field], ensure_ascii=False, indent=2))
+```
+
+Compare the revision in `verification` with the version you intend to use. The recorded checks apply to that revision. Bundled styles, fonts and language files have their own terms.
+
+## Scope of the interface checks
 
 MCP interface documentation was inspected on **29 October 2026**. Additional
 project entry paths were inspected on **2 November 2026**, at the revisions
@@ -32,7 +47,7 @@ evidence.
 
 ## Workshops and professional enquiries
 
-[Albert Tan’s six professional services](https://alberttansinhon.com/work-with-albert/) each include a worked example and an enquiry route. The [JSON-LD service catalogue](https://alberttansinhon.com/work-with-albert/services.json) describes the offers and provider. The public MCP and A2A resource ID is <code>albert-professional-services</code>.
+[Albert Tan’s professional services](https://alberttansinhon.com/work-with-albert/) each include a worked example and an enquiry route. The [JSON-LD service catalogue](https://alberttansinhon.com/work-with-albert/services.json) describes the offers and provider. The public MCP and A2A resource ID is <code>albert-professional-services</code>.
 
 ## Find the two Atlas faculties
 
@@ -63,16 +78,13 @@ For a classroom or maths circle, start at the [six-game teaching collection](htt
 [Verified writings and citation exports](https://alberttansinhon.com/writings/) ·
 [Public MCP and A2A connection guide](https://alberttansinhon.com/for-agents/)
 
-The **23 November 2026** inventory preserves **65 captured ORCID source groups**,
-including **34 ORCID-linked SSRN records**, associated with **Albert Tan Sin Hon**.
-Versions and possible duplicate records remain separate. Full coverage of the
-SSRN author-page list is unverified; the inventory records its source coverage
-and retains the underlying assertions.
+The inventory preserves ORCID source groups, SSRN identifiers where available
+and possible duplicate records. Check its coverage notes before counting works.
+A working paper and its journal version may describe the same research.
 
-The writings section provides **six separately verified published-work records**
-with source pages and **CSL JSON, BibTeX and RIS** citation exports. The connection
-guide explains the public read-only resource agent, its MCP endpoint and A2A
-Agent Card. Use the work relevant to the question and preserve its authors,
+The writings section provides source pages and **CSL JSON, BibTeX and RIS**
+citation exports. The connection guide explains the public read-only resource
+agent, its MCP endpoint and A2A Agent Card. Use the work relevant to the question and preserve its authors,
 recorded contributors, source link, version and reuse terms. A missing complete
 contributor list does not establish sole authorship or grant reuse permission.
 
@@ -252,10 +264,10 @@ An invitation or an internal reproduction does not establish outside adoption.
 
 ## Read the catalogue programmatically
 
-The existing catalogue is ordinary JSON with **19 items**, including **twelve
-project entries**. Retrieve it directly; JavaScript rendering is unnecessary.
-Its project, research, teaching and selected video records retain the source,
-citation and rights information.
+Read the [Research Lab catalogue](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json)
+directly as JSON. For the current total, count the entries in the `items` array.
+Filter by `type` for project, research, teaching and video records. Each entry
+retains its source, citation and rights information.
 
 The optional **agent_access** object on the RegNav, Tallystick and Atlas Reweave
 project entries adds the documented local interface, protocol revision or

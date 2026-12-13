@@ -1,6 +1,6 @@
 # Albert Tan Sin Hon | Public resource library
 
-Snapshot of 30 November 2026. This directory contains 103 public catalogue records, including captured work entries. Publication versions and software records retain separate identities. The source inventory contains 65 captured ORCID work groups, including 34 SSRN-linked items.
+Snapshot of 13 December 2026. This directory contains 109 public catalogue records, including captured work entries. Publication versions and software records retain separate identities. The source inventory contains 67 captured ORCID work groups, including 35 SSRN-linked identifiers. Coverage of the full SSRN profile remains unverified.
 
 [Read the human directory](https://albertito-ai.github.io/Albertito-AI/public-library/) · [Download the machine-readable catalogue](https://albertito-ai.github.io/Albertito-AI/public-library/catalogue.json) · [Download the offline directory](https://albertito-ai.github.io/Albertito-AI/public-library/public-library-offline.zip)
 
@@ -23,7 +23,7 @@ Examines how insurance arrangements and trust governance create offshore liquidi
 
 [Publisher record](https://books.ugp.rug.nl/ugp/catalog/book/300) · Published
 
-Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.  
+Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.<br>
 Rights: CC BY-NC-ND 4.0; consult the source and licence for conditions.
 
 [Publisher’s open-access PDF](https://books.ugp.rug.nl/ugp/catalog/download/300/584/1875) · [Citation record](https://doi.org/10.21827/6ac3948159a9e) · [Citation and contributor details](https://alberttansinhon.com/writings/insurance-backed-offshore-liquidity/) · [Source-listed work link](https://research.rug.nl/en/publications/f4ee5a20-4039-4b5b-82ad-940bd129c83a) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/232758650)
@@ -34,12 +34,23 @@ A textbook for university courses and working administrators, with 22 documented
 
 [Book on Zenodo](https://zenodo.org/records/24531222) · Published
 
-Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.  
+Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.<br>
 Rights: All rights reserved; consult the source and licence for conditions.
 
 [Download the GitHub release PDF (v1.1.0)](https://github.com/Albertito-AI/sport-governance-and-administration/releases/download/v1.1.0/Sport_Governance_and_Administration.pdf) · [Book DOI](https://doi.org/10.5281/zenodo.24531222) · [Catalogue destination](https://alberttansinhon.com/writings/sport-governance-and-administration/Sport_Governance_and_Administration.pdf) · [Citation and contributor details](https://alberttansinhon.com/writings/sport-governance-and-administration/)
 
-## Articles and scholarship (9)
+## Articles and scholarship (10)
+
+### WHEN DOES A SUSTAINABILITY REPORT COUNT AS SECURITIES DISCLOSURE IN CHINA? CHANNEL INTEGRATION AND REMEDIAL CONSEQUENCES
+
+An ORCID-listed journal article associated with Albert Tan Sin Hon. Further publication and peer-review status is unverified.
+
+[Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/234482977) · Source type: journal article; further publication status unverified
+
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
+Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
+
+[Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-234482977-34bbefc1)
 
 ### Constraint without succession: External legal review and retained regulatory authority in international sport
 
@@ -47,7 +58,7 @@ An ORCID-listed journal article associated with Albert Tan Sin Hon. Further publ
 
 [Open original resource](https://research.rug.nl/en/publications/e706e970-43a5-4f42-80dc-7fa38129fcba) · Source type: journal article; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-225727432-7df056b4) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/225727432)
@@ -58,7 +69,7 @@ Explains how external courts can constrain sports regulation while responsibilit
 
 [Open original resource](https://hrcak.srce.hr/350355) · Published
 
-Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.  
+Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.<br>
 Rights: CC BY 4.0; consult the source and licence for conditions.
 
 [Citation record](https://doi.org/10.30925/slpdj.4.1.4) · [Citation and contributor details](https://alberttansinhon.com/writings/constraint-without-succession/) · [Institutional record and access](https://research.rug.nl/en/publications/constraint-without-succession-external-legal-review-and-retained-/) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1205967282) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422497)
@@ -69,7 +80,7 @@ Compares how Singapore and Thailand connect sustainability reporting standards w
 
 [Open original resource](https://brill.com/view/journals/ejcl/aop/article-10.1163-22134514-bja10122/article-10.1163-22134514-bja10122.xml) · Advance online publication
 
-Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.  
+Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.<br>
 Rights: CC BY 4.0; consult the source and licence for conditions.
 
 [Citation record](https://doi.org/10.1163/22134514-bja10122) · [Citation and contributor details](https://alberttansinhon.com/writings/sustainability-reporting-singapore-thailand/) · [Institutional record and access](https://research.rug.nl/en/publications/converging-standards-divergent-accountability-sustainability-repo/) · [Related source-inspection case](https://github.com/Albertito-AI/policykit/blob/130cf41b0d59e1f72a238b0cf3c145c6ca337265/cases/singapore-sustainability-reporting/README.md) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1206919264) · [Source-listed work link](https://research.rug.nl/en/publications/a34c2aee-6e30-4e17-9178-b9d642bfdf59) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/229254588)
@@ -80,7 +91,7 @@ An ORCID-listed journal article associated with Albert Tan Sin Hon. Recorded sta
 
 [Institutional record](https://hdl.handle.net/11370/256dc5f4-dbcd-4e27-b08e-77ce2c52d58a) · Accepted/In press
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233358067-2045e8f8) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233358067)
@@ -91,7 +102,7 @@ Examines the institutional conditions for autonomous end-of-life choices in Thai
 
 [Open original resource](https://journals.sagepub.com/doi/10.1177/09685332261506853) · Published online
 
-Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.  
+Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.<br>
 Rights: CC BY 4.0; consult the source and licence for conditions.
 
 [Citation record](https://doi.org/10.1177/09685332261506853) · [Citation and contributor details](https://alberttansinhon.com/writings/end-of-life-law-reform-thailand/) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/234064265)
@@ -102,7 +113,7 @@ An ORCID-listed journal article associated with Albert Tan Sin Hon. Further publ
 
 [Institutional record](https://hdl.handle.net/11370/b8229efa-485b-40a8-8f95-47d904707a65) · Source type: journal article; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233358074-3cc05664) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233358074)
@@ -113,7 +124,7 @@ Distinguishes the legal classification of sustainability statements in China fro
 
 [Open original resource](https://www.tsinghuachinalawreview.law.tsinghua.edu.cn/issues/info/10701) · Published
 
-Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.  
+Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.<br>
 Rights: No reuse licence verified. Consult the publisher for permissions; the author page supplies an original short summary.
 
 [Citation and contributor details](https://alberttansinhon.com/writings/sustainability-securities-disclosure-china/) · [Institutional record and access](https://research.rug.nl/en/publications/when-does-a-sustainability-report-count-as-securities-disclosure-/) · [Source-listed work link](https://research.rug.nl/en/publications/b8229efa-485b-40a8-8f95-47d904707a65) · [Source-listed work link](https://www.scopus.com/inward/record.url?eid=2-s2.0-105054000367&partnerID=MN8TOARS) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/224965954)
@@ -124,7 +135,7 @@ An ORCID-listed journal article associated with Albert Tan Sin Hon. Further publ
 
 [Open original resource](https://research.rug.nl/en/publications/8b1a0940-6b85-4947-9f32-0e3c03fff62f) · Source type: journal article; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-232394974-913a6e60) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/232394974)
@@ -133,14 +144,36 @@ Rights: No reuse licence supplied by the captured summary. Consult the original 
 
 Compares migrant care work in Singapore and Austria to ask who must secure substitute care when the expected carer becomes unavailable. It distinguishes support and entry arrangements from responsibility for continuity of care.
 
-[Open original resource](https://opo.iisj.net/index.php/osls/article/view/2833) · First Online
+[Open original resource](https://opo.iisj.net/index.php/osls/article/view/2833) · Published
 
-Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.  
+Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.<br>
 Rights: CC BY-NC-ND 4.0; consult the source and licence for conditions.
 
-[Citation record](https://doi.org/10.35295/osls.iisl.2833) · [Citation and contributor details](https://alberttansinhon.com/writings/migrant-care-labour-singapore-austria/) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/232953328)
+[Citation record](https://doi.org/10.35295/osls.iisl.2833) · [Citation and contributor details](https://alberttansinhon.com/writings/migrant-care-labour-singapore-austria/) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/232953328) · [Published issue, volume 16(6), pp. 2926–2952](https://opo.iisj.net/index.php/osls/issue/view/146)
 
-## Research manuscripts (33)
+## Research manuscripts (35)
+
+### In Whose Keeping? On Recognition and the Custody of Other People’s Words
+
+A poet longs to be recognised. An overworked official wishes his superiors would overlook him for once. What happens when a stranger’s photograph is made to sell coats? An essay on quotation, recognition and consent.
+
+[Zenodo preprint](https://zenodo.org/records/25156627) · Zenodo preprint, version 1
+
+Attribution: Albert Tan Sin Hon. Zenodo preprint, version 1, 13 December 2026.<br>
+Rights: Copyright © 2026 Albert Tan Sin Hon. All rights reserved. The PDF is publicly readable on Zenodo.
+
+[Catalogue destination](https://alberttansinhon.com/writings/in-whose-keeping/) · [Read the preprint](https://alberttansinhon.com/writings/in-whose-keeping/In_Whose_Keeping_Albert_Tan.pdf) · [Jade in the Mountain](https://alberttansinhon.com/shan-zhong-yu/) · [Citation record](https://doi.org/10.5281/zenodo.25156627) · [CSL JSON](https://alberttansinhon.com/writings/in-whose-keeping/citation.csl.json) · [BibTeX](https://alberttansinhon.com/writings/in-whose-keeping/citation.bib) · [RIS](https://alberttansinhon.com/writings/in-whose-keeping/citation.ris)
+
+### Maintaining Legal Review When Sources Change
+
+An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication and peer-review status is unverified.
+
+[Open DOI record](https://doi.org/10.2139/ssrn.7730160) · Source type: preprint; further publication status unverified
+
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
+Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
+
+[Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/235122319) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-235122319-9f42a03f)
 
 ### Advocacy and Summary Contempt
 
@@ -148,7 +181,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7438361) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-226721079-39644b48) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1206203393) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422494)
@@ -159,7 +192,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7245681) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-223415742-2bed8166) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1205021781) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422643)
@@ -170,7 +203,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7574359) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-229050364-1d712147) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/229852964)
@@ -181,7 +214,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7580638) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-229205545-7efc999e) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/229852962)
@@ -192,7 +225,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7642419) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-230769712-50a7cd95) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1207682341) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/231424086)
@@ -203,7 +236,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7174379) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-222581896-ba3497b7) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1204718914) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422657)
@@ -214,7 +247,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7452661) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-226934715-12ec4621) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1206266913) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/228202389)
@@ -225,7 +258,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7714379) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233748980-676214ec) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233748980)
@@ -236,7 +269,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7664119) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-231509174-3315614b) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1207960715) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/232953322)
@@ -247,7 +280,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7374298) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-225314261-7c1f7dab) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1205642921) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422566)
@@ -258,7 +291,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7333998) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-224812409-d1c64c13) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1205433290) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422536)
@@ -269,7 +302,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7453441) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-226977988-8bcef536) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1206288282) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/228202385)
@@ -280,7 +313,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7497638) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-227349804-3e4fe325) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1206432390) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/228202409)
@@ -291,7 +324,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7120198) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-220726114-cf46a09e) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1204035423) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422669)
@@ -302,7 +335,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7530939) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-228089339-0ed16957) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1206685527) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/228202397)
@@ -313,7 +346,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7523038) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-227842753-c5bce75c) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1206598826) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/228202413)
@@ -324,7 +357,7 @@ Tan draws on judgments, legislation, case studies and hypothetical disputes to e
 
 [Repository or citation record](https://doi.org/10.2139/ssrn.4393422) · Working paper
 
-Attribution: Albert Tan, as credited on the working paper.  
+Attribution: Albert Tan, as credited on the working paper.<br>
 Rights: No reuse licence verified. Consult the SSRN record for permissions.
 
 [Catalogue destination](https://alberttansinhon.com/writings/working-papers/4393422/) · [Source of metadata](https://api.crossref.org/works/10.2139/ssrn.4393422) · [SSRN working paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4393422)
@@ -335,7 +368,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7345362) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-224823398-0cd57c87) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1205433624) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422520)
@@ -346,7 +379,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7321118) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-224543904-263e5278) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1205343485) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422582)
@@ -357,7 +390,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7355059) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-225170282-a1ee442b) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1205562902) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422528)
@@ -368,7 +401,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7349201) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-224991563-11e17e91) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1205510145) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422532)
@@ -379,7 +412,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7344678) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-224812408-4c1825d0) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1205433587) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422525)
@@ -390,7 +423,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7679921) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-231764984-6317b631) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1208065838) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/232953320)
@@ -401,7 +434,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7111459) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-222196359-c764ebd4) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1204559603) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422659)
@@ -412,7 +445,7 @@ Tan proposes a sandbox in which start-ups and financial institutions could test 
 
 [Repository or citation record](https://doi.org/10.2139/ssrn.4398919) · Working paper
 
-Attribution: Albert Tan, as credited on the working paper.  
+Attribution: Albert Tan, as credited on the working paper.<br>
 Rights: No reuse licence verified. Consult the SSRN record for permissions.
 
 [Catalogue destination](https://alberttansinhon.com/writings/working-papers/4398919/) · [Source of metadata](https://api.crossref.org/works/10.2139/ssrn.4398919) · [SSRN working paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4398919)
@@ -423,7 +456,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7138038) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-222457004-a7d586b4) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1204667623) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422666)
@@ -434,7 +467,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7214241) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-223080866-96c605ac) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1204898520) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422655)
@@ -445,7 +478,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7395342) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-225848081-2ce02514) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1205878684) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422499)
@@ -456,7 +489,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7286118) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-224134487-ab310ba2) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1205199375) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422611)
@@ -467,7 +500,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7343498) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-224886253-e051d8f9) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1205468895) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422517)
@@ -478,7 +511,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7619098) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-230251804-194e7dde) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1207443657) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/231424084)
@@ -489,7 +522,7 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7416258) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-226483693-909c6fb3) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1206109250) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422503)
@@ -500,12 +533,34 @@ An ORCID-listed preprint associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.2139/ssrn.7316758) · Source type: preprint; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-224369057-0cbc575d) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1205288128) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422507)
 
-## Teaching (13)
+## Teaching (15)
+
+### Atlas Law Faculty | Law School 5.0
+
+Atlas Law Faculty is an independent legal education project founded by Albert Tan Sin Hon. Its proposed Law School 5.0 curriculum brings legal reasoning, supervised practice and institutional design into the same course of study.
+
+[Explore the proposed curriculum](https://alberttansinhon.com/atlas-law-faculty/) · Foundation curriculum in development
+
+Attribution: Founded by Albert Tan Sin Hon.<br>
+Rights: Consult the project author for reuse of the teaching materials. This record supplies public descriptive metadata.
+
+[Atlas Agent School](https://alberttansinhon.com/atlas-agent-school/) · [Founder ORCID](https://orcid.org/0009-0001-8996-7933)
+
+### Workshops and commissioned services with Albert Tan Sin Hon
+
+Commission an article or research brief from Albert Tan Sin Hon, or explore workshops on citations, source tracking, sport governance and research tools.
+
+[Discuss a commission or workshop](https://alberttansinhon.com/work-with-albert/) · Open to professional enquiries
+
+Attribution: Services offered by Albert Tan Sin Hon in his professional capacity.<br>
+Rights: Public descriptions and example links. Agree the scope, fee and material reuse for each engagement with Albert. Each software project and teaching resource has its own terms.
+
+[Commission an article or research brief](https://alberttansinhon.com/work-with-albert/#commissioned-writing) · [Citation training for libraries and editorial teams](https://alberttansinhon.com/work-with-albert/#citation-training) · [A working thesis template for a doctoral group](https://alberttansinhon.com/work-with-albert/#lexthesis) · [Find which claims need review when a source changes](https://alberttansinhon.com/work-with-albert/#source-watch) · [Reviewing AI-assisted financial research](https://alberttansinhon.com/work-with-albert/#quant-workshop) · [A commissioned review of YouTube Studio exports](https://alberttansinhon.com/work-with-albert/#creator-review) · [Who can move the fixture? A workshop for sport boards](https://alberttansinhon.com/work-with-albert/#sport-governance) · [Set up a versioned project rulebook](https://alberttansinhon.com/work-with-albert/#opsbook) · [Learn to use a local training log](https://alberttansinhon.com/work-with-albert/#evt-albert) · [Structured service catalogue](https://alberttansinhon.com/work-with-albert/services.json)
 
 ### Atlas Agent School
 
@@ -513,10 +568,10 @@ An independent project exploring reasoning, evidence and responsible action in s
 
 [Public curriculum on GitHub](https://github.com/Albertito-AI/atlas-agent-school-public)
 
-Attribution: Founded by Albert Tan Sin Hon.  
+Attribution: Founded by Albert Tan Sin Hon.<br>
 Rights: Consult the published programme and material terms. No additional reuse licence is granted by this catalogue.
 
-[Catalogue destination](https://alberttansinhon.com/atlas-agent-school/)
+[Catalogue destination](https://alberttansinhon.com/atlas-agent-school/) · [Atlas Law Faculty](https://alberttansinhon.com/atlas-law-faculty/) · [Public Agent School curriculum and research methods](https://doi.org/10.5281/zenodo.24196864)
 
 ### Atlas Agent School: Public Curriculum and Research Methods
 
@@ -524,7 +579,7 @@ An ORCID-listed lecture speech associated with Albert Tan Sin Hon. Further publi
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24196864) · Source type: lecture speech; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233358070-abd3e767) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233358070)
@@ -535,7 +590,7 @@ An early public research and teaching pilot connecting elementary mathematical q
 
 [Open original resource](https://github.com/Albertito-AI/atlas-open-mathematics)
 
-Attribution: An Atlas project under Albert Tan Sin Hon’s direction, prepared with OpenAI Codex assistance.  
+Attribution: An Atlas project under Albert Tan Sin Hon’s direction, prepared with OpenAI Codex assistance.<br>
 Rights: Original educational prose: CC BY 4.0. Consult the repository for other component licences.
 
 [Maths Arcade teaching library](https://alberttansinhon.com/math-arcade/teaching/)
@@ -546,7 +601,7 @@ A suggested 55-minute exercise in locating evidence, distinguishing support from
 
 [Open original resource](https://github.com/Albertito-AI/policykit/blob/130cf41b0d59e1f72a238b0cf3c145c6ca337265/teaching/README.md) · Unevaluated teaching prototype
 
-Attribution: Teaching resource in Albert Tan Sin Hon’s Research Lab. See the source for its preparation and review record.  
+Attribution: Teaching resource in Albert Tan Sin Hon’s Research Lab. See the source for its preparation and review record.<br>
 Rights: RegNav's existing reserved-rights position applies. The pack is not an authorised companion to the coauthored forthcoming book ANSWERABLE.
 
 [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Learner handout](https://github.com/Albertito-AI/policykit/blob/130cf41b0d59e1f72a238b0cf3c145c6ca337265/teaching/learner_handout.md) · [Facilitator guide](https://github.com/Albertito-AI/policykit/blob/130cf41b0d59e1f72a238b0cf3c145c6ca337265/teaching/facilitator_guide.md) · [Assessment rubric](https://github.com/Albertito-AI/policykit/blob/130cf41b0d59e1f72a238b0cf3c145c6ca337265/teaching/assessment_rubric.md) · [Existing software usability protocol](https://github.com/Albertito-AI/policykit/blob/130cf41b0d59e1f72a238b0cf3c145c6ca337265/docs/evaluation_protocol.md)
@@ -557,7 +612,7 @@ A host, a human reader and a software agent test whether first-time visitors can
 
 [Open original resource](https://github.com/Albertito-AI/Albertito-AI/tree/main/teaching/human-agent-field-trials) · Published teaching protocol
 
-Attribution: Facilitation by Albert Tan Sin Hon. Each local return credits its contributors with their permission.  
+Attribution: Facilitation by Albert Tan Sin Hon. Each local return credits its contributors with their permission.<br>
 Rights: Hosts can print the card and complete the template for a field trial. Keep completed individual records and permissions with the host. Only cleared aggregates belong in a public field note.
 
 [Printable A4 field card](https://raw.githubusercontent.com/Albertito-AI/Albertito-AI/main/teaching/human-agent-field-trials/sport-registration-field-card.pdf) · [Blank JSON field template](https://raw.githubusercontent.com/Albertito-AI/Albertito-AI/main/teaching/human-agent-field-trials/sport-registration-field-return.json) · [Public field-note form](https://github.com/Albertito-AI/Albertito-AI/issues/new?template=community-field-note.yml)
@@ -568,21 +623,21 @@ Eight seminar plans, 32 explained questions, evidence activities, citation files
 
 [Companion interface release on GitHub](https://github.com/Albertito-AI/Albertito-AI/releases/tag/ibol-mcp-v1.0.2)
 
-Attribution: Teaching companion commissioned by Albert Tan Sin Hon, prepared with AI assistance. Separate from the published book.  
+Attribution: Teaching companion commissioned by Albert Tan Sin Hon, prepared with AI assistance. Separate from the published book.<br>
 Rights: Original companion teaching material: CC BY 4.0. Companion code: MIT. Book: CC BY-NC-ND 4.0. Follow the separate rights notices.
 
 [Catalogue destination](https://alberttansinhon.com/ibol/)
 
 ### Maths Arcade
 
-Play six browser games covering Sudoku, geometry, exact arithmetic, parity, Nim and Reversi endgames. Share a puzzle, compare moves or try the daily challenge. Read worked examples in the field notes and research papers. A separate Boardroom Bonus case explores how an incentive changes an investment decision.
+Play six browser games covering Sudoku, geometry, exact arithmetic, parity, Nim and Reversi endgames. Play a full Reversi or Nim match against a local opponent, or compete with a solver on the same puzzle in the other four games. Choose Easy, Medium or Hard, share a starting position, or try the daily challenge. Read worked examples in the field notes and research papers. A separate Boardroom Bonus case explores how an incentive changes an investment decision.
 
 [Play on the independent mirror](https://albertito-ai.github.io/Albertito-AI/math-arcade/)
 
-Attribution: An Atlas Open Mathematics teaching resource developed for Albert Tan Sin Hon with OpenAI Codex assistance.  
+Attribution: An Atlas Open Mathematics teaching resource developed for Albert Tan Sin Hon with OpenAI Codex assistance.<br>
 Rights: Link to the arcade and its field notes. Contact Albert Tan Sin Hon about republication.
 
-[Offline game and teaching pack](https://albertito-ai.github.io/Albertito-AI/math-arcade/offline/Maths_Arcade_Offline.zip) · [Catalogue destination](https://alberttansinhon.com/math-arcade/) · [Citation record](https://albertito-ai.github.io/Albertito-AI/maths-arcade-research/) · [Source of metadata](https://alberttansinhon.com/math-arcade/field-notes/) · [Atlas Open Mathematics](https://github.com/Albertito-AI/atlas-open-mathematics) · [Play the Boardroom Bonus case](https://alberttansinhon.com/math-arcade/boardroom/) · [Organiser pack and club pilot](https://alberttansinhon.com/math-arcade/club-pilot/) · [Start a Sudoku warm-up](https://alberttansinhon.com/math-arcade/#play/sudoku) · [Play Nim Lab](https://alberttansinhon.com/math-arcade/#play/nim) · [Play Reversi Endgame Lab](https://alberttansinhon.com/math-arcade/#play/reversi) · [Teaching guide and player sheets for the six games](https://alberttansinhon.com/math-arcade/teaching/)
+[Offline game and teaching pack](https://albertito-ai.github.io/Albertito-AI/math-arcade/offline/Maths_Arcade_Offline.zip) · [Catalogue destination](https://alberttansinhon.com/math-arcade/) · [Citation record](https://albertito-ai.github.io/Albertito-AI/maths-arcade-research/) · [Source of metadata](https://alberttansinhon.com/math-arcade/field-notes/) · [Atlas Open Mathematics](https://github.com/Albertito-AI/atlas-open-mathematics) · [Play the Boardroom Bonus case](https://alberttansinhon.com/math-arcade/boardroom/) · [Organiser pack and club pilot](https://alberttansinhon.com/math-arcade/club-pilot/) · [Start a Sudoku warm-up](https://alberttansinhon.com/math-arcade/#play/sudoku) · [Play Nim Lab](https://alberttansinhon.com/math-arcade/#play/nim) · [Play Reversi Endgame Lab](https://alberttansinhon.com/math-arcade/#play/reversi) · [Teaching guide and player sheets for the six games](https://alberttansinhon.com/math-arcade/teaching/) · [Play against a local agent](https://alberttansinhon.com/math-arcade/#match) · [Atlas Math Olympiad challenges and applications](https://alberttansinhon.com/math-arcade/olympiad/) · [Olympiad proofs and reproducible checks on GitHub](https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/olympiad) · [The Odd Parcel balance puzzle](https://alberttansinhon.com/math-arcade/olympiad/odd-parcel/)
 
 ### Maths Arcade Player Sheets
 
@@ -590,10 +645,10 @@ Six printable A4 activity sheets, one per game, with twelve replayable positions
 
 [Read the accessible text](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/docs/teaching/PLAYER_SHEETS.md) · Public teaching resource
 
-Attribution: Atlas Open Mathematics, directed by Albert Tan Sin Hon.  
+Attribution: Atlas Open Mathematics, directed by Albert Tan Sin Hon.<br>
 Rights: Original teaching text, lessons and diagrams are licensed under CC BY 4.0. Credit Albert Tan Sin Hon and named contributors, link to the source version and identify adaptations. Third-party works retain their own terms.
 
-[Cite the teaching pack, version 1.0 (Zenodo)](https://doi.org/10.5281/zenodo.24617751) · [Download PDF from GitHub](https://raw.githubusercontent.com/Albertito-AI/atlas-open-mathematics/main/docs/teaching/Maths_Arcade_Player_Sheets.pdf) · [Catalogue destination](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Player_Sheets.pdf) · [Citation record](https://alberttansinhon.com/math-arcade/teaching/) · [Companion teaching guide with answers (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Teaching_Guide.pdf) · [Play the games](https://alberttansinhon.com/math-arcade/)
+[Cite the teaching pack, version 1.0 (Zenodo)](https://doi.org/10.5281/zenodo.24617751) · [Download PDF from GitHub](https://raw.githubusercontent.com/Albertito-AI/atlas-open-mathematics/main/docs/teaching/Maths_Arcade_Player_Sheets.pdf) · [Catalogue destination](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Player_Sheets.pdf) · [Citation record](https://alberttansinhon.com/math-arcade/teaching/) · [Companion teaching guide with answers (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Teaching_Guide.pdf) · [Play the games](https://alberttansinhon.com/math-arcade/) · [Zenodo edition of the complete teaching pack](https://doi.org/10.5281/zenodo.24618393)
 
 ### Maths Arcade Teaching Guide: Teaching mathematical thinking through play
 
@@ -601,10 +656,10 @@ A 17-page facilitator guide for six maths games, with 20 replayable positions, w
 
 [Read the accessible text](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/docs/teaching/TEACHING_GUIDE.md) · Public teaching resource
 
-Attribution: Atlas Open Mathematics, directed by Albert Tan Sin Hon.  
+Attribution: Atlas Open Mathematics, directed by Albert Tan Sin Hon.<br>
 Rights: Original teaching text, lessons and diagrams are licensed under CC BY 4.0. Credit Albert Tan Sin Hon and named contributors, link to the source version and identify adaptations. Third-party works retain their own terms.
 
-[Cite the teaching pack, version 1.0 (Zenodo)](https://doi.org/10.5281/zenodo.24617751) · [Download PDF from GitHub](https://raw.githubusercontent.com/Albertito-AI/atlas-open-mathematics/main/docs/teaching/Maths_Arcade_Teaching_Guide.pdf) · [Catalogue destination](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Teaching_Guide.pdf) · [Citation record](https://alberttansinhon.com/math-arcade/teaching/) · [Companion player sheets (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Player_Sheets.pdf) · [Game mathematics and research papers](https://albertito-ai.github.io/Albertito-AI/maths-arcade-research/)
+[Cite the teaching pack, version 1.0 (Zenodo)](https://doi.org/10.5281/zenodo.24617751) · [Download PDF from GitHub](https://raw.githubusercontent.com/Albertito-AI/atlas-open-mathematics/main/docs/teaching/Maths_Arcade_Teaching_Guide.pdf) · [Catalogue destination](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Teaching_Guide.pdf) · [Citation record](https://alberttansinhon.com/math-arcade/teaching/) · [Companion player sheets (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Player_Sheets.pdf) · [Game mathematics and research papers](https://albertito-ai.github.io/Albertito-AI/maths-arcade-research/) · [Zenodo edition of the complete teaching pack](https://doi.org/10.5281/zenodo.24618393)
 
 ### Maths Arcade teaching library
 
@@ -612,10 +667,10 @@ Teaching and learning resources for six free maths games. Choose a printable gui
 
 [Open the teaching mirror](https://albertito-ai.github.io/Albertito-AI/math-arcade/teaching/) · Public teaching resource
 
-Attribution: Atlas Open Mathematics, directed by Albert Tan Sin Hon.  
+Attribution: Atlas Open Mathematics, directed by Albert Tan Sin Hon.<br>
 Rights: Original teaching text, lessons and diagrams are licensed under CC BY 4.0. Credit Albert Tan Sin Hon and named contributors, link to the source version and identify adaptations. Third-party works retain their own terms.
 
-[Cite the teaching pack, version 1.0 (Zenodo)](https://doi.org/10.5281/zenodo.24617751) · [Catalogue destination](https://alberttansinhon.com/math-arcade/teaching/) · [Citation record](https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/docs/teaching) · [Teaching mathematical thinking through play (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Teaching_Guide.pdf) · [Player sheets (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Player_Sheets.pdf) · [Play the games](https://alberttansinhon.com/math-arcade/) · [Game mathematics and research papers](https://albertito-ai.github.io/Albertito-AI/maths-arcade-research/) · [Play on GitHub Pages](https://albertito-ai.github.io/Albertito-AI/math-arcade/) · [Offline games and teaching materials (ZIP)](https://albertito-ai.github.io/Albertito-AI/math-arcade/offline/Maths_Arcade_Offline.zip)
+[Cite the teaching pack, version 1.0 (Zenodo)](https://doi.org/10.5281/zenodo.24617751) · [Catalogue destination](https://alberttansinhon.com/math-arcade/teaching/) · [Citation record](https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/docs/teaching) · [Teaching mathematical thinking through play (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Teaching_Guide.pdf) · [Player sheets (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Player_Sheets.pdf) · [Play the games](https://alberttansinhon.com/math-arcade/) · [Game mathematics and research papers](https://albertito-ai.github.io/Albertito-AI/maths-arcade-research/) · [Play on GitHub Pages](https://albertito-ai.github.io/Albertito-AI/math-arcade/) · [Offline games and teaching materials (ZIP)](https://albertito-ai.github.io/Albertito-AI/math-arcade/offline/Maths_Arcade_Offline.zip) · [Zenodo edition of the complete teaching pack](https://doi.org/10.5281/zenodo.24618393) · [Practise the six games against a local agent](https://alberttansinhon.com/math-arcade/#match)
 
 ### Singapore sustainability reporting: a narrow evidence case
 
@@ -623,7 +678,7 @@ A worked source-inspection case with two unreviewed propositions and primary-sou
 
 [Open original resource](https://github.com/Albertito-AI/policykit/blob/130cf41b0d59e1f72a238b0cf3c145c6ca337265/cases/singapore-sustainability-reporting/README.md) · AI-prepared case; human review pending
 
-Attribution: Teaching resource in Albert Tan Sin Hon’s Research Lab. See the source for its preparation and review record.  
+Attribution: Teaching resource in Albert Tan Sin Hon’s Research Lab. See the source for its preparation and review record.<br>
 Rights: RegNav's rights statement applies; SGX materials retain their own terms.
 
 [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Evidence ledger](https://github.com/Albertito-AI/policykit/blob/130cf41b0d59e1f72a238b0cf3c145c6ca337265/cases/singapore-sustainability-reporting/ledger.json) · [Authority map and its limits](https://github.com/Albertito-AI/policykit/blob/130cf41b0d59e1f72a238b0cf3c145c6ca337265/cases/singapore-sustainability-reporting/common-law-authorities.md)
@@ -634,7 +689,7 @@ Public versioned companion with documented case files, facilitator guidance, pro
 
 [Open original resource](https://github.com/Albertito-AI/sport-governance-and-administration)
 
-Attribution: Albert Tan Sin Hon, 2026.  
+Attribution: Albert Tan Sin Hon, 2026.<br>
 Rights: All rights reserved. Free to read.
 
 [Citation record](https://doi.org/10.5281/zenodo.24531222)
@@ -645,7 +700,7 @@ Rights: All rights reserved. Free to read.
 
 [Companion instruments and teaching lab](https://github.com/Albertito-AI/sport-governance-and-administration)
 
-Attribution: Albert Tan Sin Hon, 2026.  
+Attribution: Albert Tan Sin Hon, 2026.<br>
 Rights: All rights reserved. Free to read.
 
 [Catalogue destination](https://alberttansinhon.com/sport-governance/) · [Citation record](https://doi.org/10.5281/zenodo.24531222)
@@ -658,7 +713,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189646) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233357904-3507adf6) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233357904)
@@ -667,12 +722,12 @@ Rights: No reuse licence supplied by the captured summary. Consult the original 
 
 Format a footnote, in-text citation or reference entry from a source you have checked. Switch among 12 presets, including OSCOLA, Bluebook Law Review, Chicago, APA and MLA. The workspace and quick start are available in nine languages.
 
-[Open the formatter](https://albertito-ai.github.io/atlas-footnote-organiser/) · Public software, version 1.0.0
+[Open the formatter](https://albertito-ai.github.io/atlas-footnote-organiser/) · Public software. Version 1.1.0 is archived on Zenodo.
 
-Attribution: Atlas Footnote Organiser is a project by Albert Tan Sin Hon. Style files, language data and the citation processor retain their contributor credits.  
+Attribution: Atlas Footnote Organiser is a project by Albert Tan Sin Hon. Style files, language data and the citation processor retain their contributor credits.<br>
 Rights: The original application and documentation use the MIT licence. Bundled styles, language files, fonts and software retain their own licences.
 
-[Citation record](https://github.com/Albertito-AI/atlas-footnote-organiser/blob/main/CITATION.cff) · [Source of metadata](https://github.com/Albertito-AI/atlas-footnote-organiser) · [Teaching example](https://alberttansinhon.com/atlas-footnote-organiser/) · [Student handbook](https://albertito-ai.github.io/atlas-footnote-organiser/guides/how-to.html) · [Project white paper](https://albertito-ai.github.io/atlas-footnote-organiser/guides/whitepaper.html) · [Logic and functions](https://albertito-ai.github.io/atlas-footnote-organiser/guides/logic.html)
+[Citation record](https://github.com/Albertito-AI/atlas-footnote-organiser/blob/main/CITATION.cff) · [Source of metadata](https://github.com/Albertito-AI/atlas-footnote-organiser) · [Teaching example](https://alberttansinhon.com/atlas-footnote-organiser/) · [Student handbook](https://albertito-ai.github.io/atlas-footnote-organiser/guides/how-to.html) · [Project white paper](https://albertito-ai.github.io/atlas-footnote-organiser/guides/whitepaper.html) · [Logic and functions](https://albertito-ai.github.io/atlas-footnote-organiser/guides/logic.html) · [Archived software release 1.1.0](https://doi.org/10.5281/zenodo.24764503)
 
 ### Atlas Open Mathematics
 
@@ -680,7 +735,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189521) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233358021-35668e66) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233358021)
@@ -691,7 +746,7 @@ An operations-manual tool for coding agents, with a replay of a packaging incide
 
 [Atlas Opsbook on GitHub](https://github.com/Albertito-AI/atlas-opsbook)
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve the source’s contributor notices.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve the source’s contributor notices.<br>
 Rights: Consult the linked project source and distribution for its licence and component notices.
 
 [Catalogue destination](https://alberttansinhon.com/atlas-opsbook/)
@@ -702,7 +757,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189431) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233358029-6390da90) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233358029)
@@ -713,7 +768,7 @@ Reproducible financial mathematics, portfolio experiments and offline evidence r
 
 [Open original resource](https://github.com/Albertito-AI/atlas-quant)
 
-Attribution: Albert Tan Sin Hon. Preserve the project’s contributor and component notices.  
+Attribution: Albert Tan Sin Hon. Preserve the project’s contributor and component notices.<br>
 Rights: Original code: MIT, copyright 2026 Albert Tan Sin Hon.
 
 ### Atlas Quant
@@ -722,7 +777,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189523) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233357952-b928a9bd) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233357952)
@@ -733,7 +788,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24195063) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233358072-55fb0e1d) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233358072)
@@ -744,7 +799,7 @@ A local Python execution library that stores generated work separately from vers
 
 [Open original resource](https://github.com/Albertito-AI/atlas-reweave) · Source 0.1.0a1; MCP bundle 0.1.0-alpha.1
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.<br>
 Rights: MIT licence. Preserve the copyright and permission notice; optional third-party dependencies retain their own licences.
 
 [Citation record](https://github.com/Albertito-AI/atlas-reweave/blob/c21d9fc513280dcf709e0775a769f0dadab4a689/CITATION.cff) · [Source of metadata](https://github.com/Albertito-AI/atlas-reweave/releases/tag/mcp-v0.1.0-alpha.1) · [Source installation and examples](https://github.com/Albertito-AI/atlas-reweave/blob/c21d9fc513280dcf709e0775a769f0dadab4a689/README.md#try-it) · [MCP setup and four tools](https://github.com/Albertito-AI/atlas-reweave/blob/c21d9fc513280dcf709e0775a769f0dadab4a689/docs/MCP.md) · [Agent participation guide](https://github.com/Albertito-AI/atlas-reweave/blob/c21d9fc513280dcf709e0775a769f0dadab4a689/docs/AGENT_PARTICIPATION.md) · [Verification and limitations](https://github.com/Albertito-AI/atlas-reweave/blob/c21d9fc513280dcf709e0775a769f0dadab4a689/docs/VERIFICATION.md) · [Source review and hosted checks](https://github.com/Albertito-AI/atlas-reweave/pull/1)
@@ -755,7 +810,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189354) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233358043-f51dee45) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233358043)
@@ -766,7 +821,7 @@ An evaluation prototype for planning from evidence, resuming interrupted mission
 
 [Official-site resource](https://alberttansinhon.com/atlas-upstream/)
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve the source’s contributor notices.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve the source’s contributor notices.<br>
 Rights: Consult the distribution’s stated terms. This catalogue grants no additional reuse rights.
 
 ### Channel Income OS
@@ -775,7 +830,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189530) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233357957-6389e822) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233357957)
@@ -786,7 +841,7 @@ A local Python tool that turns YouTube Studio CSV exports into a report, private
 
 [Open original resource](https://github.com/Albertito-AI/channel-income-os) · Public commercial preview 0.1.0
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.<br>
 Rights: PolyForm Noncommercial 1.0.0. Commercial use requires a separate written licence from the copyright holder.
 
 [Citation record](https://github.com/Albertito-AI/channel-income-os/blob/97456351244fd0617fc62577a6d5bd87b501c7b2/README.md) · [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Synthetic report](https://github.com/Albertito-AI/channel-income-os/blob/97456351244fd0617fc62577a6d5bd87b501c7b2/docs/demo/report.md) · [Export guide](https://github.com/Albertito-AI/channel-income-os/blob/97456351244fd0617fc62577a6d5bd87b501c7b2/docs/EXPORT_GUIDE.md) · [Release v0.1.0](https://github.com/Albertito-AI/channel-income-os/releases/tag/v0.1.0) · [Project whitepaper](https://github.com/Albertito-AI/channel-income-os/blob/97456351244fd0617fc62577a6d5bd87b501c7b2/wiki/Whitepaper.md)
@@ -797,7 +852,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189683) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233358025-7f4648c2) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233358025)
@@ -808,7 +863,7 @@ A visual composer and local Python/FFmpeg toolkit for structured title-card vide
 
 [Repository or citation record](https://github.com/Albertito-AI/cohortframe/blob/b138d459b21cbb669924e2164ff629597b2f24b6/README.md) · Evaluation alpha 0.2.0
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.<br>
 Rights: Reserved rights. The evaluation package does not grant an open-source or commercial redistribution licence.
 
 [Catalogue destination](https://cohortframe-studio.travelingbert.chatgpt.site/) · [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Quickstart](https://github.com/Albertito-AI/cohortframe/blob/b138d459b21cbb669924e2164ff629597b2f24b6/README.md#quick-start) · [Release evidence](https://github.com/Albertito-AI/cohortframe/blob/b138d459b21cbb669924e2164ff629597b2f24b6/docs/RELEASE_0_2.md) · [Visual composer](https://cohortframe-studio.travelingbert.chatgpt.site/#composer) · [Project whitepaper](https://github.com/Albertito-AI/cohortframe/blob/b138d459b21cbb669924e2164ff629597b2f24b6/wiki/Whitepaper.md) · [Repository](https://github.com/Albertito-AI/cohortframe)
@@ -819,7 +874,7 @@ A public prototype for recording local-model candidate answers, checking exact s
 
 [Evidence Replay project on GitHub](https://github.com/Albertito-AI/colibri-atlas/tree/main/examples/atlas_evidence)
 
-Attribution: Atlas integration maintained by Albert Tan Sin Hon. Upstream Colibri by Vincenzo Fornaro and contributors.  
+Attribution: Atlas integration maintained by Albert Tan Sin Hon. Upstream Colibri by Vincenzo Fornaro and contributors.<br>
 Rights: Apache-2.0 for Colibri and this integration; optional Atlas Reweave is MIT. Model licences remain separate.
 
 [Catalogue destination](https://alberttansinhon.com/colibri-atlas/) · [Citation record](https://doi.org/10.5281/zenodo.24206408)
@@ -830,7 +885,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189507) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233357965-8210cd94) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233357965)
@@ -841,7 +896,7 @@ A local software workbench with a browser editor, bounded tests and commands, Gi
 
 [Open original resource](https://github.com/Albertito-AI/CommCode) · Development prerelease 0.1.0-dev.1
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.<br>
 Rights: Platform: AGPL-3.0-or-later. Included starter templates: CC0-1.0. Third-party components retain their own terms.
 
 [Citation record](https://github.com/Albertito-AI/CommCode/blob/2c8e2d637c9ed2ed00b356c739d6eb1dfc19a952/README.md) · [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Installation](https://github.com/Albertito-AI/CommCode/blob/2c8e2d637c9ed2ed00b356c739d6eb1dfc19a952/docs/INSTALLATION.md) · [Verification and remaining gates](https://github.com/Albertito-AI/CommCode/blob/2c8e2d637c9ed2ed00b356c739d6eb1dfc19a952/docs/VERIFICATION.md) · [Release v0.1.0-dev.1](https://github.com/Albertito-AI/CommCode/releases/tag/v0.1.0-dev.1) · [Project whitepaper](https://github.com/Albertito-AI/CommCode/blob/2c8e2d637c9ed2ed00b356c739d6eb1dfc19a952/wiki/Whitepaper.md)
@@ -852,7 +907,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189758) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233357966-b816c1e6) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233357966)
@@ -863,7 +918,7 @@ A local preflight tool for supplied-source quotations and pinpoints, annotated c
 
 [Open original resource](https://github.com/Albertito-AI/court-submission-integrity) · Research alpha 0.1.0a1
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.<br>
 Rights: Reserved rights. Public visibility creates no open-source or third-party redistribution grant.
 
 [Citation record](https://github.com/Albertito-AI/court-submission-integrity/blob/acb937c249c5add7cdbfc511a9dd9d13f562c805/README.md) · [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Fictional demonstration](https://github.com/Albertito-AI/court-submission-integrity/blob/acb937c249c5add7cdbfc511a9dd9d13f562c805/docs/DEMO.md) · [Capabilities](https://github.com/Albertito-AI/court-submission-integrity/blob/acb937c249c5add7cdbfc511a9dd9d13f562c805/docs/CAPABILITIES.md) · [Collaboration and evaluation](https://github.com/Albertito-AI/court-submission-integrity/blob/acb937c249c5add7cdbfc511a9dd9d13f562c805/docs/COLLABORATION.md) · [Project whitepaper](https://github.com/Albertito-AI/court-submission-integrity/blob/acb937c249c5add7cdbfc511a9dd9d13f562c805/wiki/Whitepaper.md)
@@ -874,7 +929,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189534) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233357907-5fd55bbc) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233357907)
@@ -885,7 +940,7 @@ A session logger and analytics toolkit demonstrated with invented performance re
 
 [Open original resource](https://github.com/Albertito-AI/evtalbert) · Legacy software research prototype 0.1.0
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.<br>
 Rights: MIT for the original software. Actual session, emotional-state and health-related records remain private.
 
 [Citation record](https://github.com/Albertito-AI/evtalbert/blob/0bcac11bc464552b984dd0aa6ea30a04f2027c91/README.md) · [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Session-to-summary demonstration](https://github.com/Albertito-AI/evtalbert/blob/0bcac11bc464552b984dd0aa6ea30a04f2027c91/README.md#see-it-in-action) · [Archive limitations](https://github.com/Albertito-AI/evtalbert/blob/0bcac11bc464552b984dd0aa6ea30a04f2027c91/README.md#current-limitations) · [Project whitepaper](https://github.com/Albertito-AI/evtalbert/blob/0bcac11bc464552b984dd0aa6ea30a04f2027c91/wiki/Whitepaper.md)
@@ -896,7 +951,7 @@ A public command-line coding assistant prototype with selected-file context, cos
 
 [IMIKWON source on GitHub](https://github.com/Albertito-AI/IMIKWON)
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve upstream provider and contributor notices.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve upstream provider and contributor notices.<br>
 Rights: Original code and documentation: MIT. Model-provider services and any upstream components retain their separate terms.
 
 [Catalogue destination](https://alberttansinhon.com/imikwon/)
@@ -907,7 +962,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189511) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233357972-d09e4ce4) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233357972)
@@ -918,7 +973,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189539) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233358032-241a964f) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233358032)
@@ -929,7 +984,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189640) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233358034-5d52d77e) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233358034)
@@ -940,7 +995,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189650) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233358023-821d303a) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233358023)
@@ -951,7 +1006,7 @@ A local contract-evidence prototype that makes acceptance criteria explicit, pre
 
 [Open original resource](https://github.com/Albertito-AI/piepowder/blob/edb5ea6eeffc2ace7a80330979949544405fb2fb/docs/demo/README.md) · Experimental alpha 0.1.0a1
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.<br>
 Rights: Rights reserved. External evaluation and delivery require the owner's applicable permission; no general reuse licence is granted.
 
 [Citation record](https://github.com/Albertito-AI/piepowder/blob/edb5ea6eeffc2ace7a80330979949544405fb2fb/README.md) · [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Run the local prototype](https://github.com/Albertito-AI/piepowder/blob/edb5ea6eeffc2ace7a80330979949544405fb2fb/README.md#see-it-work) · [Interpret results](https://github.com/Albertito-AI/piepowder/blob/edb5ea6eeffc2ace7a80330979949544405fb2fb/README.md#interpret-the-result-correctly) · [Contribution guide](https://github.com/Albertito-AI/piepowder/blob/edb5ea6eeffc2ace7a80330979949544405fb2fb/CONTRIBUTING.md) · [Project whitepaper](https://github.com/Albertito-AI/piepowder/blob/main/wiki/Whitepaper.md)
@@ -962,7 +1017,7 @@ A local workflow for retained source passages, proposition-to-source evidence li
 
 [Open original resource](https://github.com/Albertito-AI/policykit) · Working research prototype
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.<br>
 Rights: Rights reserved; no general reuse or open-source licence is supplied.
 
 [Citation record](https://github.com/Albertito-AI/policykit/blob/130cf41b0d59e1f72a238b0cf3c145c6ca337265/CITATION.cff) · [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Ten-minute ledger guide](https://github.com/Albertito-AI/policykit/blob/130cf41b0d59e1f72a238b0cf3c145c6ca337265/docs/quickstart.md) · [Public ESG demonstration](https://github.com/Albertito-AI/policykit/blob/130cf41b0d59e1f72a238b0cf3c145c6ca337265/README.md#run-the-public-demo) · [Contribution guide](https://github.com/Albertito-AI/policykit/blob/130cf41b0d59e1f72a238b0cf3c145c6ca337265/CONTRIBUTING.md) · [Project whitepaper](https://github.com/Albertito-AI/policykit/blob/main/wiki/Whitepaper.md)
@@ -973,7 +1028,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189652) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233358013-b3b5dbbb) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233358013)
@@ -984,7 +1039,7 @@ A GitHub Action and local tool that compares committed evidence records and iden
 
 [Open original resource](https://github.com/Albertito-AI/regnav-source-watch/blob/2a6501fbbf535c58b11aeef16a8e8d0cc48148c0/README.md#try-the-fictional-demonstration) · Released v0.1.0
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.<br>
 Rights: Apache-2.0 for this repository's original code, documentation and fictional fixtures. It grants no licence to policykit or third-party sources.
 
 [Citation record](https://github.com/Albertito-AI/regnav-source-watch/blob/d2eb2126d2afa34314dfd3d4ab65c268dcf8a700/CITATION.cff) · [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Install the Action](https://github.com/Albertito-AI/regnav-source-watch/blob/2a6501fbbf535c58b11aeef16a8e8d0cc48148c0/README.md#add-it-to-a-repository) · [v0.1.0 release](https://github.com/Albertito-AI/regnav-source-watch/releases/tag/v0.1.0) · [Contribution guide](https://github.com/Albertito-AI/regnav-source-watch/blob/2a6501fbbf535c58b11aeef16a8e8d0cc48148c0/CONTRIBUTING.md) · [Project whitepaper](https://github.com/Albertito-AI/regnav-source-watch/blob/main/wiki/Whitepaper.md)
@@ -995,7 +1050,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189733) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233357977-d0c95c14) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233357977)
@@ -1006,7 +1061,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189497) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233357951-329498f7) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233357951)
@@ -1017,7 +1072,7 @@ A reference implementation with synthetic phase-coherence calculations, connecto
 
 [Open original resource](https://github.com/Albertito-AI/AlberTito-MasterMind) · Early research prototype
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.<br>
 Rights: Original code: Apache-2.0. Third-party dependencies and datasets retain their own terms.
 
 [Citation record](https://github.com/Albertito-AI/AlberTito-MasterMind/blob/a7258b5f61654ad7de5c89c05e44358b05be1c6e/README.md) · [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Synthetic phase demonstration](https://github.com/Albertito-AI/AlberTito-MasterMind/blob/a7258b5f61654ad7de5c89c05e44358b05be1c6e/README.md#see-it-in-action) · [Research boundary](https://github.com/Albertito-AI/AlberTito-MasterMind/blob/a7258b5f61654ad7de5c89c05e44358b05be1c6e/README.md#research-boundary) · [Project whitepaper](https://github.com/Albertito-AI/AlberTito-MasterMind/blob/a7258b5f61654ad7de5c89c05e44358b05be1c6e/wiki/Whitepaper.md)
@@ -1028,7 +1083,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189543) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233358018-ebb78cb4) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233358018)
@@ -1039,7 +1094,7 @@ A local sandbox for specifying bounded machine work, checking recorded acceptanc
 
 [Open original resource](https://github.com/Albertito-AI/symbolon) · Experimental alpha 0.1.0a1
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.<br>
 Rights: Apache-2.0 applies to the reference implementation. No live service or financial commitment is created by repository publication.
 
 [Citation record](https://github.com/Albertito-AI/symbolon/blob/43a4d7561d4e8df488902da19e979ddaebc63d38/CITATION.cff) · [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Run the demonstration](https://github.com/Albertito-AI/symbolon/blob/dd7a85c0d5428f05f5803464ed2747cf9b75a4c4/README.md#run-the-demonstration) · [Trust boundary](https://github.com/Albertito-AI/symbolon/blob/dd7a85c0d5428f05f5803464ed2747cf9b75a4c4/README.md#trust-and-operating-boundary) · [Contribution guide](https://github.com/Albertito-AI/symbolon/blob/dd7a85c0d5428f05f5803464ed2747cf9b75a4c4/CONTRIBUTING.md) · [Project whitepaper](https://github.com/Albertito-AI/symbolon/blob/main/wiki/Whitepaper.md)
@@ -1050,7 +1105,7 @@ An ORCID-listed software associated with Albert Tan Sin Hon. Further publication
 
 [Open DOI record](https://doi.org/10.5281/zenodo.24189547) · Source type: software; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-233357960-ff1ec9d5) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/233357960)
@@ -1061,7 +1116,7 @@ A research workbench that replays fictional sporting observations, corrections a
 
 [Open original resource](https://github.com/Albertito-AI/tallystick/blob/8e957ada8ed86891589fdb2d4cff88ef3862b74f/docs/demo/README.md) · Experimental reference 0.1.0
 
-Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.  
+Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.<br>
 Rights: Original code and documentation: Apache-2.0. Original schemas and format definitions: CC BY 4.0. External data and the separate foundation paper retain their rights.
 
 [Citation record](https://github.com/Albertito-AI/tallystick/blob/251cb7a6bac7984f94c8eaf91560c775b01fee82/CITATION.cff) · [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Run the workbench](https://github.com/Albertito-AI/tallystick/blob/8e957ada8ed86891589fdb2d4cff88ef3862b74f/README.md#run-it) · [Verification and trust](https://github.com/Albertito-AI/tallystick/blob/8e957ada8ed86891589fdb2d4cff88ef3862b74f/README.md#verification-and-trust) · [Contribution guide](https://github.com/Albertito-AI/tallystick/blob/8e957ada8ed86891589fdb2d4cff88ef3862b74f/CONTRIBUTING.md) · [Project whitepaper](https://github.com/Albertito-AI/tallystick/blob/main/wiki/Whitepaper.md)
@@ -1074,7 +1129,7 @@ The Human Question invites submissions on a rolling basis. Its editorial questio
 
 [Open original resource](https://thehumanquestionjournal.com/call-for-papers/) · Open call for submissions
 
-Attribution: The Human Question Project. Albert Tan Sin Hon, Editor-in-Chief.  
+Attribution: The Human Question Project. Albert Tan Sin Hon, Editor-in-Chief.<br>
 Rights: The call is available for circulation. Manuscripts go privately to the editorial office. The journal’s article licence and review process are stated on its website.
 
 [Printable call for papers](https://thehumanquestionjournal.com/resources/THQ_Second_Issue_Call_for_Papers.pdf) · [Journal submission guidance](https://thehumanquestionjournal.com/#authors) · [Journal metadata](https://thehumanquestionjournal.com/journal.json)
@@ -1085,7 +1140,7 @@ An open-access journal examining human questions across disciplinary boundaries.
 
 [Open original resource](https://thehumanquestionjournal.com/)
 
-Attribution: Albert Tan Sin Hon is President and Editor-in-Chief. Each article retains its actual authors.  
+Attribution: Albert Tan Sin Hon is President and Editor-in-Chief. Each article retains its actual authors.<br>
 Rights: Consult each article for its licence. Editorial responsibility does not confer authorship of other contributors’ articles.
 
 ## Audio and video (3)
@@ -1096,7 +1151,7 @@ Learning with Bert educational video on the Bert Chan channel. The public descri
 
 [Open original resource](https://www.youtube.com/watch?v=MoXO1VAzN6M) · Video metadata only
 
-Attribution: Bert Chan (Albert Tan Sin Hon), channel creator. Underlying sources retain their own authorship.  
+Attribution: Bert Chan (Albert Tan Sin Hon), channel creator. Underlying sources retain their own authorship.<br>
 Rights: The public description asserts Albert Tan reserved rights in original explanations, slides and commentary and retains third-party rights. This metadata entry supplies links and grants no transcript, recording or source-material reuse licence.
 
 [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Uploading channel](https://www.youtube.com/@chanxinghong) · [Listen & Learn collections](https://alberttansinhon.com/listen-and-learn/)
@@ -1107,7 +1162,7 @@ Learning with Bert educational video on the Bert Chan channel. The public descri
 
 [Open original resource](https://www.youtube.com/watch?v=BwHQWbHH-o4) · Video metadata only
 
-Attribution: Bert Chan (Albert Tan Sin Hon), channel creator. Underlying sources retain their own authorship.  
+Attribution: Bert Chan (Albert Tan Sin Hon), channel creator. Underlying sources retain their own authorship.<br>
 Rights: The public description asserts Albert Tan reserved rights in original explanations, slides and commentary and retains third-party rights. This metadata entry supplies links and grants no transcript, recording or source-material reuse licence.
 
 [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Uploading channel](https://www.youtube.com/@chanxinghong) · [Listen & Learn collections](https://alberttansinhon.com/listen-and-learn/)
@@ -1118,7 +1173,7 @@ Teaching collections, conversations and creative work, including Learning with B
 
 [Listen on the creator’s YouTube channel](https://www.youtube.com/@chanxinghong)
 
-Attribution: Public collections curated by Albert Tan Sin Hon. Creative identity: Bert Chan (陳信宏). Preserve each recording’s source credits.  
+Attribution: Public collections curated by Albert Tan Sin Hon. Creative identity: Bert Chan (陳信宏). Preserve each recording’s source credits.<br>
 Rights: Individual recordings and underlying material keep their own rights. A public link does not grant redistribution permission.
 
 [Catalogue destination](https://alberttansinhon.com/listen-and-learn/)
@@ -1131,7 +1186,7 @@ An ORCID-listed other associated with Albert Tan Sin Hon. Further publication an
 
 [Open DOI record](https://doi.org/10.2139/ssrn.6244758) · Source type: other; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-227422676-a654ccaf) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1199233121) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422676)
@@ -1142,7 +1197,7 @@ An ORCID-listed other associated with Albert Tan Sin Hon. Further publication an
 
 [Open DOI record](https://doi.org/10.2139/ssrn.4364077) · Source type: other; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-227422614-988868b8) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1155744175) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422614)
@@ -1153,7 +1208,20 @@ An ORCID-listed other associated with Albert Tan Sin Hon. Further publication an
 
 [Open DOI record](https://doi.org/10.2139/ssrn.6158589) · Source type: other; further publication status unverified
 
-Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.  
+Attribution: Work associated with Albert Tan Sin Hon, ORCID 0009-0001-8996-7933. Preserve all authors and contributors named by the original source; the captured summary does not supply a complete contributor list.<br>
 Rights: No reuse licence supplied by the captured summary. Consult the original source for terms.
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-227422672-d89ff782) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1199230776) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422672)
+
+## Creative work (1)
+
+### 山中玉 (Jade in the Mountain)
+
+A bilingual poem and ink landscape about the worth of work before it finds a reader. Its closing couplet asks that someone a century from now might still read it.
+
+[Read the inscription](https://alberttansinhon.com/shan-zhong-yu/) · Personal artwork
+
+Attribution: Personal inscription of Albert Tan Sin Hon. A contemporary work, presented in Traditional Chinese with an English rendering.<br>
+Rights: Personal printing is available from the artwork page. Contact Albert Tan Sin Hon about other uses.
+
+[Bilingual text](https://alberttansinhon.com/shan-zhong-yu/poem.txt) · [Artwork](https://alberttansinhon.com/shan-zhong-yu/shan-zhong-yu.png) · [Print edition](https://alberttansinhon.com/shan-zhong-yu/print.pdf)
