@@ -8,31 +8,21 @@ One of my papers begins with a different problem. An older person depends on a l
 > *Flowing waters compete to arrive first. Green mountains compete to endure.*<br>
 > [山中玉 · Jade in the Mountain](https://alberttansinhon.com/shan-zhong-yu/) · [Read the inscription on GitHub](docs/SHAN_ZHONG_YU.md)
 
-[Read the disclosure article](https://doi.org/10.1163/22134514-bja10122) · [Explore the Singapore and Thailand source data](https://github.com/Albertito-AI/sg-th-disclosure-data) · [Read the eldercare article](https://doi.org/10.35295/osls.iisl.2833) · [Listen to Bert Chan](https://www.youtube.com/@chanxinghong)
+My essay [*In Whose Keeping?*](https://doi.org/10.5281/zenodo.25156627) returns to a reader I imagined a hundred years from now. She has written seven characters in the margin, 「此處恐怕說錯了」. I had supplied the English pronoun “he”. She had supplied no pronoun at all. [Read the preprint on Zenodo](https://zenodo.org/records/25156627).
 
-[University of Groningen](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/) · [ORCID](https://orcid.org/0009-0001-8996-7933) · [SSRN papers](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3025132) · [Zenodo records](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0001-8996-7933%22&l=list&p=1&s=20&sort=bestmatch) · [GitHub projects](https://github.com/Albertito-AI)
-
-In my book [*Insurance-Backed Offshore Liquidity* (free from University of Groningen Press)](https://books.ugp.rug.nl/ugp/catalog/book/300), Chapter 3 examines the documents behind a lender’s claim. [Try the three-record case](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#policy-numbers) alongside §§3.8.1 and 3.8.5. The case also has a [中文导读 / 中文導讀](https://albertito-ai.github.io/Albertito-AI/lab/ibol-zh/) for readers of Simplified and Traditional Chinese. [Thoth’s catalogue record](https://thoth.pub/books/9d4fe160-bb0b-440d-a4af-987079eb12df) gives both ISBNs and links the book to my ORCID.
-
-[TaxProf Blog](https://taxprofblog.aals.org/2026/10/01/legal-scholarship-network-publishes-new-issue-of-tax-law-policy-ejournal-34/) lists my paper *After the Offshore Trust Turn* in the September 2026 issue of SSRN’s *eJournal of Tax Law and Policy*.
-[MyPhilo](https://myphilo.org/movements/xuanxue/) credits my video *Xuanxue The Architecture of Nothingness* to Bert Chan (陳信宏).
-
-[Website](https://alberttansinhon.com/)
- · [info@alberttansinhon.com](mailto:info@alberttansinhon.com)
- · [Research profile](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/)
- · [ORCID](https://orcid.org/0009-0001-8996-7933)
- · [Listen & Learn](https://alberttansinhon.com/listen-and-learn/)
- · [Zenodo subject collections](https://albertito-ai.github.io/Albertito-AI/lab/#zenodo-collections)
-
-**[Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/) · [Project whitepapers](wiki/PORTFOLIO.md) · [Cite a project release](docs/CITING_PROJECT_RELEASES.md) · [For agents and builders](docs/AGENT_START_HERE.md) · [Workshops and commissioned services](https://alberttansinhon.com/work-with-albert/)**
+[University of Groningen profile](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/) · [ORCID 0009-0001-8996-7933](https://orcid.org/0009-0001-8996-7933) · [Website](https://alberttansinhon.com/) · [Listen to Bert Chan](https://www.youtube.com/@chanxinghong)
 
 ## Start here
 
-| Read the research | Explore the tools | Work together |
-| --- | --- | --- |
-| [Selected scholarship](#selected-scholarship) | [Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/) | [Research and workshops](#work-with-me) |
-| [The Human Question](https://thehumanquestionjournal.com/issues/2026-number-1/) | [Project whitepapers](wiki/PORTFOLIO.md) | [Contribution guide](CONTRIBUTING.md) |
-| [Open-access book](https://books.ugp.rug.nl/ugp/catalog/book/300) | [Agent starting guide](docs/AGENT_START_HERE.md) | [Website contact](https://alberttansinhon.com/#contact) |
+| Question | Where to begin |
+| --- | --- |
+| Who answers for a company’s sustainability disclosures? | Read the [Singapore and Thailand study](https://doi.org/10.1163/22134514-bja10122) and inspect the [2023 and 2025 source data](https://github.com/Albertito-AI/sg-th-disclosure-data). |
+| Who arranges care when a live-in carer cannot travel? | Read [*When the carer cannot come*](https://opo.iisj.net/index.php/osls/article/view/2833) or browse [selected scholarship](#selected-scholarship). |
+| Which documents support a lender’s claim? | Read [*Insurance-Backed Offshore Liquidity*](https://books.ugp.rug.nl/ugp/catalog/book/300) and [try the three-record case](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#policy-numbers). |
+| How can I check a citation? | Try the [Atlas Footnote Organiser](https://albertito-ai.github.io/atlas-footnote-organiser/) for formatting and the [RegNav Evidence Ledger](https://github.com/Albertito-AI/policykit) to trace a claim to its source. |
+| Can I reuse a project or connect an agent? | Explore the [Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/), [check attribution and reuse terms](docs/AGENT_START_HERE.md#attribute-the-work-used) or [start with the agent guide](docs/AGENT_START_HERE.md). |
+
+For a [research brief or workshop](#work-with-me), [email me](mailto:info@alberttansinhon.com) with your question, audience and timing. Please leave out confidential material.
 
 Atlas has two faculties. In [Atlas Law Faculty](https://alberttansinhon.com/atlas-law-faculty/), I am developing a curriculum in which students argue a legal position and revisit it when the governing rule or evidence changes. [Atlas Agent School](https://alberttansinhon.com/atlas-agent-school/) studies how software agents reason about evidence. Its [public curriculum](https://github.com/Albertito-AI/atlas-agent-school-public) includes eight lessons on logic and evidence.
 
@@ -44,7 +34,7 @@ Atlas has two faculties. In [Atlas Law Faculty](https://alberttansinhon.com/atla
 
 [Teach with the six games](https://alberttansinhon.com/math-arcade/teaching/). Download the [teaching guide with worked solutions (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Teaching_Guide.pdf) or the [six printable player sheets (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Player_Sheets.pdf).
 
-[Browse the 103-record public resource library](https://albertito-ai.github.io/Albertito-AI/public-library/) for books, articles, games and teaching materials, or [download the directory to read offline](https://albertito-ai.github.io/Albertito-AI/public-library/public-library-offline.zip).
+[Browse the public resource library](https://albertito-ai.github.io/Albertito-AI/public-library/) for books, articles, games and teaching materials, or [download the directory to read offline](https://albertito-ai.github.io/Albertito-AI/public-library/public-library-offline.zip).
 
 My [Groningen research profile](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/) lists my LLM in Dispute Resolution from the University of Aberdeen and my LLM in Law and Technology from Singapore Management University. I publish software as [Albertito-AI](https://github.com/Albertito-AI).
 
@@ -55,6 +45,8 @@ Teaching from a collection or checking a research claim? Use the [facilitator gu
 Working with a club or a class? [Run a human and agent field trial](https://github.com/Albertito-AI/Albertito-AI/tree/main/teaching/human-agent-field-trials). The first printable protocol tests whether a new visitor can find registration. A host records what happened on the ground and a second site can test a different explanation.
 
 ## Featured projects
+
+[Project whitepapers](wiki/PORTFOLIO.md) · [Cite a project release](docs/CITING_PROJECT_RELEASES.md) · [Contribution guide](CONTRIBUTING.md)
 
 | Project | Explore |
 | --- | --- |
@@ -181,7 +173,7 @@ Public evaluation alpha. **45 tests passed with no skips**. Clean-install checks
 Public alpha: offline and mocked checks pass. Live model output, comparative coding quality and measured savings await validation. IMIKWON adds no subscription or API markup. Kimi's model terms and provider charges remain separate.
 
 
-## Latest releases
+## Selected releases
 
 - **[CommCode 0.1.0-dev.1](https://github.com/Albertito-AI/CommCode/releases/tag/v0.1.0-dev.1)**,
   published 2 November 2026: an open-source local software workbench with ordinary
@@ -346,9 +338,9 @@ and current maintainer-review status so the work can be inspected directly.
 
 </details>
 
-## Research and publishing
-
 ## Selected scholarship
+
+[SSRN papers](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3025132) · [Zenodo records](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0001-8996-7933%22&l=list&p=1&s=20&sort=bestmatch) · [Zenodo subject collections](https://albertito-ai.github.io/Albertito-AI/lab/#zenodo-collections)
 
 - **Converging Standards, Divergent Accountability: Sustainability Reporting in
   Singapore and Thailand.** *European Journal of Comparative Law and Governance*
@@ -358,15 +350,23 @@ and current maintainer-review status so the work can be inspected directly.
   · [Companion dataset and primary sources on targets and stakeholders, 2023 and 2025](https://github.com/Albertito-AI/sg-th-disclosure-data)
 - **When Does a Sustainability Report Count as Securities Disclosure in China?
   Channel Integration and Remedial Consequences.** *The Tsinghua China Law Review*
-  18(2) (2026), 3-48.
-  [Institutional record and access](https://research.rug.nl/en/publications/when-does-a-sustainability-report-count-as-securities-disclosure-/)
+  18(2) (2026), 3–48.
+  [Journal article](https://www.tsinghuachinalawreview.law.tsinghua.edu.cn/issues/info/10701)
+  · [Institutional record and access](https://research.rug.nl/en/publications/when-does-a-sustainability-report-count-as-securities-disclosure-/)
 - **Constraint without Succession: External Legal Review and Retained Regulatory
   Authority in International Sport.** *Sports Law, Policy & Diplomacy Journal*
-  4(1) (2026), 45-60.
-  [Institutional record and access](https://research.rug.nl/en/publications/constraint-without-succession-external-legal-review-and-retained-/)
+  4(1) (2026), 45–60.
+  [Journal article](https://ojs.srce.hr/slpdj/article/view/44075)
+  · [Institutional record and access](https://research.rug.nl/en/publications/constraint-without-succession-external-legal-review-and-retained-/)
+- **When the carer cannot come: Migrant care labour, mobility law and the fragile
+  autonomy of old age in Singapore and Austria.** *Oñati Socio-Legal Series*
+  16(6) (2026), 2926–2952.
+  [Journal article](https://opo.iisj.net/index.php/osls/article/view/2833)
+  · [DOI](https://doi.org/10.35295/osls.iisl.2833)
 
-Publication details follow the linked institutional records. The software's
-presence here does not imply university or journal endorsement.
+[TaxProf Blog](https://taxprofblog.aals.org/2026/10/01/legal-scholarship-network-publishes-new-issue-of-tax-law-policy-ejournal-34/) lists my paper *After the Offshore Trust Turn* in the September 2026 issue of SSRN’s *eJournal of Tax Law and Policy*.
+
+The software listed here carries no implied university or journal endorsement.
 
 ### Papers citing this research
 
@@ -399,6 +399,8 @@ There are no author fees. Research articles and scholarly review or critical ess
 ## Read and teach Insurance-Backed Offshore Liquidity
 
 My open-access book, *Insurance-Backed Offshore Liquidity: Financial Law, Trust Governance and Regulatory Visibility at the PRC–Hong Kong Interface*, was published by University of Groningen Press on **6 November 2026**. [Read the free publisher edition](https://books.ugp.rug.nl/ugp/catalog/book/300), DOI [10.21827/6ac3948159a9e](https://doi.org/10.21827/6ac3948159a9e).
+
+Chapter 3 examines the documents behind a lender’s claim. [Try the three-record case](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#policy-numbers) alongside §§3.8.1 and 3.8.5. The case also has a [中文导读 / 中文導讀](https://albertito-ai.github.io/Albertito-AI/lab/ibol-zh/) for readers of Simplified and Traditional Chinese. [Thoth’s catalogue record](https://thoth.pub/books/9d4fe160-bb0b-440d-a4af-987079eb12df) gives both ISBNs and links the book to my ORCID.
 
 [**Explore the open learning companion**](https://alberttansinhon.com/ibol/) · [Eight seminar plans](site/ibol/teaching-guide.md) · [Lecture and evidence games](https://alberttansinhon.com/ibol/#play) · [Library packet](site/ibol/library-kit.md) · [Connect an agent](site/ibol/agents.md)
 
@@ -545,7 +547,7 @@ licence or rights file controls reuse. The complete decision rule is recorded in
 
 ## Work with me
 
-I offer citation training for libraries and editorial teams, LexThesis setup for doctoral groups, and RegNav Source Watch setup for research teams. I also teach a three-hour financial research workshop with synthetic data, review authorised YouTube Studio exports, and run governance workshops for sport boards. [Browse the six services, try the examples and contact me about a project](https://alberttansinhon.com/work-with-albert/).
+I offer citation training for libraries and editorial teams, LexThesis setup for doctoral groups, and RegNav Source Watch setup for research teams. I also teach a three-hour financial research workshop with synthetic data, review authorised YouTube Studio exports, and run governance workshops for sport boards. [Browse the services, try the examples and contact me about a project](https://alberttansinhon.com/work-with-albert/).
 
 My commissioned work brings comparative legal research, source verification and
 practical workflow design to questions that require careful judgement. Enquiries
@@ -576,6 +578,8 @@ data out of public GitHub issues.
 ![Animated black-and-white curiosity vortex, an eight-second seamless loop.](assets/profile-vortex.gif)
 
 I make music as **Bert Chan (陳信宏)** and share learning collections through **Learning with Bert**.
+
+[MyPhilo](https://myphilo.org/movements/xuanxue/) credits my video *Xuanxue The Architecture of Nothingness* to Bert Chan (陳信宏).
 
 [**Listen & Learn**](https://alberttansinhon.com/listen-and-learn/) · [**YouTube**](https://www.youtube.com/@chanxinghong)
 
