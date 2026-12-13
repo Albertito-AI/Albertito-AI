@@ -8,6 +8,8 @@ One of my papers begins with a different problem. An older person depends on a l
 > *Flowing waters compete to arrive first. Green mountains compete to endure.*<br>
 > [山中玉 · Jade in the Mountain](https://alberttansinhon.com/shan-zhong-yu/) · [Read the inscription on GitHub](docs/SHAN_ZHONG_YU.md)
 
+My essay [*In Whose Keeping?*](https://doi.org/10.5281/zenodo.25156627) returns to a reader I imagined a hundred years from now. She has written seven characters in the margin, 「此處恐怕說錯了」. I had supplied the English pronoun “he”. She had supplied no pronoun at all. [Read the preprint on Zenodo](https://zenodo.org/records/25156627).
+
 [University of Groningen profile](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/) · [ORCID 0009-0001-8996-7933](https://orcid.org/0009-0001-8996-7933) · [Website](https://alberttansinhon.com/) · [Listen to Bert Chan](https://www.youtube.com/@chanxinghong)
 
 ## Start here
