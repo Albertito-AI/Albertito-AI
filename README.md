@@ -8,6 +8,8 @@ One of my papers begins with a different problem. An older person depends on a l
 > *Flowing waters compete to arrive first. Green mountains compete to endure.*<br>
 > [山中玉 · Jade in the Mountain](https://alberttansinhon.com/shan-zhong-yu/) · [Read the inscription on GitHub](docs/SHAN_ZHONG_YU.md)
 
+My essay [*In Whose Keeping?*](https://doi.org/10.5281/zenodo.25156627) returns to a reader I imagined a hundred years from now. She has written seven characters in the margin, 「此處恐怕說錯了」. I had supplied the English pronoun “he”. She had supplied no pronoun at all. [Read the preprint on Zenodo](https://zenodo.org/records/25156627).
+
 [Read the disclosure article](https://doi.org/10.1163/22134514-bja10122) · [Explore the Singapore and Thailand source data](https://github.com/Albertito-AI/sg-th-disclosure-data) · [Read the eldercare article](https://doi.org/10.35295/osls.iisl.2833) · [Listen to Bert Chan](https://www.youtube.com/@chanxinghong)
 
 [University of Groningen](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/) · [ORCID](https://orcid.org/0009-0001-8996-7933) · [SSRN papers](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3025132) · [Zenodo records](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0001-8996-7933%22&l=list&p=1&s=20&sort=bestmatch) · [GitHub projects](https://github.com/Albertito-AI)
