@@ -1,0 +1,501 @@
+[
+  {
+    "hashes": {},
+    "project": "Albertito-AI",
+    "task": "Compare public Research Lab metadata for DOI conflicts, similar titles and unsupported review labels. Supply id, title, origin, review_status and any doi.",
+    "terms": "bibliography metadata catalogue study duplicates DOI authors title version Research Lab Crossref",
+    "fields": [
+      "records"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "b058ee2ace68cea49f40c73a6f9929716433ad6641db653811b4ff0d3404b021",
+      "project.json": "4231f4f5ccbf4167973d119d795545582f66892f417da67919f4e2070debf847"
+    },
+    "project": "AlberTito-MasterMind",
+    "task": "Inspect synthetic RIF angles in radians for opposite-phase cancellation and leave-one-out sensitivity. Never supply participant data.",
+    "terms": "synthetic simulation synchrony harmonic rhythm signal angle symmetry phase cancellation RIF",
+    "fields": [
+      "phases_rad"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "9727aefe7791f457a40a3aa3eb73da8c827c8c1c23a569ebc69413f764761ced",
+      "project.json": "7e6d1fe8f81410ddcaabc57615c85fa71675f52a1b0318c8606e4a2088ea3c01"
+    },
+    "project": "evtalbert",
+    "task": "Audit synthetic EVT session timing by outcome. Use only outcome and optional sec_to_target. Omit unmeasured times. Exclude identifiers, notes and personal data.",
+    "terms": "volitional training session times missing measurements selection bias EVT sports psychology",
+    "fields": [
+      "sessions"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "5befb66298534eb9602c3db5255dbe65a9b86c1dba159ba9f7e400ecfa6b6893",
+      "project.json": "1d1b103deab291764fa3e45e1ad02e166a0ff3bf5894c8af1295448039aa5d16"
+    },
+    "project": "policykit",
+    "task": "From a validated fictional ledger, supply each claim's id, review_status and evidence. Find claims that would lose every pinpointed supporting link if one source were withdrawn.",
+    "terms": "regulatory evidence ledger claims dependence single point failure corroboration sole support RegNav",
+    "fields": [
+      "claims"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "e0ceb8c9f7b27f901a342d3900efb153640f46754246f379aea125eeafe1a962",
+      "project.json": "0cc6951d7e3763ae7a46000500bf461928a79f5bad21cd34df54b8a67e1736ef"
+    },
+    "project": "symbolon",
+    "task": "Compare two fictional TEST invoices by line ID. Explain changes in quantities, unit prices, ordering and totals, including offsetting errors hidden by a matching total.",
+    "terms": "contract agent sandbox invoice offset price amount quantity discrepancy balance TEST units",
+    "fields": [
+      "reference",
+      "delivery"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "6832ba3556548c0dacc9045cfef20385e73706d43f9e230c366202dfe164d829",
+      "project.json": "adc6672fa290782a44b6a5cc0ddc83b65088878754b2d660dc83e9cb4d27f12e"
+    },
+    "project": "piepowder",
+    "task": "Calculate how many correctly classified records a fictional geocode sample needs under both denominator rules. Use basis points (9800 means 98%). Keep contested, missing and conflicting evidence unresolved.",
+    "terms": "geocoding threshold acceptance classification accuracy denominator sample missing contested dispute",
+    "fields": [
+      "sample_size",
+      "correct",
+      "incorrect",
+      "flagged_unresolvable",
+      "threshold_bps",
+      "max_flagged_bps",
+      "denominator",
+      "evidence_state"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "542c13d9b7bfd997c614a17d8f6cbe30ebcd36bcdfce50bc71f7cec51001b5a7",
+      "project.json": "aa0c53e6501063b203fe5f5a6435076a8b094d2db658017e6c8ad3cba9af8e48"
+    },
+    "project": "tallystick",
+    "task": "Audit a fictional Tallystick closure against value-changing revisions only. Supply the active closure and every value change in one event, period and metric. Use UTC receipt times and unique ledger positions in append order.",
+    "terms": "settlement closure stale sports result replay score corrections event timestamp",
+    "fields": [
+      "closure",
+      "active_count",
+      "corrections"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "2849f748ffb412c4bf2fd94ff21a38f263d79c42b06b6edccfea1f92c2b5ee58",
+      "project.json": "f5ab9358999ddfc6b5c4c9d0c125c6a97f0175f9b39883d91d8fd651016a66bb"
+    },
+    "project": "regnav-source-watch",
+    "task": "Group a fictional Source Watch report by changed source. Supply source_changes (id, reasons), affected_claims (id, changed_source_ids) and the IDs of review edits. Keep removed dependencies, unlinked sources and claim-only changes visible.",
+    "terms": "change impact source watch amendment affected dependencies changed document claim review",
+    "fields": [
+      "source_changes",
+      "affected_claims",
+      "review_edit_ids"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "902dfd1be194c95aa267ca05f99150d54834bf7c2a224a2e1bff856bd19ecb5c",
+      "project.json": "16faa00073a71d76cd9a71a6dbc3df4ad90136e3d1736b39006cdb3be291ec9d"
+    },
+    "project": "cohortframe",
+    "task": "Find rushed title cards and redistribute frames at your chosen words per minute. Supply fps and scenes from a v1 brief. Run validate for layout.",
+    "terms": "video scene title card text duration reading speed seconds subtitles frames editing",
+    "fields": [
+      "fps",
+      "words_per_minute",
+      "scenes"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "4d55e12d6c0cb32289d5f3ccf423917c1aeb6984eb4981290a8ed998561483ec",
+      "project.json": "1ff8d5a396651462313b5f631927528039ef5800573be01b8749e072ce5e5b6e"
+    },
+    "project": "court-submission-integrity",
+    "task": "For a fictional submission only, locate a literal quotation in a single supplied passage and flag nearby English qualification words outside it. Use typed locators such as para:8. No assessment of legal meaning, accuracy or admissibility.",
+    "terms": "fictional court submission quotation omitted qualification exception pinpoint context appeal",
+    "fields": [
+      "source_id",
+      "locator",
+      "quotation",
+      "source_passage"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "21f94e68d20c2783d647571aad06c75dd61236354f4a364a6ee766c6be205c5f",
+      "project.json": "7c9df3652efb118ccfdf57273d6db9a74e07dc94affc765c1c9fc1f5743445cd"
+    },
+    "project": "channel-income-os",
+    "task": "Separate a video's change in click-through rate (CTR) into traffic mix and within-segment changes. Supply every non-overlapping traffic segment, once, with impressions in both matched windows. Use percentage CTR, e.g. 4 for 4%.",
+    "terms": "YouTube impressions views creator analytics channel traffic mix conversion click through segments",
+    "fields": [
+      "segments"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "f14937340063cfa7e1ac5b1e5e673b55eec7eef2084a513d53e93915c90b2957",
+      "project.json": "de3234dffd6bfee17a310a206ddd10ea7e1d2c0d8b7efbf909cde44d3181961e"
+    },
+    "project": "CommCode",
+    "task": "Group interrupted CommCode tasks by shared file paths and flag inconsistent recovery findings. Supply the task inventory from one workspace. No rollback.",
+    "terms": "coding workspace recovery conflicts overlapping files rollback interrupted tasks",
+    "fields": [
+      "truncated",
+      "scanned",
+      "tasks",
+      "note"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "f442cd8b7b6c888592a4a7cc691f7900357d7595321ca6f3b6ad13a2e945ce74",
+      "project.json": "cb40f1caf0b9a007cb04af5eabeece5d6988601d4f78018e614f5d53257cc070"
+    },
+    "project": "IMIKWON",
+    "task": "Compare single-pass and reviewed IMIKWON reservations. Supply UTF-8 byte counts of full request JSON in call order, including the draft in any review request. Use your own USD rates per million tokens, with cache writes.",
+    "terms": "coding model budget cost review output cap token reservation Kimi",
+    "fields": [
+      "budget_usd",
+      "input_ceiling",
+      "output_price",
+      "max_output",
+      "request_bytes"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "85ab58c9d4812aee5f1ca3c34c7aad6686c71487ff5e019fc872c5a2571c68d5",
+      "project.json": "476a2b3fe5887e6b6f0644c3948dd6a006f49e24cfdaf7978766bf408c166045"
+    },
+    "project": "bounties",
+    "task": "Compare a bounty draft's tier, labels, listed XTM and acceptance criteria. Supply the tier before any risk adjustment and mark risk areas explicitly.",
+    "terms": "bounty task remuneration amount risk adjustment scope criteria tier XTM",
+    "fields": [
+      "base_tier",
+      "draft_tier",
+      "xtm",
+      "labels",
+      "risk_areas",
+      "criteria"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "714c76db802974e472308aa47f2318d52083c8efd198fcb80fb9c7af6a599200",
+      "domain.py": "ba3ccbae9f0dc8f4203ba0f43965e72baf768dfb199f78c19cbd8842130593da",
+      "project.json": "e9f1ab2dbc96b877f26f5529eae4e60fef9a6e06812da1efeca3cf41614f895f"
+    },
+    "project": "datasette",
+    "task": "Find gaps and stale fields in a Datasette table's metadata. Supply actual column names, table descriptions and optional attribution at each level.",
+    "terms": "dataset table column metadata attribution descriptions database SQLite",
+    "fields": [
+      "columns",
+      "descriptions",
+      "site",
+      "database",
+      "table"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "01f08d423cc1b8e862052c56dff1b0a4a3245c9f46793154f8aac1a7633f4b99",
+      "project.json": "f42ef858eaeb107befffcabf62c088d1b5ded1fae829c30ae07e2765c9a2c6ad"
+    },
+    "project": "format-si-unit",
+    "task": "Compare two parseSiUnit tokens as exact decimal quantities. Both must use the same implicit unit. Explain prefix and scale differences before rounding.",
+    "terms": "units prefix decimal quantity measurement milli micro nano SI conversion",
+    "fields": [
+      "reference",
+      "candidate"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "f5f683b6836e862b34daf90fac4ecb9a5d5c365269243b29c4a0e5b6eb232db2",
+      "project.json": "aa06031b4ec4f86e66c17e15eb48ec2e72cd1abb1bd871fff9d876289eba03d7"
+    },
+    "project": "jscad-planner",
+    "task": "Check a JSCAD named reference plane's column-major transform for affine layout, singularity, orientation and an optional expected translation.",
+    "terms": "geometry three dimensional reference plane orientation singular transform matrix modelling",
+    "fields": [
+      "matrix",
+      "expected_translation"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "a28e4b930ca330659812a3eb6c4b2591052d042791ad9efb838f9cdbff72f50b",
+      "domain.py": "a97f94115cec877d104ab7cb866c2d51060d4a9d45962f018b0e2fea72e8e058",
+      "project.json": "6c351568cca0252671d61e145d0fb98e75b05f7b6b7b34f27dce76560ee22216"
+    },
+    "project": "readme_renderer",
+    "task": "Compare readme_renderer CLI format inference for a README file and package metadata. Omit content_type when Description-Content-Type is absent. Optionally scan a supplied excerpt for disabled reStructuredText directives.",
+    "terms": "package description markup readme format MIME rendering markdown reStructuredText",
+    "fields": [
+      "filename",
+      "content_type",
+      "excerpt"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "37e6167674a8afcc7b631aa5de693347c11c4b17b63d9445adb4c8408b110fb5",
+      "project.json": "4d29db030c89935d6caaf483eb5a550310760191e1bca01718b78785f02f68ee"
+    },
+    "project": "atlas-opsbook",
+    "task": "Audit one draft check on labelled practice cases. Encode when and context as field/value pairs. Find false alarms, missed checks and missing one-field controls. Keep independent exam labels out.",
+    "terms": "agent operations manual rules confounding missing controls false alarms practice cases",
+    "fields": [
+      "check",
+      "when",
+      "practice"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "25eb9b0bf4e2706fbdbdc1be602b6d983f945739237ecce91812c301ad640137",
+      "project.json": "8473e1bd014d08ae60279f31a40343930470ce1366a2469a8abe1b7cc7d14273"
+    },
+    "project": "open-humanities-journal",
+    "task": "Find gaps, overlaps, duplicate slugs and misplaced articles in public journal metadata. Use printed page ranges, not PDF viewer indices or private submission material.",
+    "terms": "humanities journal issue editorial publication article pagination pages overlaps gaps slug",
+    "fields": [
+      "issueSlug",
+      "pages",
+      "articles"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "7c0a1e8f04876719b5fa320776c7350df40c103670255a13a3d18ee1b498b976",
+      "project.json": "a377b3a9d1d94d1df3c36651329daa9691a79559303f08cd003f565d86653e7d"
+    },
+    "project": "law-phd-thesis-template",
+    "task": "Compare selected LexThesis claim and register fields. Use the register key as source_reference, ISO dates and blank strings for gaps. Omit thesis prose and names.",
+    "terms": "dissertation thesis research register legal source claim references citations LexThesis",
+    "fields": [
+      "claim",
+      "source"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "d8d5db3636475f42f16d49cd2ac14a73d380d8a120aa256230ef31a0ecd37815",
+      "project.json": "9506f509aeada3cb83bf733f9b806fe8b0d49996148d6d9b1c702eb41bb5f246"
+    },
+    "project": "atlas-quant",
+    "task": "Reconcile one synthetic backtest execution using a complete slice of dates (YYYY-MM-DD), config.transaction_cost_bps and the corresponding scalar fields from one trades row. Monetary amounts must share a currency.",
+    "terms": "portfolio quant fees backtest trades execution cost transaction reconciliation",
+    "fields": [
+      "dates",
+      "transaction_cost_bps",
+      "decision_date",
+      "date",
+      "pretrade_equity",
+      "posttrade_equity",
+      "traded_notional",
+      "transaction_cost",
+      "turnover"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "df8f5d25fd91258fbc9e32f13b4fc09df2a1ff1d7c97ea865e152d8a985ea1c2",
+      "project.json": "927fcd79fbcafce24150969983519cb2efb35585e69a06a4c568601a27b8c3ae"
+    },
+    "project": "atlas-open-mathematics",
+    "task": "Search for an integer infeasibility certificate by exact elimination modulo the first eleven primes. Supply A, b, lower and upper from a challenge.",
+    "terms": "mathematics integer system equations modular elimination infeasibility proof certificate challenge",
+    "fields": [
+      "A",
+      "b",
+      "lower",
+      "upper"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "7089ade37b0e5bc6fa1e1ea51156267225aa462efc11bcc721841b62a3de34c7",
+      "project.json": "780663b1f90a57f7d666146dd918eba1f582468af00b2e1965dd6d4008f0434e"
+    },
+    "project": "atlas-reweave",
+    "task": "Trace which Reweave descendants need review after a work or judgement change. Use unique work aliases and observed states. No acceptance, execution or access to stored evidence.",
+    "terms": "work descendants graph revalidate dependency evidence cache approval judgement invalidation",
+    "fields": [
+      "works"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "1835045c38ba5b5fdeb54e1585609c2876d08580e9b1babf95377953d1a95a74",
+      "project.json": "04086d855ab44605adf89dcdc5e55b662c1f25470e8ecf8802f7647c39511266"
+    },
+    "project": "atlas-agent-school-public",
+    "task": "Plan the next F01 practice exercise from unresolved public item IDs and the number of unsuccessful fresh remediation rounds for each item.",
+    "terms": "agent school next exercise lesson training remedial curriculum F01 practice",
+    "fields": [
+      "unresolved"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "4a14e91c9543905d58f0f1cf9252368e4b35ab6e33ec03a64c15edb60f76da08",
+      "project.json": "f322425362a50e8288d4e551adeb1ca9b4cfa2a5c925aba4825fd7133588709d"
+    },
+    "project": "atlas-research-library-public",
+    "task": "Check public catalogue evidence for a proposed status. Optionally compare exact UTF-8 text with a recorded SHA-256. Omit protected material and binary files.",
+    "terms": "public preservation catalogue copyright rights licence checksum SHA digest integrity archival",
+    "fields": [
+      "location",
+      "rights_basis",
+      "status",
+      "sha256",
+      "text",
+      "verification_note"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "c593c8670a1fb08bfd55eb98daeebb6e2936540eff9fb809a86db3d0d77152f7",
+      "project.json": "1d8b9bf16644569adb752816666f517e22463773988f08e5f87495727ee3b726"
+    },
+    "project": "colibri-atlas",
+    "task": "Compare two texts from the same source. Verify a quote at its prior zero-based Unicode offsets (end exclusive), then locate exact candidates for human review. No claim approval or capture edits.",
+    "terms": "quote quotation comparison versions snapshots drift old new text alignment evidence replay",
+    "fields": [
+      "before",
+      "after",
+      "start",
+      "end",
+      "quote"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "d3c168b60ea50b7b9c361f783adada452ff5a3b44012fec56f692c1608a593f5",
+      "project.json": "89820bb7eadbc3612c10929038379b751fb44a301c6e5b23cb4a8841dff36fe2"
+    },
+    "project": "mattpocock-skills-atlas",
+    "task": "Review skill invocation settings and direct calls across Claude Code and Codex. Supply complete records, omitting flags absent in the files. List operative calls only, excluding mentions and human recommendations.",
+    "terms": "skills invocation settings coding policy Claude Codex permission",
+    "fields": [
+      "skills"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "f5aa403844a8224d35bd287708ccebba94c9c1d132c536c1b724c5ed185a3681",
+      "project.json": "dc621e6921e39af621726e5705c3083acfbe85b0d24cf25c3ea44245173fe097"
+    },
+    "project": "rea-atlas",
+    "task": "Check a draft PR's validation claims against supplied evidence labels and revision IDs. Give each check a unique ID. Use opaque references only, excluding logs, credentials and private paths.",
+    "terms": "pull request draft PR readiness validation revision evidence simulation scope",
+    "fields": [
+      "review_revision",
+      "checks"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "6aa5a66ea2762f987cb7b7378805df58ee294e9903bbf9b806decb8645e815cc",
+      "project.json": "bd8c5e2a4ed9cedfe725d02df49e626c45bec80945e68a66d7e1b185cc544228"
+    },
+    "project": "haze-lens",
+    "task": "Compare a documented event with observation, provider update and capture times for one episode. Use ISO timestamps to seconds with Z or an offset. Omit unknown times.",
+    "terms": "air quality haze environment episode observation update capture event timing Singapore",
+    "fields": [
+      "observed_at",
+      "provider_updated_at",
+      "captured_at",
+      "event_occurred_at"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "f24e93859bc564b5cc321b743433311586f872a58e44f74f08a618fb465aaa4d",
+      "project.json": "3fe349ffbbe8013e7d5329dff99736cb191c4258bf98dde41af9a55cb98b82a1"
+    },
+    "project": "sport-governance-and-administration",
+    "task": "Use aggregate counts for one cohort and follow-up window. Bound repeat attendance, show how many unknown outcomes could change a benchmark and flag survey method changes.",
+    "terms": "sport governance programme participant return retention repeat attendance survey unknown follow up",
+    "fields": [
+      "unique_entrants",
+      "confirmed_repeats",
+      "confirmed_non_returns",
+      "window_weeks",
+      "benchmark_percent",
+      "survey_method_changed"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "fb999b0030137a213263bc06fd5b20cfaa6862b0190a5456c51da23398492b1b",
+      "project.json": "f665db22b937e230a27e5136e3e4d55a9173d33d747e1037c5e93d4dfe942251"
+    },
+    "project": "sg-th-disclosure-data",
+    "task": "Compare a proposed disclosure coding and its source IDs with one 2023 or 2025 observation. Return clause references, missing editions and issues for human review.",
+    "terms": "sustainability reporting ESG disclosure SGX Thai Thailand Singapore 2023 2025 clause rule targets stakeholders",
+    "fields": [
+      "observation_id",
+      "wording_class",
+      "change_class",
+      "source_ids"
+    ]
+  },
+  {
+    "hashes": {
+      "assist.py": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "domain.py": "dff599d8730de2dc8a3cd25e226aed0a4aca05b7fc1d246ede64cc53021406ab",
+      "project.json": "ff8ab6f63f457e70847ce6c9050d6d62c696ed4a55c93cd87893199f3bb25ad6"
+    },
+    "project": "atlas-footnote-organiser",
+    "task": "Check citation fields for conflicting DOI and SSRN identifiers, duplicate identifiers with different titles, withdrawal labels and page locators outside a printed range. Supply one object per occurrence. No external lookup.",
+    "terms": "footnotes references SSRN DOI identifier conflict citation duplicate locators page range pinpoint",
+    "fields": [
+      "citations"
+    ]
+  }
+]
