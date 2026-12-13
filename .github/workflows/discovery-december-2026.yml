@@ -1,0 +1,29 @@
+name: Verify December discovery updates
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/discovery/december_2026.py'
+      - '.github/workflows/discovery-december-2026.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/discovery/december_2026.py'
+
+permissions:
+  contents: read
+
+jobs:
+  review:
+    if: github.repository == 'Albertito-AI/Albertito-AI'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Validate release boundaries offline
+        run: python3 -ISB scripts/discovery/december_2026.py
+      - name: Notify IndexNow about the verified release once
+        if: github.event_name == 'push' && github.event.before == 'dba5a1716edd55d822b06ddceaa523c84e32bc3c' && github.run_attempt == 1
+        run: python3 -ISB scripts/discovery/december_2026.py --submit
