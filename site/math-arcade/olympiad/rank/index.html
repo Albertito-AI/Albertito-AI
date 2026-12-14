@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Nine Badges | Atlas Math Olympiad</title>
+<meta name="description" content="Build teams from 27 three-digit badges. Prove a sharp bound, classify every optimal roster and explore a connection to matrix rank.">
+<link rel="canonical" href="https://albertito-ai.github.io/Albertito-AI/math-arcade/olympiad/rank/">
+<meta property="og:title" content="The Nine Badges | Atlas Math Olympiad">
+<meta property="og:description" content="Can three badges force every other team? Play one of 36 starts and prove your answer.">
+<style>
+:root{color-scheme:dark;--bg:#11131b;--panel:#202532;--sub:#c5cddd;--ink:#f6f3eb;--line:#495161;--gold:#ffd486;--mint:#b5edc4;--lav:#cdc4ff;font:16px/1.5 Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}
+*{box-sizing:border-box}body{margin:0}main,nav{width:min(1030px,calc(100% - 2rem));margin:auto}nav,.row,.tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem 1rem}nav{padding:1rem 0}header,footer{border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);margin-top:2rem}a{color:var(--mint);text-underline-offset:.2em}.brand{color:var(--ink);text-decoration:none}.brand strong{color:var(--mint)}.skip{position:absolute;left:-999px}.skip:focus{left:.5rem;top:1rem;background:var(--bg)}
+h1,h2,p{margin:0}h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.05;letter-spacing:-.065em;margin:.14em 0 .23em}em{font-family:Georgia,serif;font-weight:normal;color:var(--gold)}h2{font-size:1.3rem;line-height:1.18}.intro{margin:2rem 0 1.3rem}.intro p{max-width:48rem;color:var(--sub);font-size:1.08rem}.intro .kicker,.tag{font:600 .87rem/1.5 monospace;color:var(--gold);letter-spacing:.05em}.tools{justify-content:flex-start}.tools,summary{font-weight:700}
+button,select{background:#292f3e;border:1px solid #677287;border-radius:.45rem;min-height:44px;padding:.45rem .75rem;font:inherit;color:var(--ink)}button,select,summary{touch-action:manipulation;cursor:pointer}button:enabled:hover,select:hover{border-color:var(--gold)}button:disabled{cursor:default;opacity:.55}button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.tiles{display:grid;grid-template-columns:repeat(9,1fr);gap:.36rem}.tiles button,.slot{font:700 clamp(1rem,1.7vw,1.25rem)/1 monospace;letter-spacing:.045em;padding:0}.tiles button[aria-pressed=true]{background:var(--mint);color:#142820}.tiles button.locked{background:var(--gold);color:#18170f;opacity:1}.panel{margin:1.15rem 0;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:.7rem;padding:clamp(.8rem,2vw,1.4rem)}.desk{display:grid;grid-template-columns:1.6fr 1fr;gap:1.4rem}.minor{color:var(--sub);font-size:.91rem;margin:.45rem 0 .9rem}.team{display:grid;grid-template-columns:1.55rem repeat(3,1fr);align-items:center;gap:.36rem;margin-top:.36rem}.team b{font-family:monospace;color:var(--sub)}.slot{display:grid;place-items:center;min-height:44px;border:1px dashed #8490a3;border-radius:.45rem;color:var(--sub)}.filled{border:1px solid var(--mint);color:var(--mint)}#team0 .filled{color:var(--gold);border-color:var(--gold)}.active b{color:var(--gold)}.active .slot:not(.filled){border-color:var(--gold)}.team:first-child{margin-top:0}#report{font-weight:bold;margin-top:1rem;padding:1rem 0 0;border-top:1px solid var(--line);color:var(--mint)}#report[data-error=true]{color:var(--gold)}
+.proof{max-width:49rem}.proof h2{margin:1.65rem 0 .75rem}.proof p{margin:.65rem 0}.proof li{margin-bottom:.4rem}details{border-top:1px solid var(--line);padding:.8rem 0}summary{color:var(--lav)}code{color:var(--mint);font-size:1em}.answer{font-family:monospace;word-spacing:.22em;line-height:1.7;color:var(--mint)}.fine{font-size:.88rem;color:var(--sub)}.tools a{font-size:.92rem}
+@media(max-width:840px){.desk{grid-template-columns:1fr}.team{max-width:21rem}.desk{gap:1rem}.tray{order:2}.minor{margin:.25rem 0 .55rem}.intro{margin-top:1.2rem}.intro p{font-size:1rem}}
+@media(max-width:535px){.tiles{grid-template-columns:repeat(5,1fr)}.tools{gap:.5rem}.panel{padding:.75rem}.tiles button{font-size:.95rem}.tools button{font-size:.9rem}.intro p{font-size:.97rem}h2{font-size:1.15rem}}
+@media(max-width:345px){.tiles{grid-template-columns:repeat(4,1fr)}}
+@media print{header,footer,.panel,.tools,details{display:none}:root{color-scheme:light;background:white;color:black}.intro p,.intro .kicker,em,.fine{color:black}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the puzzle</a>
+<header><nav><a class="brand" href="../">Atlas <strong>Math Olympiad</strong></a><a href="../../rank/">Play the rank game</a><a href="../../../tan-rank-lab/">Tan Rank Lab</a></nav></header>
+<main id="main" tabindex="-1">
+<section class="intro">
+<p class="kicker">Proof challenge · Combinatorics</p>
+<h1>The <em>Nine Badges</em></h1>
+<p>A tournament has 27 badges, one for every three-digit string made from 0, 1 and 2. Leading zeros count. Give each player a different badge. Each team has three players.</p>
+<ol><li><strong>Team-mates</strong> must differ in all three positions.</li><li><strong>Opponents</strong> must agree in at least one position.</li></ol>
+<p>How many teams can play? Once the first team is fixed, how much freedom remains?</p>
+</section>
+<div class="tools">
+<label>Start <select id="start" aria-label="Choose a starting team"></select></label>
+<button id="undo" disabled>Undo</button><button id="reset">Reset</button><button id="next">Next start</button>
+<a id="share" href="#board-1">Link to this start</a>
+</div>
+<noscript>Enable JavaScript to place badges. The question, hints and written proof work without it.</noscript>
+<section class="panel" aria-label="Badge selection">
+<div class="desk">
+<div class="tray"><h2>Choose a badge</h2><p class="minor">Tap a number to try it. A rejected move leaves the roster intact.</p>
+<div id="tray" class="tiles" role="group" aria-label="Available badges"></div></div>
+<div><div class="row"><h2>Team sheet</h2><span class="tag" id="count"></span></div>
+<p class="minor">A is fixed. Fill B, then C. Can a fourth team start?</p>
+<div id="teams"></div></div>
+</div>
+<p id="report" role="status" aria-live="polite" aria-atomic="true"></p>
+</section>
+<section class="proof">
+<h2>Turn a win into a proof</h2>
+<p>Try all four questions on paper. Team names and the order of the players do not count.</p>
+<ol><li>Which badges can oppose the team 000, 111, 222?</li><li>Construct a largest possible roster and prove that no larger roster exists.</li><li>Prove that every legal first team determines just one largest roster.</li><li>Count the different largest rosters on the original 27 badges.</li></ol>
+<details><summary>Hint 1 · Rename the digits</summary><p>In each position separately, rename the symbols so the first player reads 000, the second 111 and the third 222. Why are all comparisons preserved?</p></details>
+<details><summary>Hint 2 · Count the positions</summary><p>To meet each of those three opponents, a badge needs a 0, a 1 and a 2. How many strings remain?</p></details>
+<details><summary>Hint 3 · Fix a single badge</summary><p>Suppose one team has 012. Cross out every remaining badge that matches it anywhere. Which two survive?</p></details>
+<details><summary>Open the full proof</summary>
+<p>Each column of the first team uses all three digits. Renaming the digits separately in each column preserves every match and mismatch. We may therefore start with the first line below.</p>
+<div class="answer">A &nbsp; 000 111 222<br>B &nbsp; 012 120 201<br>C &nbsp; 021 102 210</div>
+<p>Each later badge must contain all three digits to meet A. There are only six such permutations, so at most two more teams can play. The displayed teams work. Each column of a team contains all three symbols. Each badge of B matches each badge of C in exactly one position.</p>
+<p>To see why the split is forced, pick 012. Only 120 and 201 avoid it in every position. Its two team-mates are therefore determined, leaving the last three badges together. Undo the renaming to obtain the unique completion of any legal first team.</p>
+<p>Sort the first team by its first digit. The second and third columns are arbitrary permutations. This gives 6 × 6 = 36 possible teams. Each lies in exactly one largest roster, and each roster contains three teams. Thus there are <strong>12</strong> largest rosters.</p>
+</details>
+<details><summary>Mark your proof out of ten</summary><p>Award two points for a reversible renaming, two for the upper bound, two for a construction checked against both rules, two for uniqueness and two for counting the rosters without overcounting.</p></details>
+<details><summary>Why these nine badges occur in a rank problem</summary><p>Write each line as the three strings <code>(i, i+t, i−t)</code>, reducing digits modulo 3. The lines use t = 0, 1 and 2. Different lines always agree somewhere. In the matrix calculation, a repeated coordinate makes one small determinant vanish. This helps explain the exceptional three-dimensional kernel in the 27-dimensional example.</p><p>The game establishes the matching pattern. The rank bound for all matrices needs a separate argument. <a href="../../../tan-rank-lab/">Explore the calculation and the proof on page 3</a>.</p></details>
+<details><summary>Transfer challenge · Try five symbols</summary><p>Use five players per team, five positions and symbols 0 to 4. Keep both rules. Show that five teams are possible and that six are impossible. Does the same construction work with four symbols?</p>
+<details><summary>Check the general argument</summary>
+<p>A badge already matches each of the five opponents on another team somewhere. Its five positions each match exactly one opponent there. Every pair across teams therefore agrees exactly once. No two badges can have the same first two digits, so at most 25 players can take part.</p>
+<p>For team t and player i, put <code>i + jt</code> in position j, modulo 5, with all indices from 0 to 4. Within a team each column uses every digit. Opponents with different team indices t and u meet at the unique position solving <code>j(t−u) = k−i</code> modulo 5. The argument works for every prime number of symbols. Modulo 4 the players with (t,i) = (0,0) and (2,1) never agree. This defeats that recipe alone.</p></details>
+</details>
+<p class="fine">Atlas Open Mathematics · Project director and publisher <a href="https://orcid.org/0009-0001-8996-7933">Albert Tan Sin Hon</a>. Prepared with OpenAI Codex. All rights reserved in the original material on this page where applicable. Existing licences remain in force. This companion is separate from the four-problem Proof Edition. It makes no claim of contest affiliation or mathematical priority.</p>
+</section>
+</main>
+<footer><nav><a href="../">All Olympiad problems</a><a href="../../">Maths Arcade</a><a href="https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/research/olympiad/labs/rank.md">Proof and computational checks</a><a href="../../../tan-rank-lab/manual/">Manual</a></nav></footer>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const permutations=["012","021","102","120","201","210"];
+const words=Array.from({length:27},(_,n)=>n.toString(3).padStart(3,"0"));
+let board=1, fixed=[], placed=[];
+const match=(x,y)=>[0,1,2].find(i=>x[i]===y[i]);
+function first(n){
+  const a=permutations[Math.floor((n-1)/6)],b=permutations[(n-1)%6];
+  return [0,1,2].map(i=>String(i)+a[i]+b[i]);
+}
+function report(text,error=false){el("report").textContent=text;el("report").dataset.error=String(error)}
+function paint(){
+  const used=fixed.concat(placed);
+  el("teams").replaceChildren();
+  for(let t=0;t<3;t++){
+    const line=document.createElement("div");
+    line.id="team"+t;
+    line.className="team"+(t===Math.floor(used.length/3)?" active":"");
+    const name=document.createElement("b");name.textContent="ABC"[t];line.append(name);
+    for(let i=0;i<3;i++){
+      const entry=document.createElement("span"),w=used[t*3+i];
+      entry.className="slot"+(w?" filled":"");entry.textContent=w||"· · ·";line.append(entry);
+    }
+    el("teams").append(line);
+  }
+  for(const b of el("tray").children){
+    const w=b.textContent,pos=used.indexOf(w);
+    b.disabled=pos!==-1;b.classList.toggle("locked",fixed.includes(w));
+    b.setAttribute("aria-pressed",String(pos!==-1));
+    b.setAttribute("aria-label",w.split("").join(" ")+(pos!==-1?" in team "+"ABC"[Math.floor(pos/3)]:""));
+  }
+  el("undo").disabled=placed.length===0;
+  el("count").textContent=used.length+" placed";
+}
+function choose(w){
+  const used=fixed.concat(placed),t=Math.floor(used.length/3);
+  if(used.includes(w))return;
+  for(let i=0;i<used.length;i++){
+    const team=Math.floor(i/3),p=match(w,used[i]);
+    if(team===t&&p!==undefined)return report(w+" and "+used[i]+" share digit "+w[p]+" in position "+(p+1)+". Team-mates must differ everywhere.",true);
+    if(team!==t&&p===undefined)return report(w+" misses "+used[i]+" on team "+"ABC"[team]+" in every position. Opponents must agree somewhere.",true);
+  }
+  if(t>2)return;
+  placed.push(w);paint();
+  if(placed.length===6)report("Three teams! Try to start a fourth with any unused badge. Can you rule them all out in one argument?");
+  else report(w+" joins team "+"ABC"[t]+". "+(placed.length===3?"Now start C.":"Choose another team-mate."));
+}
+function reset(n){
+  board=n;fixed=first(n);placed=[];el("start").value=String(n);el("share").href="#board-"+n;
+  paint();report("Start "+n+". Pick a badge for B that meets all three members of A.");
+}
+function route(){const n=Number(location.hash.match(/^#board-([0-9]{1,2})$/)?.[1]);reset(n>=1&&n<=36?n:1)}
+function go(n){if(location.hash==="#board-"+n)reset(n);else location.hash="board-"+n}
+for(let i=1;i<=36;i++)el("start").add(new Option(String(i)+" of 36",String(i)));
+for(const w of words){
+  const b=document.createElement("button");b.type="button";b.textContent=w;
+  b.addEventListener("click",()=>{
+    const keyboard=b.matches(":focus-visible");choose(w);
+    if(keyboard&&b.disabled)el("tray").querySelector("button:enabled")?.focus();
+  });
+  el("tray").append(b);
+}
+el("undo").onclick=()=>{const w=placed.pop();paint();report(w+" returned. Try a different badge.")};
+el("reset").onclick=()=>reset(board);
+el("next").onclick=()=>go(board%36+1);
+el("start").onchange=e=>go(Number(e.target.value));
+window.addEventListener("hashchange",()=>{if(location.hash.startsWith("#board-"))route()});
+route();
+</script>
+</body>
+</html>

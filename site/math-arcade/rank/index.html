@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rank Rescue · Maths Arcade | Albert Tan Sin Hon</title>
+<meta name="description" content="Can six tiles rescue 24 directions out of 27? Build three matrices by hand, see which rows count and share your challenge.">
+<link rel="canonical" href="https://albertito-ai.github.io/Albertito-AI/math-arcade/rank/">
+<meta property="og:title" content="Rank Rescue · Can you reach 24 out of 27?">
+<meta property="og:description" content="Three puzzles, six tiles in the final round and a surprising exception in linear algebra.">
+<meta property="og:type" content="website"><meta name="theme-color" content="#101018">
+<link rel="icon" href="../favicon.ico"><link rel="stylesheet" href="./rank.css">
+<script type="module" src="./play.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#board">Skip to board</a>
+<header><nav><a class="brand" href="../">Atlas <strong>Arcade</strong></a><a href="../olympiad/rank/">Olympiad</a><a href="../../tan-rank-lab/">Tan Rank Lab</a></nav></header>
+<main>
+<div class="hero"><div><h1>Rank <em>Rescue</em></h1><p>Light up the rows. Make them independent. Can you save 24 out of 27?</p></div>
+<div id="rounds" role="group" aria-label="Choose a round"></div></div>
+<noscript>Enable JavaScript to play, or visit the <a href="../../tan-rank-lab/">research notes</a>.</noscript>
+<section id="board" tabindex="-1">
+<div class="row"><div><small id="stage">Choose a round</small><h2 id="target">Find independent rows</h2></div><div id="meter" aria-live="polite"></div></div>
+<div id="progress"></div>
+<div class="columns">
+<div class="deck">
+<div class="row"><h3>Choose tiles</h3><span id="spent"></span></div>
+<p>Each pair tells you which digits it covers. Tap a tile to add it or tap again to remove it.</p>
+<div id="cards"></div>
+<div class="tools"><button id="undo">Undo</button><button id="clear">Reset</button><button id="hint">Hint</button></div>
+<p id="help" role="status"></p>
+</div>
+<div class="grid">
+<div class="row"><h3>Your rows</h3><span id="remaining"></span></div>
+<div id="rows"></div>
+<div id="key"><span>✓ Independent</span><span>≈ Dependent</span><span>· Empty</span></div>
+<p id="feedback" role="status"></p>
+<button id="next" class="green" hidden>Next round →</button>
+</div>
+</div>
+</section>
+<div class="share"><button id="link">Copy starting puzzle</button><button id="state">Copy current position</button><span id="copied" role="status"></span></div>
+<details><summary>How do I read a tile?</summary>
+<p>Read the pairs from left to right. The tile <b>01 · 02</b> covers rows <b>00, 02, 10, 12</b>. The first digit must be 0 or 1 and the second must be 0 or 2. The tiny shapes show the covered rows in reading order. The last board uses three groups of nine rows.</p>
+<p>A tick means the row adds something the earlier rows cannot produce by scaling and adding. A wave means the row is nonzero but the earlier rows can produce it. The number of ticks is the rank. Covering a row alone does not guarantee a tick.</p>
+</details>
+<details id="entries"><summary>Inspect the exact matrix</summary>
+<p>Every selected tile sends a covered row to the column obtained by swapping each digit for its partner. The entry is +1 for an even number of swaps from higher to lower digits, and −1 for an odd number. All unlisted entries are zero. Each tile is a Kronecker product of elementary skew-symmetric matrices.</p>
+<pre id="matrix" tabindex="0"></pre>
+<p>The game recomputes rank over the rational numbers using exact integer elimination. The goal is to exhibit one example. A successful game alone cannot prove a maximum over all possible combinations.</p>
+</details>
+<details><summary>Try a maths-circle challenge</summary><p>In round one, predict whether picking all three tiles in a horizontal line can possibly work. Give a reason before trying it. Then try a diagonal. In round three, find a row marked ≈ and use the matrix to explain how earlier rows produce it.</p></details>
+<footer><a href="../">Maths Arcade</a><a href="../olympiad/rank/">Try a proof</a><a href="../../tan-rank-lab/">Check the research</a><a href="../../tan-rank-lab/manual/">Manual</a><a href="https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/research/rank_lab/five.md">Why four tiles fail</a></footer>
+<p class="credit">Atlas Open Mathematics · Project director and publisher <a href="https://orcid.org/0009-0001-8996-7933">Albert Tan Sin Hon</a>. Game and checks developed with OpenAI Codex. The broader rank formula is open for review. All rights reserved in the original material on this page where applicable. Existing licences remain in force.</p>
+</main></body></html>

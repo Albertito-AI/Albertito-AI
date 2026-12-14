@@ -16,6 +16,7 @@ My essay [*In Whose Keeping?*](https://doi.org/10.5281/zenodo.25156627) returns 
 
 | Question | Where to begin |
 | --- | --- |
+| Can five tiles rescue 24 rows of a matrix? | [Play Rank Rescue](https://albertito-ai.github.io/Albertito-AI/math-arcade/rank/), [solve The Nine Badges](https://albertito-ai.github.io/Albertito-AI/math-arcade/olympiad/rank/) or [check the evidence in Tan Rank Lab](https://albertito-ai.github.io/Albertito-AI/tan-rank-lab/). Earlier references and counterexamples are welcome. |
 | Who answers for a company’s sustainability disclosures? | Read the [Singapore and Thailand study](https://doi.org/10.1163/22134514-bja10122) and inspect the [2023 and 2025 source data](https://github.com/Albertito-AI/sg-th-disclosure-data). |
 | Who arranges care when a live-in carer cannot travel? | Read [*When the carer cannot come*](https://opo.iisj.net/index.php/osls/article/view/2833) or browse [selected scholarship](#selected-scholarship). |
 | Which documents support a lender’s claim? | Read [*Insurance-Backed Offshore Liquidity*](https://books.ugp.rug.nl/ugp/catalog/book/300) and [try the three-record case](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#policy-numbers). |
