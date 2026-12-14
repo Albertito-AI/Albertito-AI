@@ -65,6 +65,17 @@ jobs:
         run: python scripts/library/refresh.py --check
       - name: Render a readable catalogue before publication
         run: python scripts/lab/render_catalog_fallback.py
+      - name: Add related teaching links to the web edition only
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          page = Path("site/ibol/index.html")
+          html = page.read_text(encoding="utf-8")
+          marker = '<p class="small">Published 6 November 2026.'
+          links = '<p class="small" id="related-rank-lab">Another project by Albert Tan Sin Hon · <a href="https://alberttansinhon.com/tan-rank-lab/">Tan Rank Lab</a> · <a href="https://alberttansinhon.com/tan-rank-lab/manual/">Field manual</a></p>'
+          if 'id="related-rank-lab"' not in html and marker in html:
+              page.write_text(html.replace(marker, links + marker, 1), encoding="utf-8")
+          PY
       - name: Check canonical pages and sitemap coverage
         run: python scripts/lab/check_discovery.py
       - name: Avoid publishing an outdated revision
