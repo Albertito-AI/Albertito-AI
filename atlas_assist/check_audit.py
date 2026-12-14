@@ -3,7 +3,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from audit import audit, baseline, digest
+from audit import audit, baseline, digest, unique, validate
 
 
 class CheckoutReview(unittest.TestCase):
@@ -53,3 +53,32 @@ class CheckoutReview(unittest.TestCase):
         data = baseline()
         self.assertIn("Albertito-AI", data)
         self.assertTrue(all(p["files"] for p in data.values()))
+
+    def test_incomplete_and_duplicate_records(self):
+        import json
+        with self.assertRaises(ValueError):
+            json.loads('{"field": 1, "field": 1}', object_pairs_hook=unique)
+        data = baseline()
+        rows = json.loads(Path(__file__).with_name("directory.json").read_text(encoding="utf-8"))
+        with self.assertRaises(ValueError):
+            validate(data, rows + rows[:1])
+        other = next(r for r in rows if r["hashes"])
+        other["hashes"] = {}
+        with self.assertRaises(ValueError):
+            validate(data, rows)
+
+    def test_reject_incomplete_baseline_and_unsafe_names(self):
+        import json
+        data = baseline()
+        rows = json.loads(Path(__file__).with_name("directory.json").read_text(encoding="utf-8"))
+        other = next(r for r in rows if r["hashes"])
+        data[".."] = data.pop(other["project"])
+        original = other["project"]
+        other["project"] = ".."
+        with self.assertRaises(ValueError):
+            validate(data, rows)
+        other["project"] = original
+        data[original] = data.pop("..")
+        data[original]["files"] = {}
+        with self.assertRaises(ValueError):
+            validate(data, rows)

@@ -23,8 +23,8 @@ import xml.etree.ElementTree as ET
 import zipfile
 from typing import Any
 
-from .engine import InputError, MAX_BYTES, MAX_ITEMS, check_submission, whitespace
-from .__main__ import load_package, write_report
+from .engine import InputError, MAX_BYTES, MAX_ITEMS, canonical_bytes, check_submission, whitespace
+from .__main__ import _constant, _pairs, load_package, write_report
 
 MAX_TEXT = 2_000_000
 MAX_PAGES = 200
@@ -204,7 +204,7 @@ def _pdf_result(data: bytes) -> dict:
     if len(raw) > MAX_PDF_RESULT:
         raise InputError('PDF worker output exceeds the result limit')
     try:
-        result = json.loads(raw)
+        result = json.loads(raw.decode('utf-8'), object_pairs_hook=_pairs, parse_constant=_constant)
     except (ValueError, UnicodeError, RecursionError) as exc:
         raise InputError('PDF worker returned an invalid result; no partial result is accepted') from exc
     errors = {
@@ -232,6 +232,13 @@ def _pdf_result(data: bytes) -> dict:
         total += len(text)
         if total > MAX_TEXT:
             raise InputError('PDF worker returned too much extracted text')
+    # JSON escapes can represent unpaired surrogates even in valid UTF-8 input.
+    try:
+        result['version'].encode('utf-8')
+        for text in result['pages']:
+            text.encode('utf-8')
+    except UnicodeEncodeError as exc:
+        raise InputError('PDF worker returned invalid Unicode') from exc
     return result
 
 
@@ -278,6 +285,7 @@ def prepare_package(document: dict, sources: list | None = None, *, jurisdiction
     # Validate the supplied source records through the core before accessing their fields.
     from .engine import validate_package
     validate_package(package)
+    supplied_ids = {source['id'] for source in supplied}
     by_citation: dict[str, list] = {}
     for source in supplied:
         if source['kind'] == 'authority' and source['citation'].strip():
@@ -290,7 +298,7 @@ def prepare_package(document: dict, sources: list | None = None, *, jurisdiction
             found = by_citation.get(label, [])
             sid = found[0]['id'] if len(found) == 1 else 'unresolved-citation-' + hashlib.sha256(label.encode()).hexdigest()[:16]
             # Do not accidentally resolve a generated unresolved ID to a user-supplied ID.
-            while sid in {s['id'] for s in supplied} and len(found) != 1:
+            while len(found) != 1 and sid in supplied_ids:
                 sid = '_' + sid
             tail = segment['text'][match.end():]
             pm = PINPOINT.match(tail)
@@ -338,17 +346,23 @@ def main(argv=None) -> int:
     args = parser.parse_args(argv)
     try:
         sources = []
+        library_digest = None
         if args.sources:
-            library, _ = load_package(args.sources)
+            library, library_digest = load_package(args.sources)
             if not isinstance(library, dict) or set(library) != {'schema_version', 'sources'} or library['schema_version'] != '0.1':
                 raise InputError('Source library must contain exactly schema_version="0.1" and sources')
+            if not isinstance(library['sources'], list):
+                raise InputError('Source library sources must be an array')
             sources = library['sources']
         document = extract_document(args.document)
         package, intake = prepare_package(document, sources, jurisdiction=args.jurisdiction, stage=args.stage)
+        intake['source_library_sha256'] = library_digest
         report = check_submission(package)
         report['input_file_sha256'] = document['input_file_sha256']
         report['intake'] = intake
-        extra = {'package.json': json.dumps(package, ensure_ascii=False, indent=2) + '\n',
+        # Write the exact bytes covered by package_digest. Pretty-printing can
+        # push a valid package beyond the CLI's 5 MiB read limit on replay.
+        extra = {'package.json': canonical_bytes(package).decode('utf-8'),
                  'intake.json': json.dumps(intake, ensure_ascii=False, indent=2) + '\n'}
         write_report(args.output, report, extra=extra)
     except (InputError, OSError, RecursionError) as exc:

@@ -13,7 +13,7 @@ import zipfile
 from court_integrity.engine import InputError, check_submission, digest
 from court_integrity.intake import extract_document, prepare_package, main, _docx, _pdf, CITATION
 from court_integrity.report import render_html
-from court_integrity.__main__ import write_report
+from court_integrity.__main__ import load_package, write_report
 
 NS = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main'
 TOKEN = '[2099] SGHC 900001'  # explicitly fictional parser fixture, not a legal authority
@@ -282,6 +282,57 @@ class DocumentIntakeTests(unittest.TestCase):
             with self.assertRaises(InputError):
                 write_report(output, check_submission(p), extra={'../outside.json': '{}'})
             self.assertFalse(output.exists())
+
+    def test_library_requires_explicit_array(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            path = root / 'fictional.txt'
+            path.write_text(TOKEN, encoding='utf-8')
+            library = root / 'sources.json'
+            for index, sources in enumerate((None, {}, False, '')):
+                with self.subTest(sources=sources):
+                    output = root / f'out-{index}'
+                    library.write_text(json.dumps({'schema_version': '0.1', 'sources': sources}), encoding='utf-8')
+                    self.assertEqual(main([str(path), '--sources', str(library), '--output', str(output)]), 2)
+                    self.assertFalse(output.exists())
+
+    def test_package_replay_and_source_library_identity(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            path = root / 'fictional.txt'
+            path.write_text(f'Fictional café. {TOKEN} at [12].', encoding='utf-8')
+            library = root / 'sources.json'
+            digests = []
+            for index, raw in enumerate((None, b'{"schema_version":"0.1","sources":[]}',
+                                         b'{ "schema_version": "0.1", "sources": [] }\n')):
+                output = root / f'out-{index}'
+                args = [str(path), '--output', str(output)]
+                if raw is not None:
+                    library.write_bytes(raw)
+                    args.extend(['--sources', str(library)])
+                self.assertEqual(main(args), 0)
+                report = json.loads((output / 'report.json').read_bytes())
+                manifest = json.loads((output / 'intake.json').read_bytes())
+                self.assertEqual(report['intake'], manifest)
+                expected = None if raw is None else hashlib.sha256(raw).hexdigest()
+                self.assertEqual(manifest['source_library_sha256'], expected)
+                self.assertEqual(manifest['input_file_sha256'], hashlib.sha256(path.read_bytes()).hexdigest())
+                package, raw_digest = load_package(output / 'package.json')
+                self.assertEqual(raw_digest, report['package_digest'])
+                self.assertEqual(raw_digest, check_submission(package)['package_digest'])
+                digests.append(raw_digest)
+            self.assertEqual(len(set(digests)), 1)
+
+    def test_unresolved_citation_never_links_to_an_unrelated_record(self):
+        original = document(TOKEN)
+        unresolved, _ = prepare_package(original)
+        unrelated = source()
+        unrelated['id'] = unresolved['claims'][0]['evidence'][0]['source_id']
+        unrelated['citation'] = 'Another fictional citation'
+        p, manifest = prepare_package(original, [unrelated])
+        self.assertNotEqual(p['claims'][0]['evidence'][0]['source_id'], unrelated['id'])
+        self.assertEqual(manifest['citation_candidates'][0]['source_match'], 'NOT_SUPPLIED')
+        self.assertEqual(check_submission(p)['citation_checks'][0]['source_status'], 'NOT_SUPPLIED')
 
     def test_invalid_library_returns_error(self):
         with tempfile.TemporaryDirectory() as d:
