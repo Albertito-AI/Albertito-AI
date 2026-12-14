@@ -113,4 +113,13 @@ The [review snapshot](reviewed.json) covers the public assistant files and the s
 
 Exit code 0 means the selected checks matched, 1 means a file or checkout needs attention, and 2 indicates invalid arguments or a broken snapshot. A match cannot establish current remote status, legal accuracy or software safety. No private repository names are included. Run each private project's checks within its own authorised environment.
 
+The following two assistants were still in review when the snapshot was prepared. These links identify the exact revisions for comparison. Use a trusted local checkout and review any pending change before connecting it.
+
+- [colibri-atlas at ff2094137](https://github.com/Albertito-AI/colibri-atlas/tree/ff209413759d10ebd4a020f073b7c778b3595332)
+- [rea-atlas at 77e24436b](https://github.com/Albertito-AI/rea-atlas/tree/77e24436bcf51dc0c0ce656c5d949376c0b2b56c)
+
+The atlas-reweave entry uses the standalone assistant with the existing architecture guide. It does not require the proposed package release.
+
+The profile integrity job runs the hub's offline tests and compares its assistant files against the snapshot. It does not download or execute another repository. Run the same integration checks locally with `python3 -ISB -m unittest discover -s tests -p 'test_atlas_assist.py'`. Check external copies separately with the audit command above.
+
 For maintenance, inspect a changed file and repeat the affected tests before updating its SHA-256 in the snapshot. Keep connector hashes aligned with the approved companion code. The snapshot excludes itself to avoid a circular digest.
