@@ -1,5 +1,7 @@
 # Albert Tan Sin Hon
 
+**Can your pair score four points in 15 minutes?** [Play the mind sports relay](https://albertito-ai.github.io/Albertito-AI/math-arcade/club-relay/) or try the [21-term research challenge](https://alberttansinhon.com/tan-rank-lab/#challenge). [Tan Rank Lab](https://alberttansinhon.com/tan-rank-lab/) · [Field manual](https://alberttansinhon.com/tan-rank-lab/manual/)
+
 I’m Albert, a law researcher from Singapore. I’m doing my PhD at the University of Groningen and teach as a Visiting Professor at Prince of Songkla University in Thailand. My doctoral work starts with a practical question. If a company’s sustainability report leaves something important out, who can call it to account?
 
 One of my papers begins with a different problem. An older person depends on a live-in carer who cannot travel. Who has to find help for tomorrow morning? I followed that question through the law in Singapore and Austria. Away from my desk I coach rugby, practise Brazilian jiu-jitsu and make music as Bert Chan (陳信宏).
