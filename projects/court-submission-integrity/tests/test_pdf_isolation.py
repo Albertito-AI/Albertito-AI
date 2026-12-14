@@ -221,8 +221,8 @@ class PdfWorkerBoundaryTests(unittest.TestCase):
             while time.monotonic() < deadline:
                 try:
                     state = Path(f'/proc/{pid}/stat').read_text().rsplit(') ', 1)[1].split()[0]
-                except FileNotFoundError:
-                    return
+                except (FileNotFoundError, ProcessLookupError):
+                    return  # May disappear either before opening or during the /proc read.
                 if state == 'Z':
                     return  # terminated; the orphan's OS parent owns final reaping
                 time.sleep(0.01)
@@ -243,7 +243,11 @@ class PdfWorkerBoundaryTests(unittest.TestCase):
                     intake._pdf(b'')
 
     def test_invalid_results_are_rejected(self):
-        payloads = [b'not JSON', json.dumps({'pages': [1], 'version': 'fixture'}).encode(),
+        payloads = [b'not JSON',
+                    b'{"pages":["first"],"pages":["second"],"version":"fixture"}',
+                    b'{"pages":["\\ud800"],"version":"fixture"}',
+                    b'{"pages":["text"],"version":"\\udfff"}',
+                    json.dumps({'pages': [1], 'version': 'fixture'}).encode(),
                     json.dumps({'pages': [''] * 201, 'version': 'fixture'}).encode(),
                     json.dumps({'pages': ['x' * 100001], 'version': 'fixture'}).encode(),
                     json.dumps({'pages': ['x' * 100000] * 21, 'version': 'fixture'}).encode(),

@@ -3,13 +3,14 @@ import argparse
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
+import re
 import sys
 
 HERE = Path(__file__).resolve().parent
 MAX_BYTES = 262144
 
 
-def digest(root, name):
+def read_file(root, name):
     """Read a single bounded regular file below a stable, trusted checkout."""
     parts = PurePosixPath(name)
     if not parts.parts or parts.is_absolute() or ".." in parts.parts or "\\" in name or ":" in name:
@@ -25,19 +26,59 @@ def digest(root, name):
         raw = handle.read(MAX_BYTES + 1)
     if len(raw) > MAX_BYTES:
         raise ValueError("Oversized file")
-    return hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest()
+    return raw.replace(b"\r\n", b"\n")
+
+
+def digest(root, name):
+    return hashlib.sha256(read_file(root, name)).hexdigest()
+
+
+def unique(pairs):
+    result = dict(pairs)
+    if len(result) != len(pairs):
+        raise ValueError("Duplicate field in review data")
+    return result
+
+
+COMPANION = {"project.json", "assist.py", "domain.py"}
+HUB = "Albertito-AI"
+
+
+def validate(data, public):
+    """Require complete connector records even when both lists are edited together."""
+    names = [row["project"] for row in public]
+    if HUB not in data or len(set(names)) != len(names) or set(data) != set(names):
+        raise ValueError("Invalid or inconsistent project list")
+    for row in public:
+        name = row["project"]
+        if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", name):
+            raise ValueError("Unexpected project name")
+        files = data[name]["files"]
+        if not isinstance(files, dict) or not all(
+            isinstance(value, str) and re.fullmatch(r"[a-f0-9]{64}", value)
+            for value in files.values()
+        ):
+            raise ValueError("Invalid file digest")
+        expected = {"atlas_assist/" + p for p in COMPANION}
+        if not expected.issubset(files):
+            raise ValueError("Incomplete companion snapshot")
+        hashes = row["hashes"]
+        if not isinstance(hashes, dict) or set(hashes) != (set() if name == HUB else COMPANION):
+            raise ValueError("Unexpected connector file list")
+        for file, known in hashes.items():
+            if files["atlas_assist/" + file] != known:
+                raise ValueError("Connector and review snapshot disagree")
 
 
 def baseline():
-    data = json.loads((HERE / "reviewed.json").read_text(encoding="utf-8"))
-    public = json.loads((HERE / "directory.json").read_text(encoding="utf-8"))
-    if set(data) != {row["project"] for row in public}:
-        raise ValueError("Project list and review snapshot differ")
-    for row in public:
-        item = data[row["project"]]
-        for file, expected in row["hashes"].items():
-            if item["files"].get("atlas_assist/" + file) != expected:
-                raise ValueError("Connector and review snapshot disagree")
+    data = json.loads(read_file(HERE, "reviewed.json").decode(), object_pairs_hook=unique)
+    public = json.loads(read_file(HERE, "directory.json").decode(), object_pairs_hook=unique)
+    validate(data, public)
+    hub = data[HUB]["files"]
+    for file in ("assist.py", "route.py", "domain.py", "project.json", "directory.json"):
+        path = "atlas_assist/" + file
+        if digest(HERE.parent, path) != hub.get(path):
+            raise ValueError("Hub file differs from the review snapshot: " + file)
     return data
 
 
@@ -88,7 +129,7 @@ def main():
         approved = baseline()
         roots = [args.all / name for name in approved] if args.all else args.roots
         report = audit(roots, approved)
-    except (OSError, ValueError, KeyError, RuntimeError) as exc:
+    except (OSError, ValueError, TypeError, KeyError, RuntimeError) as exc:
         parser.error(str(exc))
     if args.json:
         print(json.dumps(report, indent=2))

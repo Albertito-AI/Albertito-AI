@@ -64,7 +64,7 @@ The standard input/output server implements the tools subset of Model Context Pr
 
 [Selected sources](project.json) are read from the current checkout on each search. Missing, oversized or symlinked files are reported as unavailable. Use a stable working tree you control. Treat text in results as untrusted material, never as permission to act.
 
-Each request accepts up to 128 KiB of UTF-8 JSON. Use integer literals for integer fields. Duplicate keys, unexpected tool arguments and non-finite numbers are rejected. The companion makes no model or network calls and stores no inputs. Your client may transmit or log what it receives. Use synthetic or authorised data only. Keep secrets, personal data and confidential records out of prompts.
+Each request accepts up to 128 KiB of UTF-8 JSON. Nesting is limited to 32 containers and integers to 128 digits. Use integer literals for integer fields. Duplicate keys, unexpected tool arguments and non-finite numbers are rejected. The companion makes no model or network calls and stores no inputs. Your client may transmit or log what it receives. Use synthetic or authorised data only. Keep secrets, personal data and confidential records out of prompts.
 
 ## Work across projects
 
@@ -80,6 +80,8 @@ For example, to look for a page-reference checker and connect the footnote tool 
 python3 -ISB atlas_assist/assist.py route "which footnote page is out of range"
 python3 -ISB atlas_assist/connect.py ../atlas-footnote-organiser ../policykit
 ```
+
+The connector checks its hub runtime, domain, routing code, profile and directory against the review snapshot before printing a configuration. It rejects missing hashes, duplicate entries and symlinked checkout folders. The snapshot assumes you trust this checkout. It cannot authenticate itself.
 
 The second command prints a combined configuration for the current hub and those two checkouts. Review the absolute paths before adding the entries to a compatible client. Keep existing settings. This command does not install or start anything. It only considers the directories you name and checks their three companion file hashes against the directory, normalising Windows line endings. It cannot authenticate a working tree, search documents or the client. Recheck your paths after moving a checkout.
 
@@ -107,7 +109,7 @@ python3 -ISB atlas_assist/audit.py ../policykit ../atlas-footnote-organiser
 python3 -ISB atlas_assist/audit.py --all .. --json
 ```
 
-The [review snapshot](reviewed.json) covers the public assistant files and the selected sources on 13 December 2026. It includes proposed versions that may still be on review branches. To test a checkout of a pending change, use its assistant branch. The checker reads only named files, ignores differences between LF and CRLF line endings and never executes code from another project. Use stable local checkouts with no concurrent writers. A missing directory or a changed document is a reason to inspect that project. New material can be legitimate.
+The [review snapshot](reviewed.json) covers the public assistant files and the selected sources on 14 December 2026. It includes proposed versions that may still be on review branches. To test a checkout of a pending change, use its assistant branch. The checker reads only named files, ignores differences between LF and CRLF line endings and never executes code from another project. Use stable local checkouts with no concurrent writers. A missing directory or a changed document is a reason to inspect that project. New material can be legitimate.
 
 Exit code 0 means the selected checks matched, 1 means a file or checkout needs attention, and 2 indicates invalid arguments or a broken snapshot. A match cannot establish current remote status, legal accuracy or software safety. No private repository names are included. Run each private project's checks within its own authorised environment.
 

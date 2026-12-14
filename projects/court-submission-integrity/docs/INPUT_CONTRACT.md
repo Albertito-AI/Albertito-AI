@@ -92,3 +92,17 @@ CLI exit `0`: reports generated. Exit `2`: invalid input or IO failure. These ar
 process outcomes, never filing outcomes. Output folders and files are created
 exclusively. Cleanup after an ordinary write failure is best-effort, not atomic
 transactionality. Real sensitive files are not approved inputs for this alpha.
+
+### Document intake and replay
+
+When using the intake CLI, `--sources` takes a JSON object with
+`schema_version` set to `"0.1"` and a `sources` array. Use `[]` to supply
+an empty collection. A null collection is invalid. The `source_library_sha256`
+field in `intake.json` and the report's intake record identifies the exact
+bytes of this file. It is null when the option was omitted. The original
+document's hash remains separate.
+
+The intake CLI writes `package.json` in the same compact UTF-8 encoding used
+to compute `package_digest`. The file's SHA-256 therefore matches that field,
+and the core CLI can read it within the same size limit. These hashes identify
+bytes only. They cannot establish the authenticity of a source.

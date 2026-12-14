@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import runpy
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -10,8 +11,8 @@ HERE = Path(__file__).resolve().parent
 
 def configuration(roots):
     # No automatic directory scans or imports from a second checkout.
-    rows = json.loads((HERE / "directory.json").read_text(encoding="utf-8"))
-    pinned = {r["project"]: r["hashes"] for r in rows if r["hashes"]}
+    audit = runpy.run_path(str(HERE / "audit.py"))
+    records = audit["baseline"]()
     servers = {}
 
     def add(name, folder):
@@ -22,19 +23,21 @@ def configuration(roots):
 
     add("Albertito-AI", HERE)
     for path in roots:
+        if path.is_symlink():
+            raise ValueError("Expected a checkout directory, not a symlink")
         folder = path.resolve(strict=True) / "atlas_assist"
         if folder.is_symlink() or not folder.is_dir():
             raise ValueError("Expected a trusted checkout with an atlas_assist directory")
         hashes = {}
         for filename in ("project.json", "assist.py", "domain.py"):
-            file = folder / filename
-            if file.is_symlink() or not file.is_file() or file.stat().st_size > 262144:
-                raise ValueError("Expected regular companion files")
-            data = file.read_bytes().replace(b"\r\n", b"\n")
+            data = audit["read_file"](folder, filename)
             hashes[filename] = hashlib.sha256(data).hexdigest()
             if filename == "project.json":
-                name = json.loads(data.decode("utf-8"))["project"]
-        if not isinstance(name, str) or pinned.get(name) != hashes:
+                name = json.loads(data.decode(), object_pairs_hook=audit["unique"])["project"]
+        if not isinstance(name, str) or name not in records or any(
+            records[name]["files"]["atlas_assist/" + file] != value
+            for file, value in hashes.items()
+        ):
             raise ValueError("Unrecognised checkout or changed companion. Review the versions first.")
         add(name, folder)
     return {"mcpServers": servers}
