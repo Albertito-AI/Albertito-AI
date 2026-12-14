@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The 24 out of 27 puzzle | Tan Rank Lab · Atlas Open Mathematics</title>
+<meta name="description" content="Explore the proposed maximum rank of tensor products of alternating matrix spaces. Compute five exact determinants and review the proposed rule for all sizes.">
+<meta name="author" content="Atlas Open Mathematics, directed by Albert Tan Sin Hon">
+<link rel="canonical" href="https://albertito-ai.github.io/Albertito-AI/tan-rank-lab/">
+<meta property="og:url" content="https://albertito-ai.github.io/Albertito-AI/tan-rank-lab/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Why do only 24 of 27 directions survive?">
+<meta property="og:description" content="A working proof and a challenge from Tan Rank Lab. Can you improve a 21-term construction across all odd characteristics? Run the exact check in your browser.">
+<meta name="theme-color" content="#102d3b">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6ef;color:#152d3b;font:16px/1.55 system-ui,sans-serif}main{max-width:1140px;margin:auto;padding:0 clamp(18px,4vw,55px) 3rem}
+header,nav,.row,.pair{display:flex;justify-content:space-between;align-items:center;gap:.75rem;flex-wrap:wrap}
+header{border-bottom:1px solid #99aea8;padding:22px 0 18px}header b,.label{font:bold 12px/1.4 system-ui;letter-spacing:1.65px;text-transform:uppercase;color:#006762}header span,small,footer{color:#495e66;font-size:13px}nav{justify-content:flex-start;margin:22px 0}
+button{font:600 14px system-ui;padding:10px 15px;border:1px solid #9eaea9;border-radius:4px;background:#fffef9;color:#18423f;cursor:pointer}button[aria-pressed=true],.primary{background:#006760;color:white;border-color:#006760}button:hover{box-shadow:0 0 0 2px #c1d8d1}button:focus-visible,input:focus-visible{outline:3px solid #d37641;outline-offset:3px}
+h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.12;letter-spacing:-.025em;margin:12px 0}h1{font-size:clamp(32px,4.5vw,55px)}h2{font-size:clamp(25px,3.2vw,36px)}p{margin:12px 0}.intro{max-width:810px;color:#374d57;font-size:17px}.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,58px);align-items:start;margin:30px 0 20px}
+.panel{padding:clamp(16px,2.4vw,29px);background:#fffefb;border:1px solid #ccdbd5;border-radius:5px}.total{font:bold clamp(45px,5vw,64px) Georgia;color:#006760}.total span{font:24px Georgia;color:#536a74}.choices{display:flex;flex-wrap:wrap;gap:8px;margin:17px 0}.choices button{font-size:13px;padding:8px 11px}
+canvas{display:block;width:min(100%,365px);margin:14px auto;background:#f2f4ed;image-rendering:pixelated}summary{cursor:pointer;font-weight:bold}details{margin:15px 0}#result{min-height:52px;padding-top:12px;font-size:15px;color:#006762;font-weight:600}footer{margin-top:25px;border-top:1px solid #adc1bd;padding:18px 0}table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:11px 4px;border-bottom:1px solid #d2ddd9}th:first-child,td:first-child{text-align:left}th{font-size:13px}input{width:100%;accent-color:#006760;margin:12px 0}
+.pair{flex-wrap:nowrap;gap:12px;align-items:stretch;margin:22px 0}.pair div{flex:1;background:#eaf2ec;padding:15px}.pair strong{display:block;font:28px Georgia;margin-top:7px;color:#006760}.pair span{font-size:14px}.highlight{background:#e6efec;border-left:4px solid #006760;padding:14px 18px;margin-top:16px}#support{font:14px/1.55 monospace;overflow-wrap:anywhere}.bar{height:15px;background:linear-gradient(to right,#dae5de 0% 22.68041237%,#b2512f 22.68041237% 31.57894737%,#dae5de 31.57894737% 100%);position:relative;margin:28px 0 8px}.bar span{position:absolute;top:-5px;bottom:-5px;width:3px;background:#152d3b}a{color:#006760}
+@media(max-width:740px){.cols{grid-template-columns:1fr;margin-top:18px}.panel{padding:16px}button{padding:10px}.pair strong{font-size:24px}.intro{font-size:16px}header{gap:4px}nav{gap:6px}.choices{gap:6px}}
+
+:root{--deep:#102d3b;--sea:#006760;--paper:#f8f7f1;--rule:#c7d3cf}
+body{background:var(--paper);color:var(--deep)}
+main{max-width:1210px}
+header{padding:24px 0 20px}header b{display:flex;align-items:center;gap:12px}
+header svg{width:31px;height:31px;flex-shrink:0}
+header a,a{color:#005c56;text-underline-offset:4px}
+header span{font-size:14px}
+nav{margin:20px 0 28px}
+nav a{margin-left:auto;font-size:14px;font-weight:650}
+h1{letter-spacing:-.04em;max-width:870px;font-size:clamp(41px,5.6vw,75px);line-height:1.03}
+h1 em{font-weight:normal;color:var(--sea)}
+h2{font-size:clamp(29px,3.2vw,42px)}
+.intro{font-size:clamp(17px,1.7vw,20px);max-width:850px}
+.cols{grid-template-columns:minmax(0,1.14fr) minmax(0,1fr);margin-top:28px}
+#math .cols{border-top:1px solid var(--rule);padding-top:28px}
+#math .panel{padding:20px clamp(17px,2vw,27px);border-radius:2px;border:0;background:var(--deep);color:white}
+#math .panel .label,#math .panel small{color:#eff7f0}
+#math .panel .label{letter-spacing:1px}
+#math .panel small{display:block;line-height:1.4}
+#image{width:min(100%,330px);background:#eef2ea}
+#math .total{margin-top:12px;line-height:1.1;letter-spacing:-.06em}
+#math .total span{letter-spacing:-.01em}
+#description{max-width:54ch}
+.choices{gap:6px}
+.choices button{font-weight:650;padding:10px}
+#check{font-size:15px;padding:14px 18px}
+#result{font-size:15px;min-height:48px}
+.action{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:19px 0}
+.action a{font-size:15px;font-weight:650}
+.action .primary{padding:12px 17px;color:white;text-decoration:none;border-radius:4px}
+.highlight{padding:17px 22px;margin:25px 0}
+.proof{border-top:1px solid var(--rule);padding:28px 0 0;margin:36px 0}
+.proof p{max-width:82ch}
+#math .challenge{background:#f0ece2; padding:clamp(20px,3.6vw,39px);margin:28px 0 0}
+.challenge p{max-width:77ch}
+label{font-weight:650}
+details{padding:12px 0;border-top:1px solid var(--rule)}
+textarea{display:block;width:100%;background:white;color:var(--deep);border:1px solid #668782;font:15px/1.5 monospace;resize:vertical;margin:9px 0 12px;padding:10px;border-radius:3px}
+#customResult{font-size:15px;font-weight:600}
+button:disabled{cursor:wait;opacity:.7}
+:focus-visible{outline:3px solid #b34b29;outline-offset:4px}
+#econ .intro{max-width:850px}
+footer{display:flex;gap:22px;align-items:baseline;justify-content:space-between}
+footer div{max-width:700px}
+footer a{font-weight:650}
+@media(max-width:790px){.cols{grid-template-columns:1fr}nav a{margin-left:0}nav{gap:11px}footer{flex-wrap:wrap}header{gap:11px}#math .cols{padding-top:20px}.choices button{padding:9px}.action{gap:11px}}
+@media(max-width:420px){nav{justify-content:flex-start}nav button{padding:10px 8px;font-size:13px}header b{font-size:11px;letter-spacing:1px}}
+@media print{body{background:#fff}nav,button{display:none}section[hidden]{display:block}#math .panel{background:#fff}#math .panel small,#math .panel .label{color:var(--deep)}.panel{break-inside:avoid}}
+</style></head><body><main>
+<header><b><svg aria-hidden="true" viewBox="0 0 32 32"><path fill="#006760" d="M0 0h9v9H0zM11 11h10v10H11zM23 23h9v9h-9z"/><path fill="#b2512f" d="M0 23h9v9H0zM23 0h9v9h-9z"/></svg>Atlas Open Mathematics</b><span>Albert Tan Sin Hon &nbsp; / &nbsp; Working note 0.1</span></header>
+<nav aria-label="Experiments"><button id="mathTab" aria-controls="math" aria-pressed="true">01 &nbsp; Tan Rank Lab</button><button id="econTab" aria-controls="econ" aria-pressed="false">02 &nbsp; Emissions bonuses</button><a href="manual/">Read the manual</a></nav>
+<noscript>The proof and sources are available without JavaScript. Enable JavaScript to run the two experiments locally.</noscript>
+<section id="math">
+<h1>Why do only <em>24 of 27</em> directions survive?</h1>
+<p class="intro">A skew-symmetric matrix of order 27 can have rank 26. For sums of Kronecker products of three skew-symmetric matrices of order three, the proposed limit falls to 24. What rules out those last two directions?</p>
+<div class="action"><a href="../math-arcade/rank/" class="primary">Play Rank Rescue</a><a href="../math-arcade/olympiad/rank/">Try the Olympiad puzzle</a><a href="#challenge">Improve the construction</a><a href="Atlas_Rank_Formula.pdf">Working note (PDF)</a></div>
+<div class="cols">
+<div>
+<div class="label">01 &nbsp; / &nbsp; Choose the factor sizes</div>
+<div class="choices" id="sizes"></div>
+<div id="value" class="total" aria-live="polite"></div><div class="label">Proposed maximum rank / matrix order</div>
+<p id="description"></p>
+<button class="primary" id="check">Calculate the determinant</button>
+<div role="status" id="result"></div>
+<details><summary>Which terms are present?</summary><p id="support"></p><small>The indices start at zero. Each selects one product of elementary skew-symmetric matrices, in the order specified on page 2 of the note.</small></details>
+</div>
+<div class="panel"><div class="row"><div class="label" id="order"></div><small id="terms"></small></div><canvas id="image" role="img" aria-label="Matrix entry plot"></canvas>
+<small>Green entries equal +1, rust entries equal −1 and the pale cells are zero. This is the top-left square used to compute the determinant.</small></div>
+</div>
+<div class="highlight"><strong>What does a successful check establish?</strong> Rank counts the number of independent directions in the output. A nonzero determinant of a 24 by 24 square inside a larger matrix proves the rank is at least 24. An upper bound has to cover every choice of coefficients.</div>
+<div class="proof">
+<div class="label">02 &nbsp; / &nbsp; The argument for review</div>
+<h2>Where do the three directions go?</h2>
+<p>Page 3 of the <a href="Atlas_Rank_Formula.pdf#page=3">working note</a> starts with a family of matrices that send three independent vectors to zero. The key question is whether this family, after changes of basis, covers enough examples to force every minor of order 25 to vanish identically. The argument uses a Jacobian determinant to make that step.</p>
+<details><summary>Read the precise claim and assumptions</summary>
+<p>Let <i>W<sub>d</sub></i> be the space of skew-symmetric matrices of size <i>d</i> over an infinite field of characteristic other than two. Take the linear span of Kronecker products from <i>m</i> such spaces with sizes at least three. Let <i>D</i> be the product of the sizes.</p>
+<p>The proposed maximum ordinary matrix rank is 24 for the triple (3, 3, 3). For all other lists the proposed value is <i>D</i> − 1 if both <i>m</i> and <i>D</i> are odd, and <i>D</i> otherwise. This concerns arbitrarily weighted sums. The five examples above use coefficients zero and one. The challenge below also allows −1.</p>
+<p>The <a href="https://github.com/Albertito-AI/atlas-open-mathematics/pull/26">earlier induction</a> concerns equal sizes three. The research question is whether the proposed rule works for every list of sizes. We claim no priority for the 24 out of 27 case. We welcome earlier sources and independent review of the full argument. See the <a href="Atlas_Rank_Formula.pdf#page=5">notes on prior work</a> for the two-copy result, the three-qutrit normal form and related constructions.</p>
+</details>
+</div>
+<div id="challenge" class="challenge">
+<div class="label">03 &nbsp; / &nbsp; Open challenge</div>
+<h2>Can 20 terms suffice?</h2>
+<p>Five factors of size three give 243 possible elementary products. The working note uses 27 of them. Allowing negative coefficients brings that number down to 21. Try to find a shorter list whose determinant has absolute value 1 or another power of two. Such a determinant stays nonzero in every field of characteristic other than two. The programme computes the determinant of the first 242 rows and columns with exact integers.</p>
+<label for="edit">Indices from 0 to 242, each used at most once. Prefix an index with a minus sign for coefficient −1.</label>
+<textarea id="edit" rows="3" maxlength="1300" spellcheck="false" aria-describedby="convention"></textarea>
+<div class="row"><button class="primary" id="testList">Test my list</button><button class="primary" id="signed21">Try 21 terms · flip 16</button><button id="positive21">21 terms · all positive</button></div>
+<div class="choices"><button id="signed24">24 terms · flip 80</button><button id="dropTerm">Remove 88</button><button id="signed26">26 terms · flip 16</button><button id="signed25">25 terms · flip 108</button><button id="resetList">Restore 27 terms</button></div>
+<p id="customResult" role="status"></p>
+<p><strong>21 terms, one decisive sign.</strong> Choose the 21 positive terms above. The leading minor has determinant 25, which vanishes in characteristic five. Change only the coefficient of term 16 to −1. The determinant becomes 1. Now the same minor certifies rank 242 in every field of characteristic other than two.</p>
+<details><summary>Trace three intermediate constructions</summary>
+<p>For each of these comparisons start from the original 27 terms. Remove term 88 and the determinant becomes 9. This works over the rationals but the same minor vanishes in characteristic three. Can a single change of sign repair it?</p>
+<ul>
+<li><strong>26 terms.</strong> Omit 88 and change the coefficient of 16 to −1. The determinant is 1.</li>
+<li><strong>25 terms.</strong> Omit 88 and 126 and change the coefficient of 108 to −1. The determinant is 256, a power of two.</li>
+<li><strong>24 terms.</strong> Omit 24, 66, 88 and 108. Add product 3 and change the coefficient of 80 to −1. The determinant returns to 1.</li>
+</ul></details>
+<p>See the <a href="https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/research/rank_lab/signed.md">signed constructions and exact checks</a>. These examples do not establish a minimum number of terms.</p>
+<small id="convention">Use commas or spaces. For example, −16 selects product 16 with coefficient −1. Use −0 to change the sign of product 0. At each position the pairs are (0,1), (0,2) and (1,2), with the last position changing fastest. A zero determinant leaves the other minors untested.</small>
+</div>
+<div class="proof">
+<div class="label">04 &nbsp; / &nbsp; Independent scrutiny</div>
+<h2>Found a shorter list or an earlier theorem?</h2>
+<p>For a calculation, give the index list, field, minor and exact result. For a possible gap, identify the step and provide a counterexample or an objection. For an earlier result, cite the theorem and explain how its assumptions match. A shorter list improves the construction without settling the general proof.</p>
+<div class="action"><a class="primary" href="https://github.com/Albertito-AI/atlas-open-mathematics/issues/31">Join the 20-term challenge</a><a href="Atlas_Rank_Formula.pdf">Download the working note</a></div>
+</div>
+</section>
+<section id="econ" hidden>
+<h1>Can a tougher target <em>raise emissions?</em></h1>
+<p class="intro">A manager earns a bonus of five for meeting a reduction target. Move the supplier weight and compare a 3% target with a 5% target. Both projects deliver the same output. All figures are fictional.</p>
+<div class="cols"><div>
+<div class="row"><label class="label" for="weight">Supplier weight</label><output class="total" id="pct" for="weight">25%</output></div>
+<input type="range" id="weight" min="0" max="1000" step="1" value="250">
+<div class="choices" id="presets"><button data-w="0">Own only</button><button data-w="250">One quarter</button><button data-w="1000">Full coverage</button></div>
+<table><thead><tr><th>Option</th><th>Own</th><th>Supplier</th><th>Total</th><th>Cost</th></tr></thead><tbody>
+<tr><td>Baseline</td><td>80</td><td>20</td><td>100</td><td>n/a</td></tr>
+<tr><td>Make</td><td>82</td><td>0</td><td>82</td><td>1</td></tr>
+<tr><td>Buy</td><td>70</td><td>30</td><td>100</td><td>4</td></tr></tbody></table>
+<p>Only Make and Buy are available. The manager chooses the largest bonus less private cost. The contract counts own emissions plus the selected fraction of supplier emissions.</p>
+</div>
+<div class="panel" aria-live="polite"><div class="label">Change in total emissions</div><div class="total" id="delta"></div><div class="pair"><div id="low"></div><div id="high"></div></div>
+<p id="why"></p><div class="bar"><span id="indicator"></span></div><small>The rust interval is the exact range for these two targets and costs. It includes 22/97 of supplier emissions and ends just before 6/19, approximately 22.68% to 31.58%.</small>
+</div></div>
+<div class="highlight"><strong>Why testing the extremes misses the switch.</strong> At zero weight, Buy wins at both targets. With full coverage, Make wins at both. At one quarter, the stricter target changes the winning project even though the manager earns the bonus in each case. The 18-unit increase is relative to Make. Buy returns to the baseline.</div>
+<p>This is a prediction for the specified payoffs. Whether people or firms respond this way requires separate evidence. <a href="https://github.com/Albertito-AI/atlas-quant/tree/main/research/incentives">See the assumptions and challenge the model in Atlas Quant.</a></p>
+</section>
+<section class="proof" aria-labelledby="resources">
+<h2 id="resources">Check the evidence</h2>
+<p>How many tiles does it take to reach rank 24? Try <a href="../math-arcade/rank/#3">round three</a> and then read the <a href="https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/research/rank_lab/five.md">five-tile argument</a>. It counts elementary products in one fixed basis. The larger conjecture requires a separate proof.</p>
+<div class="action"><a href="manual/" class="primary">Read the manual</a><a href="Tan_Rank_Lab_Manual.pdf">Manual (PDF)</a><a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/rank_lab">Python checks</a><a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/receipts">Verify a receipt</a><a href="https://raw.githubusercontent.com/Albertito-AI/atlas-open-mathematics/main/research/rank_lab/start.json">Agent entry point (JSON)</a></div>
+</section>
+<section aria-labelledby="review-title"><h2 id="review-title">For reviewers and agents</h2>
+<p>Can 20 signed terms keep 242 directions? Rebuild the example using only the definitions, then compare your result. A counterexample or an earlier paper is as valuable as a successful replay.</p>
+<div class="action"><a class="primary" href="https://github.com/Albertito-AI/atlas-open-mathematics/issues/31">Submit a check or correction</a><a href="https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/research/rank_lab/REVIEW.md">Review protocol</a><a href="https://raw.githubusercontent.com/Albertito-AI/atlas-open-mathematics/main/research/rank_lab/start.json">Agent entry point</a></div></section>
+<footer><div><strong>Project director and publisher <a href="https://orcid.org/0009-0001-8996-7933">Albert Tan Sin Hon</a>.</strong> OpenAI Codex developed the proposed extension, experiments and checks for review. Independent mathematical review and priority assessment remain open. Calculations run locally in your browser. All rights reserved in the original material on this page where applicable. Existing licences remain in force.</div><a href="https://github.com/Albertito-AI/atlas-open-mathematics">Atlas Open Mathematics</a></footer>
+</main>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+function tab(m) {
+  el("math").hidden=!m; el("econ").hidden=m;
+  el("mathTab").setAttribute("aria-pressed",m); el("econTab").setAttribute("aria-pressed",!m);
+}
+el("mathTab").onclick=()=>{tab(true);if(location.hash&&location.protocol!=="file:")history.replaceState(null,"",location.pathname+location.search)};
+el("econTab").onclick=()=>{tab(false);if(location.protocol!=="file:")history.replaceState(null,"","#emissions")};
+if(location.hash==="#emissions")tab(false);
+window.addEventListener("hashchange",()=>tab(location.hash!=="#emissions"));
+const cases = [
+ [[3,4],12,[0,11,14,15],1,"All twelve directions survive. Although one factor has odd size, the number of factors is even."],
+ [[3,5],15,[2,4,15,18,23,27],2,"Both sizes are odd. The sum still reaches full rank, even though each individual product loses directions."],
+ [[3,3,3],24,[0,5,7,13,15,20],1,"The exception. Skew symmetry alone permits rank 26. The proposed proof finds three directions that must be lost. Compare the next example, where only one is lost."],
+ [[3,3,5],44,[0,3,17,24,28,32,44,51,59,63,69,72,86],1,"Changing the final dimension from three to five leaves only one lost direction. This case starts the argument for mixed odd triples."],
+ [[3,3,3,3,3],242,[0,16,24,49,55,66,80,83,88,92,108,114,126,129,135,147,151,155,166,182,184,204,205,206,218,224,228],1,"Twenty-seven terms retain 242 of 243 directions. Try the 21-term signed example below. It works in every characteristic other than two."]];
+let selected, grid;
+function build(ds,n,indices) {
+  const words=Array.from({length:n},(_,i)=>{let v=[];for(const d of [...ds].reverse()){v.unshift(i%d);i=Math.floor(i/d)}return v});
+  const chosen=new Map(indices.map(x=>[Math.abs(x),x<0||Object.is(x,-0)?-1:1]));
+  return words.map(row=>words.map(col=>{
+    let code=0,s=1;
+    for(let k=0;k<ds.length;k++){
+      const a=Math.min(row[k],col[k]),b=Math.max(row[k],col[k]),d=ds[k];
+      if(a===b)return 0;if(row[k]>col[k])s=-s;
+      code=code*d*(d-1)/2+a*(2*d-a-1)/2+b-a-1;
+    }return chosen.has(code)?s*chosen.get(code):0;
+  }));
+}
+function determinant(grid){
+  const A=grid.map(row=>row.map(x=>BigInt(x))),n=A.length;let sign=1n,prev=1n;
+  for(let k=0;k<n-1;k++){
+    let p=k;while(p<n&&A[p][k]===0n)p++;
+    if(p===n)return 0n;
+    if(k!==p){[A[k],A[p]]=[A[p],A[k]];sign=-sign}
+    let pivot=A[k][k];
+    for(let i=k+1;i<n;i++){
+      let z=A[i][k];if(z===0n&&pivot===prev)continue;
+      for(let j=k+1;j<n;j++){
+        const v=A[i][j]*pivot-z*A[k][j];
+        if(v%prev!==0n)throw Error("Non-exact division");
+        A[i][j]=v/prev;
+      }
+    } prev=pivot;
+  }return sign*A[n-1][n-1];
+}
+function choose(idx){
+  selected=idx;
+  const [ds,n,indices,answer,desc]=cases[idx];grid=build(ds,n,indices);
+  el("value").innerHTML=n+" <span>/ "+ds.reduce((a,b)=>a*b)+"</span>";
+  el("description").textContent=desc;el("support").textContent=indices.join(", ");
+  el("order").textContent=n+" × "+n+" minor";el("terms").textContent=indices.length+" terms";
+  el("result").textContent="The note reports a determinant of "+answer+".";
+  Array.from(el("sizes").children).forEach((b,i)=>b.setAttribute("aria-pressed",i===idx));
+  const cv=el("image"),side=Math.max(2,Math.floor(760/n));cv.width=cv.height=n*side;
+  cv.setAttribute("aria-label","Leading "+n+" by "+n+" matrix of the "+ds.join(" by ")+" example");
+  const c=cv.getContext("2d");grid.forEach((row,i)=>row.forEach((z,j)=>{
+    if(z){c.fillStyle=z>0?"#006760":"#b2512f";c.fillRect(j*side,i*side,side-(n<50?1:0),side-(n<50?1:0))}
+  }));
+}
+cases.forEach(([ds],i)=>{const b=document.createElement("button");b.textContent=ds.join(" × ");b.onclick=()=>choose(i);el("sizes").appendChild(b)});
+el("check").onclick=()=>{
+  const i=selected;el("result").textContent="Calculating with exact integers…";
+  setTimeout(()=>{if(i!==selected)return;try{const d=determinant(grid);el("result").textContent="Calculated determinant = "+d+". "+(d===BigInt(cases[i][3])?"The finite check passes.":"The recorded value needs review.")}catch(e){el("result").textContent="Check failed. "+e.message}},25);
+};
+function weight(){
+  const w=Number(el("weight").value),base=80000+20*w,make=82000,buy=70000+30*w;
+  el("pct").textContent=(w/10)+"%";el("indicator").style.left=(w/10)+"%";
+  el("presets").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",Number(b.dataset.w)===w));
+  function pick(t,where){
+    const m=100*make<=(100-t)*base, b=100*buy<=(100-t)*base;
+    const sel=(m?5:0)-1 > (b?5:0)-4;
+    el(where).innerHTML=t+"% target<strong>"+(sel?"Make":"Buy")+"</strong><span>"+(sel?82:100)+" units<br>"+((sel?m:b)?"Bonus earned":"No bonus")+"</span>";
+    return sel?82:100;
+  }
+  const a=pick(3,"low"),b=pick(5,"high");
+  el("delta").textContent=(b>a?"+":"")+(b-a)+" units";
+  el("why").textContent="Measured reductions are "+(100*(base-make)/base).toFixed(2)+"% for Make and "+(100*(base-buy)/base).toFixed(2)+"% for Buy. Eligibility uses unrounded values.";
+}
+el("weight").oninput=weight;
+el("presets").querySelectorAll("button").forEach(b=>b.onclick=()=>{el("weight").value=b.dataset.w;weight()});
+function resetList(){
+  el("edit").value=cases[4][2].join(", ");
+  el("customResult").textContent="The starting list gives determinant 1.";
+}
+function parseList(text){
+  const parts=text.trim().replaceAll("−","-").split(/[\s,]+/);
+  if(parts.some(t=>!/^[-+]?\d{1,3}$/.test(t)||Math.abs(Number(t))>242))throw Error("Use indices 0 to 242 with an optional sign.");
+  const indices=parts.map(Number);
+  if(new Set(indices.map(Math.abs)).size!==indices.length)throw Error("Each index may appear only once.");
+  return indices;
+}
+el("edit").oninput=()=>{el("customResult").textContent="List changed. Run the check to see its determinant."};
+el("resetList").onclick=resetList;
+function example(omit,flip,add=[],support=cases[4][2]){
+  el("edit").value=support.filter(n=>!omit.includes(n)).concat(add).sort((a,b)=>a-b).map(n=>n===flip?"-"+n:n).join(", ");
+  el("edit").oninput();
+  el("testList").click();
+}
+el("dropTerm").onclick=()=>example([88]);
+el("signed26").onclick=()=>example([88],16);
+el("signed25").onclick=()=>example([88,126],108);
+el("signed24").onclick=()=>example([24,66,88,108],80,[3]);
+const shortSupport=[0,3,16,47,49,55,80,114,119,129,147,151,154,155,166,182,184,204,205,224,228];
+el("signed21").onclick=()=>example([],16,[],shortSupport);
+el("positive21").onclick=()=>example([],undefined,[],shortSupport);
+el("testList").onclick=()=>{
+  const status=el("customResult"),text=el("edit").value;
+  let indices;
+  try{indices=parseList(text)}catch(e){status.textContent=e.message;return}
+  status.textContent="Calculating the determinant…";
+  for(const b of ["testList","dropTerm","signed26","signed25","signed24","signed21","positive21"])el(b).disabled=true;
+  setTimeout(()=>{
+    try{
+      if(el("edit").value!==text)return;
+      const d=determinant(build(cases[4][0],242,indices));
+      const absolute=d<0n?-d:d;
+      const message=d===0n?"This minor is singular. Other minors may still work.":
+        (absolute&(absolute-1n))!==0n?"Rank 242 over the rationals. An odd prime divides this determinant, so the cross-field check fails.":
+        indices.length<21?"A shorter example with the required determinant. Please share it for independent verification.":
+        "This minor works in all characteristics other than two. Try fewer than 21 terms.";
+      status.textContent=indices.length+(indices.length===1?" term. ":" terms. ")+"Determinant = "+d+". "+message;
+    }catch(e){status.textContent="Check failed. "+e.message}
+    finally{for(const b of ["testList","dropTerm","signed26","signed25","signed24","signed21","positive21"])el(b).disabled=false}
+  },25);
+};
+resetList();choose(2);weight();
+</script></body></html>
