@@ -41,6 +41,23 @@ class PipelineTests(unittest.TestCase):
     def build(self, refs=None, previous=None, now=NOW, responses=None, rechecks=None, curated_only=False):
         return pipeline.build_library(self.config, [] if refs is None else refs, self.base, self.previous if previous is None else previous, self.responses if responses is None else responses, now, rechecks, curated_only=curated_only)
 
+    def test_regional_disclosure_priority_preserves_the_daily_budget(self):
+        self.assertEqual(self.source["id"], "esg-disclosure")
+        self.assertEqual(self.config["daily_limit"], 9)
+        self.assertEqual([s["daily_limit"] for s in self.config["sources"]], [5, 2, 2])
+        for term in ("Singapore", "Thailand", "ASEAN"):
+            self.assertIn(term, self.source["query"])
+        self.responses[self.source["id"]]["items"] = [work(i) for i in range(7)]
+        first = self.build()
+        self.assertEqual(len(first["items"]), 5)
+        self.assertEqual(len(first["pending"]), 2)
+        self.assertTrue(all(item["review_status"] == "metadata_only" for item in first["items"]))
+        again = self.build(previous=first)
+        self.assertEqual(len(again["items"]), 5)
+        following = self.build(previous=again, now="2026-10-30T01:00:00Z")
+        self.assertEqual(len(following["items"]), 7)
+        self.assertEqual(following["pending"], [])
+
     def test_realistic_metadata_admission_retains_attribution(self):
         self.responses[self.source["id"]]["items"] = [work()]
         result = self.build()
@@ -284,6 +301,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(short_page, {"year": 2022, "offset": 0})
 
     def test_pending_survives_quota_and_source_failure_without_fake_freshness(self):
+        self.source["daily_limit"] = 3  # Exercise the three-record boundary explicitly.
         self.responses[self.source["id"]]["items"] = [work(i) for i in range(7)]
         first = self.build()
         self.assertEqual(len(first["items"]), 3)
@@ -303,6 +321,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(next_day["last_successful_refresh"], NOW)
 
     def test_pending_overflow_is_bounded_and_reported(self):
+        self.source["daily_limit"] = 3  # Exercise the three-record boundary explicitly.
         self.config["pending_limit_per_topic"] = 2
         self.responses[self.source["id"]]["items"] = [work(i) for i in range(8)]
         result = self.build()
@@ -327,6 +346,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(sum(i.get("venue") == "One Book" for i in next_day["items"]), 2)
 
     def test_journal_container_does_not_trigger_chapter_limit(self):
+        self.source["daily_limit"] = 3  # Exercise the three-record boundary explicitly.
         self.responses[self.source["id"]]["items"] = [work(i) for i in range(4)]
         result = self.build()
         self.assertEqual(len(result["items"]), 3)
@@ -358,6 +378,7 @@ class PipelineTests(unittest.TestCase):
         self.assertIn("updated-by", pipeline.SELECT_FIELDS.split(","))
 
     def test_separate_retraction_notice_flags_original_and_pending_record(self):
+        self.source["daily_limit"] = 3  # Exercise the three-record boundary explicitly.
         self.responses[self.source["id"]]["items"] = [work(i) for i in range(4)]
         first = self.build()
         published = first["items"][0]
@@ -392,6 +413,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(attempted["last_metadata_attempt"], "2026-10-30T01:00:00Z")
 
     def test_promotion_into_base_retains_provenance_and_quota(self):
+        self.source["daily_limit"] = 3  # Exercise the three-record boundary explicitly.
         self.responses[self.source["id"]]["items"] = [work(i) for i in range(5)]
         first = self.build()
         promoted = first["items"][0]
