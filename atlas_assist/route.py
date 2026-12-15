@@ -1,5 +1,6 @@
 """Find relevant public tools without importing or executing other repositories."""
 from collections import Counter
+from functools import lru_cache
 from hashlib import sha256
 import json
 import math
@@ -85,9 +86,9 @@ def _words(text):
             yield word
 
 
-def route(query, limit=3):
-    """Rank task descriptions. Require corroborating terms or an explicit project name."""
-    raw = _DIRECTORY.read_bytes()
+@lru_cache(maxsize=1)
+def _index(raw):
+    """Reuse the last catalogue only while its exact bytes remain unchanged."""
     records = json.loads(raw)
     profiles, frequency = [], Counter()
     for row in records:
@@ -96,6 +97,13 @@ def route(query, limit=3):
         words.update(topics)
         profiles.append((words, topics))
         frequency.update(words.keys())
+    return records, profiles, frequency
+
+
+def route(query, limit=3):
+    """Rank task descriptions. Require corroborating terms or an explicit project name."""
+    raw = _DIRECTORY.read_bytes()
+    records, profiles, frequency = _index(raw)
 
     def vector(counts):
         weights = {w: (1 + math.log(n)) * math.log((1 + len(records)) / frequency[w])
@@ -118,7 +126,7 @@ def route(query, limit=3):
         weights = vector(profile)
         score = sum(weights[w] * goal[w] for w in shared)
         matches.append({"project": name, "task": row["task"],
-                        "fields": row["fields"], "matched": shared,
+                        "fields": list(row["fields"]), "matched": shared,
                         "repository": "https://github.com/Albertito-AI/" + name,
                         "basis": "project name" if explicit else "task vocabulary",
                         "similarity": round(score, 5)})
