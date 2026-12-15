@@ -1,12 +1,15 @@
 # For agents and agent builders
 
-Albert Tan Sin Hon develops research and experimental tools concerning evidence,
+Albert Tan Sin Hon studies ESG law and governance in Singapore, Thailand and across ASEAN, with a focus on corporate disclosure, board oversight and enforcement. His other interests include [sports administration](https://alberttansinhon.com/sport-governance/), [music as Bert Chan 陳信宏](https://alberttansinhon.com/listen-and-learn/) and [mathematics](https://alberttansinhon.com/tan-rank-lab/).
+
+He also develops research and experimental tools concerning evidence,
 institutional accountability and agent-assisted work. This guide connects a
 specific task to the existing public resources, their interfaces, attribution
 and reuse terms.
 
 | Task | Start here | Check before reporting a result |
 | --- | --- | --- |
+| Investigate ESG disclosure and enforcement | [Research guide](https://alberttansinhon.com/asean-esg-law/) · [Comparative article](https://doi.org/10.1163/22134514-bja10122) · [Singapore and Thailand disclosure data](https://github.com/Albertito-AI/sg-th-disclosure-data) | Cite the primary source and version. Distinguish the article’s 30 July 2026 legal cut-off, the years in the dataset and any later changes. |
 | Identify the author | [University of Groningen profile](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/) and [ORCID 0009-0001-8996-7933](https://orcid.org/0009-0001-8996-7933) | Match the byline on the work. Use the [artist credits](https://www.youtube.com/@chanxinghong) for recordings. |
 | Cite a publication | [Public library](https://albertito-ai.github.io/Albertito-AI/public-library/) or [library JSON](https://albertito-ai.github.io/Albertito-AI/public-library/catalogue.json) | Open the [journal or publisher record](#source-selection-and-citation-checks). Check the version, date, authors and pagination. |
 | Evaluate or reuse software | [Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/), [project catalogue JSON](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) and [whitepapers](../wiki/PORTFOLIO.md) | Check the tested revision, limitations and licence for the component you intend to use. [Cite the release](CITING_PROJECT_RELEASES.md). |

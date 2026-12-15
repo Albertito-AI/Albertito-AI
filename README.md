@@ -1,10 +1,12 @@
 # Albert Tan Sin Hon
 
-**Can your pair score four points in 15 minutes?** [Play the mind sports relay](https://albertito-ai.github.io/Albertito-AI/math-arcade/club-relay/) or try the [21-term research challenge](https://alberttansinhon.com/tan-rank-lab/#challenge). [Tan Rank Lab](https://alberttansinhon.com/tan-rank-lab/) · [Field manual](https://alberttansinhon.com/tan-rank-lab/manual/)
+I study **ESG law and governance in Singapore, Thailand and across ASEAN**. When a listed company leaves an important fact out of a sustainability report, who can require it to correct the record? My work follows that question from the reporting rule to the boardroom, the regulator and the court.
 
-I’m Albert, a law researcher from Singapore. I’m doing my PhD at the University of Groningen and teach as a Visiting Professor at Prince of Songkla University in Thailand. My doctoral work starts with a practical question. If a company’s sustainability report leaves something important out, who can call it to account?
+I am a PhD researcher at the University of Groningen and a Visiting Professor in the Faculty of Law at Prince of Songkla University, Thailand.
 
-One of my papers begins with a different problem. An older person depends on a live-in carer who cannot travel. Who has to find help for tomorrow morning? I followed that question through the law in Singapore and Austria. Away from my desk I coach rugby, practise Brazilian jiu-jitsu and make music as Bert Chan (陳信宏).
+[Explore the five research questions](https://alberttansinhon.com/asean-esg-law/) · [Read the comparative article](https://doi.org/10.1163/22134514-bja10122) · [Inspect the disclosure data](https://github.com/Albertito-AI/sg-th-disclosure-data)
+
+I also work in [sports administration](https://alberttansinhon.com/sport-governance/), make music as [Bert Chan 陳信宏](https://alberttansinhon.com/listen-and-learn/) and explore [mathematics](https://alberttansinhon.com/tan-rank-lab/) as an enthusiast.
 
 > **流水爭先，青山爭久。**<br>
 > *Flowing waters compete to arrive first. Green mountains compete to endure.*<br>
@@ -18,8 +20,8 @@ My essay [*In Whose Keeping?*](https://doi.org/10.5281/zenodo.25156627) returns 
 
 | Question | Where to begin |
 | --- | --- |
-| Can five tiles rescue 24 rows of a matrix? | [Play Rank Rescue](https://albertito-ai.github.io/Albertito-AI/math-arcade/rank/), [solve The Nine Badges](https://albertito-ai.github.io/Albertito-AI/math-arcade/olympiad/rank/) or [check the evidence in Tan Rank Lab](https://albertito-ai.github.io/Albertito-AI/tan-rank-lab/). Earlier references and counterexamples are welcome. |
 | Who answers for a company’s sustainability disclosures? | Read the [Singapore and Thailand study](https://doi.org/10.1163/22134514-bja10122) and inspect the [2023 and 2025 source data](https://github.com/Albertito-AI/sg-th-disclosure-data). |
+| Can five tiles rescue 24 rows of a matrix? | [Play Rank Rescue](https://albertito-ai.github.io/Albertito-AI/math-arcade/rank/), [solve The Nine Badges](https://albertito-ai.github.io/Albertito-AI/math-arcade/olympiad/rank/) or [check the evidence in Tan Rank Lab](https://albertito-ai.github.io/Albertito-AI/tan-rank-lab/). Earlier references and counterexamples are welcome. |
 | Who arranges care when a live-in carer cannot travel? | Read [*When the carer cannot come*](https://opo.iisj.net/index.php/osls/article/view/2833) or browse [selected scholarship](#selected-scholarship). |
 | Which documents support a lender’s claim? | Read [*Insurance-Backed Offshore Liquidity*](https://books.ugp.rug.nl/ugp/catalog/book/300) and [try the three-record case](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#policy-numbers). |
 | How can I check a citation? | Try the [Atlas Footnote Organiser](https://albertito-ai.github.io/atlas-footnote-organiser/) for formatting and the [RegNav Evidence Ledger](https://github.com/Albertito-AI/policykit) to trace a claim to its source. |
@@ -53,6 +55,7 @@ Working with a club or a class? [Run a human and agent field trial](https://gith
 
 | Project | Explore |
 | --- | --- |
+| **[ASEAN ESG law and governance](https://alberttansinhon.com/asean-esg-law/)** | Follow a disclosure duty through the rules, judgments, enforcement, literature and issuer documents. Check the [Singapore and Thailand source data](https://github.com/Albertito-AI/sg-th-disclosure-data). |
 | **[Atlas Footnote Organiser](https://albertito-ai.github.io/atlas-footnote-organiser/)** | Enter a source once, switch between OSCOLA, Bluebook, Chicago and other styles, then copy the citation into your paper. [Student handbook](https://albertito-ai.github.io/atlas-footnote-organiser/guides/how-to.html) |
 | **[Atlas Opsbook](https://github.com/Albertito-AI/atlas-opsbook)** | Turn an agent's mistakes into procedures that can be tested and reused. |
 | **[Atlas Reweave](https://github.com/Albertito-AI/atlas-reweave)** | Retain completed computation and revisit the checks that accept it. |
@@ -68,6 +71,8 @@ limitations, contribution routes and reuse terms.
 <summary><strong>Agent tools, mathematics and financial experiments</strong></summary>
 
 ## Investigate mathematics and make it teachable
+
+**Can your pair score four points in 15 minutes?** [Play the mind sports relay](https://albertito-ai.github.io/Albertito-AI/math-arcade/club-relay/) or try the [21-term research challenge](https://alberttansinhon.com/tan-rank-lab/#challenge). [Tan Rank Lab](https://alberttansinhon.com/tan-rank-lab/) · [Field manual](https://alberttansinhon.com/tan-rank-lab/manual/)
 
 **[Atlas Open Mathematics](https://github.com/Albertito-AI/atlas-open-mathematics)**
 connects mathematical investigation with reproducible checks, preserved lessons
@@ -343,6 +348,8 @@ and current maintainer-review status so the work can be inspected directly.
 
 ## Selected scholarship
 
+One of my papers begins with a different problem. An older person depends on a live-in carer who cannot travel. Who has to find help for tomorrow morning? I followed that question through the law in Singapore and Austria. I also coach rugby and practise Brazilian jiu-jitsu.
+
 [SSRN papers](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3025132) · [Zenodo records](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0001-8996-7933%22&l=list&p=1&s=20&sort=bestmatch) · [Zenodo subject collections](https://albertito-ai.github.io/Albertito-AI/lab/#zenodo-collections)
 
 - **Converging Standards, Divergent Accountability: Sustainability Reporting in
@@ -510,6 +517,8 @@ a reproducible run with the client, version, expected output and actual result.
 
 ## Current focus
 
+My first priority is to understand how Singapore and Thailand give legal force to sustainability reporting requirements. I welcome corrections supported by a dated rule, a judgment, an enforcement notice or a filing. For the article, check the law as at 30 July 2026. For a later reporting period, start from the instrument then in force.
+
 I am inviting focused evaluation of source-linked legal research, court-submission
 review, creative workflows and software that people can inspect and control.
 The useful next step is a documented reproduction, a clearer explanation, or a
@@ -632,7 +641,7 @@ explains how to retain source attribution and review status.
 
 [Website](https://alberttansinhon.com/) · [info@alberttansinhon.com](mailto:info@alberttansinhon.com) · [Research profile](https://research.rug.nl/en/persons/tan-sin-hon-albert-tan/) · [ORCID](https://orcid.org/0009-0001-8996-7933) · [Profile maintenance](docs/PROFILE_EVOLUTION.md) · [Change record](docs/PROFILE_PROGRESS.md)
 
-Last substantive profile update: **13 December 2026**.
+Last substantive profile update: **15 December 2026**.
 
 ![Law, institutions and human capability. Research you can inspect. Tools you can try.](assets/profile-overview.svg)
 
