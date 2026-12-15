@@ -696,14 +696,14 @@ Rights: All rights reserved. Free to read.
 
 ### Sport Governance and Administration teaching companion
 
-22 case exercises, 16 editable instruments and a reproducible AI agent laboratory.
+15 December 2026 update. The teaching archive includes the 22 original exercises in its 57 cases, plus three board hearings and 16 editable instruments. Read the corrections to the volunteer rota (S03) and the event readiness check (T08) before use.
 
-[Companion instruments and teaching lab](https://github.com/Albertito-AI/sport-governance-and-administration)
+[Teaching archive 1.0.0](https://doi.org/10.5281/zenodo.25232712) · [Read the S03 and T08 corrections](https://alberttansinhon.com/sport-governance/#corrections)
 
 Attribution: Albert Tan Sin Hon, 2026.<br>
 Rights: All rights reserved. Free to read.
 
-[Catalogue destination](https://alberttansinhon.com/sport-governance/) · [Citation record](https://doi.org/10.5281/zenodo.24531222)
+[Teaching archive DOI](https://doi.org/10.5281/zenodo.25232712) · [Teaching page](https://alberttansinhon.com/sport-governance/) · [Working materials on GitHub](https://github.com/Albertito-AI/sport-governance-and-administration) · [Textbook DOI](https://doi.org/10.5281/zenodo.24531222)
 
 ## Tools (38)
 

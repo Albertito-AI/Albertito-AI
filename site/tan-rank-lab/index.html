@@ -102,11 +102,12 @@ footer a{font-weight:650}
 </div>
 <div id="challenge" class="challenge">
 <div class="label">03 &nbsp; / &nbsp; Open challenge</div>
-<h2>Can 20 terms suffice?</h2>
-<p>Five factors of size three give 243 possible elementary products. The working note uses 27 of them. Allowing negative coefficients brings that number down to 21. Try to find a shorter list whose determinant has absolute value 1 or another power of two. Such a determinant stays nonzero in every field of characteristic other than two. The programme computes the determinant of the first 242 rows and columns with exact integers.</p>
+<h2>Could 16 terms suffice?</h2>
+<p>Choose from 243 elementary products, one for each word of length five on three symbols. How few can you use and still reach rank 242? The original example used 27. Try the 21-term sign puzzle below, then test the 17-term example. Both give determinant 1 on the first 242 rows and columns.</p>
+<p>The <a href="https://alberttansinhon.com/tan-rank-lab/results/">17-term working paper</a> proposes that no shorter list works in this basis. A single nonzero minor of order 242 from 16 or fewer terms would overturn that proposal. This page tests one minor with coefficients +1 or −1. It cannot settle the general formula or establish priority.</p>
 <label for="edit">Indices from 0 to 242, each used at most once. Prefix an index with a minus sign for coefficient −1.</label>
 <textarea id="edit" rows="3" maxlength="1300" spellcheck="false" aria-describedby="convention"></textarea>
-<div class="row"><button class="primary" id="testList">Test my list</button><button class="primary" id="signed21">Try 21 terms · flip 16</button><button id="positive21">21 terms · all positive</button></div>
+<div class="row"><button class="primary" id="testList">Test my list</button><button id="positive17">Try 17 terms</button><button class="primary" id="signed21">Try 21 terms · flip 16</button><button id="positive21">21 terms · all positive</button></div>
 <div class="choices"><button id="signed24">24 terms · flip 80</button><button id="dropTerm">Remove 88</button><button id="signed26">26 terms · flip 16</button><button id="signed25">25 terms · flip 108</button><button id="resetList">Restore 27 terms</button></div>
 <p id="customResult" role="status"></p>
 <p><strong>21 terms, one decisive sign.</strong> Choose the 21 positive terms above. The leading minor has determinant 25, which vanishes in characteristic five. Change only the coefficient of term 16 to −1. The determinant becomes 1. Now the same minor certifies rank 242 in every field of characteristic other than two.</p>
@@ -124,7 +125,7 @@ footer a{font-weight:650}
 <div class="label">04 &nbsp; / &nbsp; Independent scrutiny</div>
 <h2>Found a shorter list or an earlier theorem?</h2>
 <p>For a calculation, give the index list, field, minor and exact result. For a possible gap, identify the step and provide a counterexample or an objection. For an earlier result, cite the theorem and explain how its assumptions match. A shorter list improves the construction without settling the general proof.</p>
-<div class="action"><a class="primary" href="https://github.com/Albertito-AI/atlas-open-mathematics/issues/31">Join the 20-term challenge</a><a href="Atlas_Rank_Formula.pdf">Download the working note</a></div>
+<div class="action"><a class="primary" href="https://github.com/Albertito-AI/atlas-open-mathematics/issues/31">Read the original 20-term challenge</a><a href="Atlas_Rank_Formula.pdf">Download the working note</a></div>
 </div>
 </section>
 <section id="econ" hidden>
@@ -152,7 +153,7 @@ footer a{font-weight:650}
 <div class="action"><a href="manual/" class="primary">Read the manual</a><a href="Tan_Rank_Lab_Manual.pdf">Manual (PDF)</a><a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/rank_lab">Python checks</a><a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/receipts">Verify a receipt</a><a href="https://raw.githubusercontent.com/Albertito-AI/atlas-open-mathematics/main/research/rank_lab/start.json">Agent entry point (JSON)</a></div>
 </section>
 <section aria-labelledby="review-title"><h2 id="review-title">For reviewers and agents</h2>
-<p>Can 20 signed terms keep 242 directions? Rebuild the example using only the definitions, then compare your result. A counterexample or an earlier paper is as valuable as a successful replay.</p>
+<p>Can 16 terms retain 242 directions? Rebuild the 17-term example using only the definitions, then compare your result. A counterexample or an earlier paper is as valuable as a successful replay.</p>
 <div class="action"><a class="primary" href="https://github.com/Albertito-AI/atlas-open-mathematics/issues/31">Submit a check or correction</a><a href="https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/research/rank_lab/REVIEW.md">Review protocol</a><a href="https://raw.githubusercontent.com/Albertito-AI/atlas-open-mathematics/main/research/rank_lab/start.json">Agent entry point</a></div></section>
 <footer><div><strong>Project director and publisher <a href="https://orcid.org/0009-0001-8996-7933">Albert Tan Sin Hon</a>.</strong> OpenAI Codex developed the proposed extension, experiments and checks for review. Independent mathematical review and priority assessment remain open. Calculations run locally in your browser. All rights reserved in the original material on this page where applicable. Existing licences remain in force.</div><a href="https://github.com/Albertito-AI/atlas-open-mathematics">Atlas Open Mathematics</a></footer>
 </main>
@@ -261,6 +262,7 @@ el("signed26").onclick=()=>example([88],16);
 el("signed25").onclick=()=>example([88,126],108);
 el("signed24").onclick=()=>example([24,66,88,108],80,[3]);
 const shortSupport=[0,3,16,47,49,55,80,114,119,129,147,151,154,155,166,182,184,204,205,224,228];
+el("positive17").onclick=()=>example([],undefined,[],[0,16,39,47,52,64,90,109,113,150,158,160,166,182,186,211,224]);
 el("signed21").onclick=()=>example([],16,[],shortSupport);
 el("positive21").onclick=()=>example([],undefined,[],shortSupport);
 el("testList").onclick=()=>{
@@ -268,19 +270,19 @@ el("testList").onclick=()=>{
   let indices;
   try{indices=parseList(text)}catch(e){status.textContent=e.message;return}
   status.textContent="Calculating the determinant…";
-  for(const b of ["testList","dropTerm","signed26","signed25","signed24","signed21","positive21"])el(b).disabled=true;
+  for(const b of ["testList","dropTerm","signed26","signed25","signed24","signed21","positive21","positive17"])el(b).disabled=true;
   setTimeout(()=>{
     try{
       if(el("edit").value!==text)return;
       const d=determinant(build(cases[4][0],242,indices));
       const absolute=d<0n?-d:d;
       const message=d===0n?"This minor is singular. Other minors may still work.":
-        (absolute&(absolute-1n))!==0n?"Rank 242 over the rationals. An odd prime divides this determinant, so the cross-field check fails.":
-        indices.length<21?"A shorter example with the required determinant. Please share it for independent verification.":
-        "This minor works in all characteristics other than two. Try fewer than 21 terms.";
+        (absolute&(absolute-1n))!==0n?"Rank 242 over the rationals. An odd prime divides this determinant. In that characteristic, check other minors before drawing a conclusion.":
+        indices.length<17?"A shorter example with the required determinant. Please share it for independent verification.":
+        "This minor works in all characteristics other than two. Compare your list with the proposed minimum of 17 terms.";
       status.textContent=indices.length+(indices.length===1?" term. ":" terms. ")+"Determinant = "+d+". "+message;
     }catch(e){status.textContent="Check failed. "+e.message}
-    finally{for(const b of ["testList","dropTerm","signed26","signed25","signed24","signed21","positive21"])el(b).disabled=false}
+    finally{for(const b of ["testList","dropTerm","signed26","signed25","signed24","signed21","positive21","positive17"])el(b).disabled=false}
   },25);
 };
 resetList();choose(2);weight();
