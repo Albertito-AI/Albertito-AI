@@ -7,6 +7,12 @@ case law, enforcement timelines and a comparative teaching exercise. The profile
 Research Lab and agent guide point readers to the same sources. The edition
 records its scope and source dates separately. Its checksums cover the extracted files.
 
+[PR 114](https://github.com/Albertito-AI/Albertito-AI/pull/114) merged at
+`be96fb224fcdfd0d2bbe9dc562b65660327f5f28`. All five post-merge runs passed.
+[Zenodo published edition 1.0](https://doi.org/10.5281/zenodo.25271239) on 16 December 2026.
+The [deposit receipt](../projects/asean-esg-law/zenodo.json) records the public file,
+the corresponding Git tree and the checksums for the website and archive.
+
 Prepared with AI assistance from main `bcefa97a30ad827b2a599f5d4a1a7f2327d76387`.
 The release checks covered the public selection, primary source links, timeline
 joins and archive integrity. The associated pull request and GitHub checks
