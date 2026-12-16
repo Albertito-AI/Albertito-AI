@@ -1,96 +1,97 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T19:41:25Z",
+  "generated_at": "2026-12-16T11:49:02Z",
   "refresh_mode": "network",
   "service_day": "2026-12-16",
-  "last_successful_refresh": "2026-12-15T19:41:25Z",
+  "last_successful_refresh": "2026-12-16T11:49:02Z",
   "status": "ok",
   "scope_note": "Curated source references and automatically indexed publisher metadata have different review levels. Discovery does not verify article contents, legal currency, free access or independent usefulness.",
   "source_runs": [
     {
       "id": "esg-disclosure",
       "label": "ESG disclosure and accountability",
-      "checked_at": "2026-12-15T19:41:25Z",
-      "url": "https://api.crossref.org/works?query.title=Singapore+Thailand+ASEAN+ESG+disclosure+sustainability+reporting+corporate+governance+enforcement&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-15%2Cuntil-index-date%3A2026-12-15%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-15",
+      "checked_at": "2026-12-16T11:49:02Z",
+      "url": "https://api.crossref.org/works?query.title=Singapore+Thailand+ASEAN+ESG+disclosure+sustainability+reporting+corporate+governance+enforcement&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-16%2Cuntil-index-date%3A2026-12-16%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-16",
       "status": "ok",
       "discovered": 160,
-      "accepted": 5,
+      "accepted": 0,
       "rejected": {
-        "outside_topic": 134,
+        "outside_topic": 140,
+        "update_notice": 4,
         "unsupported_record_type": 3,
-        "missing_or_invalid_metadata": 22
+        "missing_or_invalid_metadata": 11,
+        "duplicate": 1
       },
       "daily_limit": 5,
       "queries": [
         {
           "mode": "recent",
-          "url": "https://api.crossref.org/works?query.title=Singapore+Thailand+ASEAN+ESG+disclosure+sustainability+reporting+corporate+governance+enforcement&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-15%2Cuntil-index-date%3A2026-12-15%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-15",
+          "url": "https://api.crossref.org/works?query.title=Singapore+Thailand+ASEAN+ESG+disclosure+sustainability+reporting+corporate+governance+enforcement&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-16%2Cuntil-index-date%3A2026-12-16%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-16",
           "status": "ok",
-          "checked_at": "2026-12-15T19:41:25Z",
+          "checked_at": "2026-12-16T11:49:02Z",
           "returned": 80,
-          "response_sha256": "2989e5096234919d5c847d6b8b6c1be3fb249d5ae9f8bb7cb02ce157b975feb7",
-          "reported_total": 159892
+          "response_sha256": "51c4e13f421ec07209d5687500a50c141b2d961fd359f36f8ab990ec0e994e91",
+          "reported_total": 134967
         },
         {
           "mode": "historical",
-          "url": "https://api.crossref.org/works?query.title=Singapore+Thailand+ASEAN+ESG+disclosure+sustainability+reporting+corporate+governance+enforcement&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=published&offset=320&filter=from-pub-date%3A2018-01-01%2Cuntil-pub-date%3A2018-12-31",
+          "url": "https://api.crossref.org/works?query.title=Singapore+Thailand+ASEAN+ESG+disclosure+sustainability+reporting+corporate+governance+enforcement&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=published&offset=400&filter=from-pub-date%3A2018-01-01%2Cuntil-pub-date%3A2018-12-31",
           "status": "ok",
-          "checked_at": "2026-12-15T19:41:25Z",
+          "checked_at": "2026-12-16T11:49:02Z",
           "returned": 80,
-          "response_sha256": "194b9d41cda812d4b60c0f9600117348d75fb2cdf82d55d2f004962fb10c498d",
+          "response_sha256": "de3c022e9a385de3f735b29460ec3a71b8a75ee93322c1f759b9eb5d4f68f71e",
           "reported_total": 35648,
           "position": {
             "year": 2018,
-            "offset": 320
+            "offset": 400
           }
         }
       ],
-      "last_successful_check": "2026-12-15T19:41:25Z",
-      "queued_by_daily_limit": 114,
+      "last_successful_check": "2026-12-16T11:49:02Z",
+      "queued_by_daily_limit": 115,
       "pending_limit": 120,
-      "pending_count": 114,
+      "pending_count": 115,
       "pending_overflow": 0
     },
     {
       "id": "ai-agent-governance",
       "label": "AI governance and agent evaluation",
-      "checked_at": "2026-12-15T19:41:25Z",
-      "url": "https://api.crossref.org/works?query.title=artificial+intelligence+agent+governance+evaluation+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-15%2Cuntil-index-date%3A2026-12-15%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-15",
+      "checked_at": "2026-12-16T11:49:02Z",
+      "url": "https://api.crossref.org/works?query.title=artificial+intelligence+agent+governance+evaluation+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-16%2Cuntil-index-date%3A2026-12-16%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-16",
       "status": "ok",
       "discovered": 160,
-      "accepted": 2,
+      "accepted": 0,
       "rejected": {
-        "outside_topic": 141,
-        "unsupported_record_type": 2,
-        "update_notice": 1,
-        "missing_or_invalid_metadata": 13
+        "outside_topic": 146,
+        "update_notice": 3,
+        "missing_or_invalid_metadata": 11
       },
       "daily_limit": 2,
       "queries": [
         {
           "mode": "recent",
-          "url": "https://api.crossref.org/works?query.title=artificial+intelligence+agent+governance+evaluation+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-15%2Cuntil-index-date%3A2026-12-15%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-15",
+          "url": "https://api.crossref.org/works?query.title=artificial+intelligence+agent+governance+evaluation+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-16%2Cuntil-index-date%3A2026-12-16%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-16",
           "status": "ok",
-          "checked_at": "2026-12-15T19:41:25Z",
+          "checked_at": "2026-12-16T11:49:02Z",
           "returned": 80,
-          "response_sha256": "ff77338ce2e66a9771d65129ec77f0883834ed0f98390ce5357733a90217c548",
-          "reported_total": 386801
+          "response_sha256": "0bcb4e0bbf63304f4828df9661efc83f0c2a80496cf92919266c14c8fd407d5b",
+          "reported_total": 349540
         },
         {
           "mode": "historical",
-          "url": "https://api.crossref.org/works?query.title=artificial+intelligence+agent+governance+evaluation+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=published&offset=320&filter=from-pub-date%3A2018-01-01%2Cuntil-pub-date%3A2018-12-31",
+          "url": "https://api.crossref.org/works?query.title=artificial+intelligence+agent+governance+evaluation+accountability&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=published&offset=400&filter=from-pub-date%3A2018-01-01%2Cuntil-pub-date%3A2018-12-31",
           "status": "ok",
-          "checked_at": "2026-12-15T19:41:25Z",
+          "checked_at": "2026-12-16T11:49:02Z",
           "returned": 80,
-          "response_sha256": "07f0cc6a14d6c32acbdf058022c56073e6bd733405752711da9a1c7749471ef2",
-          "reported_total": 109603,
+          "response_sha256": "b5fdee3efb3c56b25397f831b41497b635b17cd6f72b7d283a6a8239e0796462",
+          "reported_total": 109590,
           "position": {
             "year": 2018,
-            "offset": 320
+            "offset": 400
           }
         }
       ],
-      "last_successful_check": "2026-12-15T19:41:25Z",
+      "last_successful_check": "2026-12-16T11:49:02Z",
       "queued_by_daily_limit": 22,
       "pending_limit": 120,
       "pending_count": 22,
@@ -99,43 +100,43 @@
     {
       "id": "legal-evidence-provenance",
       "label": "Legal evidence and provenance",
-      "checked_at": "2026-12-15T19:41:25Z",
-      "url": "https://api.crossref.org/works?query.title=legal+evidence+provenance+verification&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-15%2Cuntil-index-date%3A2026-12-15%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-15",
+      "checked_at": "2026-12-16T11:49:02Z",
+      "url": "https://api.crossref.org/works?query.title=legal+evidence+provenance+verification&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-16%2Cuntil-index-date%3A2026-12-16%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-16",
       "status": "ok",
       "discovered": 160,
-      "accepted": 0,
+      "accepted": 1,
       "rejected": {
-        "outside_topic": 139,
-        "update_notice": 2,
-        "unsupported_record_type": 4,
-        "missing_or_invalid_metadata": 15
+        "outside_topic": 144,
+        "update_notice": 3,
+        "missing_or_invalid_metadata": 7,
+        "unsupported_record_type": 5
       },
       "daily_limit": 2,
       "queries": [
         {
           "mode": "recent",
-          "url": "https://api.crossref.org/works?query.title=legal+evidence+provenance+verification&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-15%2Cuntil-index-date%3A2026-12-15%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-15",
+          "url": "https://api.crossref.org/works?query.title=legal+evidence+provenance+verification&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=indexed&filter=from-index-date%3A2026-11-16%2Cuntil-index-date%3A2026-12-16%2Cfrom-pub-date%3A2015-01-01%2Cuntil-pub-date%3A2026-12-16",
           "status": "ok",
-          "checked_at": "2026-12-15T19:41:25Z",
+          "checked_at": "2026-12-16T11:49:02Z",
           "returned": 80,
-          "response_sha256": "dab5077a685109b1bdcd926f9e62227e2f127753196a28011c7a47d1f06b8bee",
-          "reported_total": 167581
+          "response_sha256": "5ce68c198555e3512eb232baaac706b0eb94cc4df812d8cf453bc03c410b95a1",
+          "reported_total": 153681
         },
         {
           "mode": "historical",
-          "url": "https://api.crossref.org/works?query.title=legal+evidence+provenance+verification&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=published&offset=320&filter=from-pub-date%3A2018-01-01%2Cuntil-pub-date%3A2018-12-31",
+          "url": "https://api.crossref.org/works?query.title=legal+evidence+provenance+verification&rows=80&order=desc&select=DOI%2Ctitle%2Cauthor%2Cpublisher%2Ccontainer-title%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Ctype%2Cupdate-to%2Cupdated-by%2Crelation%2Csubject%2CURL&sort=published&offset=400&filter=from-pub-date%3A2018-01-01%2Cuntil-pub-date%3A2018-12-31",
           "status": "ok",
-          "checked_at": "2026-12-15T19:41:25Z",
+          "checked_at": "2026-12-16T11:49:02Z",
           "returned": 80,
-          "response_sha256": "fded54968f44a5e62f19b0f07bab66113d2068fb13158453dbc606ed2931c756",
+          "response_sha256": "e13ed94f4b9c4ec2d2cc1130d33cdcd52324366f1e24a698e332632d58c0c52e",
           "reported_total": 48341,
           "position": {
             "year": 2018,
-            "offset": 320
+            "offset": 400
           }
         }
       ],
-      "last_successful_check": "2026-12-15T19:41:25Z",
+      "last_successful_check": "2026-12-16T11:49:02Z",
       "pending_limit": 120,
       "pending_count": 0,
       "pending_overflow": 0
@@ -144,7 +145,7 @@
       "id": "known-record-rechecks",
       "label": "Previously indexed records",
       "status": "ok",
-      "checked_at": "2026-12-15T19:41:25Z",
+      "checked_at": "2026-12-16T11:49:02Z",
       "discovered": 6,
       "accepted": 0,
       "failed_checks": 0,
@@ -154,19 +155,19 @@
   "coverage": {
     "sources": {
       "esg-disclosure": {
-        "year": 2018,
-        "offset": 400,
-        "last_advanced_at": "2026-12-15T19:41:25Z"
+        "year": 2017,
+        "offset": 0,
+        "last_advanced_at": "2026-12-16T11:49:02Z"
       },
       "ai-agent-governance": {
-        "year": 2018,
-        "offset": 400,
-        "last_advanced_at": "2026-12-15T19:41:25Z"
+        "year": 2017,
+        "offset": 0,
+        "last_advanced_at": "2026-12-16T11:49:02Z"
       },
       "legal-evidence-provenance": {
-        "year": 2018,
-        "offset": 400,
-        "last_advanced_at": "2026-12-15T19:41:25Z"
+        "year": 2017,
+        "offset": 0,
+        "last_advanced_at": "2026-12-16T11:49:02Z"
       }
     },
     "mode": "bounded_discovery",
@@ -8935,7 +8936,7 @@
       "review_status": "metadata_only",
       "discovery_source_id": "esg-disclosure",
       "added_at": "2026-12-13T13:38:56Z",
-      "last_metadata_check": "2026-12-13T13:38:56Z",
+      "last_metadata_check": "2026-12-16T11:49:02Z",
       "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
       "relevance": {
         "basis": "Title and publisher-supplied subject terms",
@@ -8963,7 +8964,7 @@
         }
       ],
       "verification": {
-        "checked_at": "2026-12-13T13:38:56Z",
+        "checked_at": "2026-12-16T11:49:02Z",
         "source_url": "https://api.crossref.org/works/10.15350%2F2306-2800.2018.4.66",
         "revision": null,
         "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
@@ -10196,6 +10197,78 @@
       "related_item_ids": [],
       "metadata_sha256": "14a9c27a272c15d3f759c13d100a610de0dcdcfca522ac6e759bca2ffe10d7a2",
       "discovered_at": "2026-12-15T19:41:25Z"
+    },
+    {
+      "id": "discovery-06c7e05825737d5c581f",
+      "title": "ESG disclosure and corporate cost stickiness: Evidence from supply-chain relationships",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "ESG disclosure and accountability"
+      ],
+      "authors": [
+        "Wei Jiang",
+        "Wenbin Yang"
+      ],
+      "publisher": "Elsevier BV",
+      "venue": "Economics Letters",
+      "year": 2024,
+      "publication_date": "2024-05",
+      "publication_date_precision": "month",
+      "publication_date_source": "issued",
+      "doi": "10.1016/j.econlet.2024.111697",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "esg-disclosure",
+      "added_at": "2026-12-16T11:49:02Z",
+      "last_metadata_check": "2026-12-16T11:49:02Z",
+      "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "esg"
+          ],
+          [
+            "disclosure"
+          ]
+        ],
+        "source_id": "esg-disclosure"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.1016/j.econlet.2024.111697",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.1016%2Fj.econlet.2024.111697",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-12-16T11:49:02Z",
+        "source_url": "https://api.crossref.org/works/10.1016%2Fj.econlet.2024.111697",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.1016/j.econlet.2024.111697",
+        "text": "Wei Jiang; Wenbin Yang (2024). ESG disclosure and corporate cost stickiness: Evidence from supply-chain relationships. Economics Letters. https://doi.org/10.1016/j.econlet.2024.111697",
+        "doi": "10.1016/j.econlet.2024.111697"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "1cc5a85f5504a4103553910ab0f0757d098a064a65163f25d66fed3aa2e0624b",
+      "discovered_at": "2026-12-16T11:49:02Z"
     }
   ],
   "superseded_records": [
@@ -10359,6 +10432,77 @@
   ],
   "items": [
     {
+      "id": "discovery-1210b2ef78a408d7e1e0",
+      "title": "The Role of Mutual Legal Assistance on Collection of Evidence in Cases of the Recovering Asset Smuggled Abroad",
+      "type": "research",
+      "work_type": "journal-article",
+      "description": "Publisher-deposited bibliographic record discovered through Crossref. Its title or subject terms match this collection; the article's contents have not been reviewed here.",
+      "maturity": "Bibliographic record; content review pending",
+      "topics": [
+        "Legal evidence and provenance"
+      ],
+      "authors": [
+        "Marwa Y. Y. Elbesiky"
+      ],
+      "publisher": "Naif Arab University for Security Sciences",
+      "venue": "Arab Journal of Forensic Sciences & Forensic Medicine",
+      "year": 2018,
+      "publication_date": "2018-12-30",
+      "publication_date_precision": "day",
+      "publication_date_source": "issued",
+      "doi": "10.26735/16586794.2018.035",
+      "origin": "crossref",
+      "review_status": "metadata_only",
+      "discovery_source_id": "legal-evidence-provenance",
+      "added_at": "2026-12-16T11:49:02Z",
+      "last_metadata_check": "2026-12-16T11:49:02Z",
+      "use_for": "Locate and assess this publication for legal evidence and provenance. The relevance match is available in the exported record.",
+      "relevance": {
+        "basis": "Title and publisher-supplied subject terms",
+        "matched_groups": [
+          [
+            "evidence"
+          ],
+          [
+            "legal"
+          ]
+        ],
+        "source_id": "legal-evidence-provenance"
+      },
+      "limitation": "Registry metadata is not a full-text review, peer-review certification, legal conclusion or confirmation of free access. Check the publisher's current record before relying on the work.",
+      "links": [
+        {
+          "label": "Open publication via DOI",
+          "url": "https://doi.org/10.26735/16586794.2018.035",
+          "kind": "publication"
+        },
+        {
+          "label": "Inspect registry metadata",
+          "url": "https://api.crossref.org/works/10.26735%2F16586794.2018.035",
+          "kind": "source"
+        }
+      ],
+      "verification": {
+        "checked_at": "2026-12-16T11:49:02Z",
+        "source_url": "https://api.crossref.org/works/10.26735%2F16586794.2018.035",
+        "revision": null,
+        "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
+      },
+      "citation": {
+        "available": true,
+        "format": "text",
+        "url": "https://doi.org/10.26735/16586794.2018.035",
+        "text": "Marwa Y. Y. Elbesiky (2018). The Role of Mutual Legal Assistance on Collection of Evidence in Cases of the Recovering Asset Smuggled Abroad. Arab Journal of Forensic Sciences & Forensic Medicine. https://doi.org/10.26735/16586794.2018.035",
+        "doi": "10.26735/16586794.2018.035"
+      },
+      "rights": {
+        "summary": "This entry contains bibliographic metadata and a source link. Full text and third-party materials retain their own access and reuse terms."
+      },
+      "related_item_ids": [],
+      "metadata_sha256": "0cd2eb9a7d0707375278c2a8f3e5b4df1bf9ade114fef4a18facd7f677611a0a",
+      "discovered_at": "2026-12-16T11:49:02Z"
+    },
+    {
       "id": "discovery-af89b4e4622fdaeb1a42",
       "title": "Moving from Social and Sustainability Reporting to Integrated Reporting: Exploring the Potential of Italian Public-Funded Universities’ Reports",
       "type": "research",
@@ -10385,7 +10529,7 @@
       "review_status": "metadata_only",
       "discovery_source_id": "esg-disclosure",
       "added_at": "2026-12-15T19:41:25Z",
-      "last_metadata_check": "2026-11-08T06:22:12Z",
+      "last_metadata_check": "2026-12-16T11:49:02Z",
       "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
       "relevance": {
         "basis": "Title and publisher-supplied subject terms",
@@ -10413,7 +10557,7 @@
         }
       ],
       "verification": {
-        "checked_at": "2026-11-08T06:22:12Z",
+        "checked_at": "2026-12-16T11:49:02Z",
         "source_url": "https://api.crossref.org/works/10.3390%2Fsu12083172",
         "revision": null,
         "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
@@ -10430,6 +10574,7 @@
       },
       "related_item_ids": [],
       "metadata_sha256": "6144225225d6b16890e49647de64deb48e8cd325479f87bd78a0e0675186e77b",
+      "last_metadata_attempt": "2026-12-16T11:49:02Z",
       "discovered_at": "2026-11-08T06:22:12Z"
     },
     {
@@ -10464,7 +10609,7 @@
       "review_status": "metadata_only",
       "discovery_source_id": "esg-disclosure",
       "added_at": "2026-12-15T19:41:25Z",
-      "last_metadata_check": "2026-11-08T06:22:12Z",
+      "last_metadata_check": "2026-12-16T11:49:02Z",
       "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
       "relevance": {
         "basis": "Title and publisher-supplied subject terms",
@@ -10493,7 +10638,7 @@
         }
       ],
       "verification": {
-        "checked_at": "2026-11-08T06:22:12Z",
+        "checked_at": "2026-12-16T11:49:02Z",
         "source_url": "https://api.crossref.org/works/10.63817%2Fjmagp.05.2024.002",
         "revision": null,
         "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
@@ -10510,6 +10655,7 @@
       },
       "related_item_ids": [],
       "metadata_sha256": "063884b7b213ab86fd45a5832f77e00652ae4660db2f6df9afd2419e2e2d4838",
+      "last_metadata_attempt": "2026-12-16T11:49:02Z",
       "discovered_at": "2026-11-08T06:22:12Z"
     },
     {
@@ -10540,7 +10686,7 @@
       "review_status": "metadata_only",
       "discovery_source_id": "esg-disclosure",
       "added_at": "2026-12-15T19:41:25Z",
-      "last_metadata_check": "2026-11-08T06:22:12Z",
+      "last_metadata_check": "2026-12-16T11:49:02Z",
       "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
       "relevance": {
         "basis": "Title and publisher-supplied subject terms",
@@ -10568,7 +10714,7 @@
         }
       ],
       "verification": {
-        "checked_at": "2026-11-08T06:22:12Z",
+        "checked_at": "2026-12-16T11:49:02Z",
         "source_url": "https://api.crossref.org/works/10.56249%2Fijbr.03.01.58",
         "revision": null,
         "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
@@ -10585,6 +10731,7 @@
       },
       "related_item_ids": [],
       "metadata_sha256": "87183f3a6021b24f66c9f066093cf5feb4eb90640404f5cb21048f6464344a9a",
+      "last_metadata_attempt": "2026-12-16T11:49:02Z",
       "discovered_at": "2026-11-08T06:22:12Z"
     },
     {
@@ -10613,7 +10760,7 @@
       "review_status": "metadata_only",
       "discovery_source_id": "esg-disclosure",
       "added_at": "2026-12-15T19:41:25Z",
-      "last_metadata_check": "2026-11-08T06:22:12Z",
+      "last_metadata_check": "2026-12-16T11:49:02Z",
       "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
       "relevance": {
         "basis": "Title and publisher-supplied subject terms",
@@ -10641,7 +10788,7 @@
         }
       ],
       "verification": {
-        "checked_at": "2026-11-08T06:22:12Z",
+        "checked_at": "2026-12-16T11:49:02Z",
         "source_url": "https://api.crossref.org/works/10.33595%2F2226-1478.15.4.1234",
         "revision": null,
         "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
@@ -10658,6 +10805,7 @@
       },
       "related_item_ids": [],
       "metadata_sha256": "1d10e03cc1bc57ae01caa8a909d6810696442c3c8b8773821ccfd265e16d2a01",
+      "last_metadata_attempt": "2026-12-16T11:49:02Z",
       "discovered_at": "2026-11-08T06:22:12Z"
     },
     {
@@ -10842,7 +10990,7 @@
       "review_status": "metadata_only",
       "discovery_source_id": "esg-disclosure",
       "added_at": "2026-12-15T19:41:25Z",
-      "last_metadata_check": "2026-11-08T06:22:12Z",
+      "last_metadata_check": "2026-12-16T11:49:02Z",
       "use_for": "Locate and assess this publication for esg disclosure and accountability. The relevance match is available in the exported record.",
       "relevance": {
         "basis": "Title and publisher-supplied subject terms",
@@ -10870,7 +11018,7 @@
         }
       ],
       "verification": {
-        "checked_at": "2026-11-08T06:22:12Z",
+        "checked_at": "2026-12-16T11:49:02Z",
         "source_url": "https://api.crossref.org/works/10.54560%2Fjracr.v14i4.559",
         "revision": null,
         "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
@@ -10887,6 +11035,7 @@
       },
       "related_item_ids": [],
       "metadata_sha256": "8bdcb09e3d52a6e268d851e78c56066e8acde8e9aa905bfae6c0e53c28d2bc22",
+      "last_metadata_attempt": "2026-12-16T11:49:02Z",
       "discovered_at": "2026-11-08T06:22:12Z"
     },
     {
@@ -35558,7 +35707,7 @@
       "review_status": "metadata_only",
       "discovery_source_id": "ai-agent-governance",
       "added_at": "2026-10-29T00:13:11Z",
-      "last_metadata_check": "2026-11-09T06:55:20Z",
+      "last_metadata_check": "2026-12-16T11:49:02Z",
       "use_for": "Locate and assess this publication for ai governance and agent evaluation. The relevance match is available in the exported record.",
       "relevance": {
         "basis": "Title and publisher-supplied subject terms",
@@ -35586,7 +35735,7 @@
         }
       ],
       "verification": {
-        "checked_at": "2026-11-09T06:55:20Z",
+        "checked_at": "2026-12-16T11:49:02Z",
         "source_url": "https://api.crossref.org/works/10.1108%2Flodj-12-2025-1096",
         "revision": null,
         "scope": "Bibliographic fields retrieved from Crossref and checked for required fields, topic fit and duplicates. DOI landing page and full text were not fetched; substantive review remains pending."
@@ -35603,7 +35752,7 @@
       },
       "related_item_ids": [],
       "metadata_sha256": "850628e34f6f42963e26626017344dff8b2f87d379d8bebad8e0bf8bf316b021",
-      "last_metadata_attempt": "2026-11-09T06:55:20Z",
+      "last_metadata_attempt": "2026-12-16T11:49:02Z",
       "discovered_at": "2026-10-29T00:13:11Z"
     },
     {
@@ -36715,34 +36864,29 @@
   ],
   "changes": {
     "added": [
-      "discovery-00d25f716665719272f8",
-      "discovery-077267a5e74114512630",
-      "discovery-15140dfb42bd6c70d999",
-      "discovery-173000147b0059675089",
-      "discovery-1f386757ba72bf2b8cf5",
-      "discovery-9e1ac2510ae2e40837d7",
-      "discovery-af89b4e4622fdaeb1a42"
+      "discovery-1210b2ef78a408d7e1e0"
     ],
     "updated": [],
     "flagged": [],
     "superseded": [],
     "rejected": {
-      "outside_topic": 414,
-      "unsupported_record_type": 9,
-      "missing_or_invalid_metadata": 50,
-      "update_notice": 3
+      "outside_topic": 430,
+      "update_notice": 10,
+      "unsupported_record_type": 8,
+      "missing_or_invalid_metadata": 29,
+      "duplicate": 1
     }
   },
   "stats": {
-    "total": 357,
+    "total": 358,
     "curated_references": 13,
-    "metadata_records": 344,
+    "metadata_records": 345,
     "needs_review": 0,
-    "added_this_run": 7,
-    "new_metadata_today": 7,
-    "pending": 136,
+    "added_this_run": 1,
+    "new_metadata_today": 8,
+    "pending": 137,
     "pending_overflow_this_run": 0,
     "superseded_records": 2
   },
-  "workflow_url": "https://github.com/Albertito-AI/Albertito-AI/actions/runs/49630211140"
+  "workflow_url": "https://github.com/Albertito-AI/Albertito-AI/actions/runs/49789572751"
 }
