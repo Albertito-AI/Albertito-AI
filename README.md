@@ -6,6 +6,8 @@ I am a PhD researcher at the University of Groningen and a Visiting Professor in
 
 [Explore the five research questions](https://alberttansinhon.com/asean-esg-law/) · [Read the comparative article](https://doi.org/10.1163/22134514-bja10122) · [Inspect the disclosure data](https://github.com/Albertito-AI/sg-th-disclosure-data)
 
+[Disclosure digest](https://alberttansinhon.com/asean-esg-law/digest/) · [Case law](https://alberttansinhon.com/asean-esg-law/cases/) · [Enforcement Observatory](https://alberttansinhon.com/asean-esg-law/enforcement/) · [Public edition and source tables](https://github.com/Albertito-AI/Albertito-AI/tree/main/projects/asean-esg-law)
+
 I also work in [sports administration](https://alberttansinhon.com/sport-governance/), make music as [Bert Chan 陳信宏](https://alberttansinhon.com/listen-and-learn/) and explore [mathematics](https://alberttansinhon.com/tan-rank-lab/) as an enthusiast.
 
 > **流水爭先，青山爭久。**<br>

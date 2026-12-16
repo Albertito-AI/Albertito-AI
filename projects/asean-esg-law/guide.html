@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ESG law and governance in Singapore, Thailand and ASEAN | Albert Tan Sin Hon</title>
+  <meta name="description" content="Albert Tan Sin Hon’s research guide to sustainability disclosure, board oversight and enforcement in Singapore and Thailand, with comparative reading on ASEAN.">
+  <link rel="canonical" href="https://alberttansinhon.com/asean-esg-law/">
+
+  <link rel="stylesheet" href="site-theme.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ESG law and governance in Singapore, Thailand and ASEAN">
+  <meta property="og:description" content="Who can challenge a sustainability statement, what must they prove and what remedy can they obtain? A research guide by Albert Tan Sin Hon.">
+  <meta property="og:url" content="https://alberttansinhon.com/asean-esg-law/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://alberttansinhon.com/asean-esg-law/#guide",
+    "url": "https://alberttansinhon.com/asean-esg-law/",
+    "name": "ESG law and governance in Singapore, Thailand and ASEAN",
+    "description": "A research guide to sustainability disclosure, board oversight and enforcement in Singapore and Thailand, with comparative reading on ASEAN.",
+    "inLanguage": "en-GB",
+    "author": {"@type": "Person", "@id": "https://alberttansinhon.com/#person", "name": "Albert Tan Sin Hon"},
+    "hasPart": [
+      {"@type":"Article","name":"When must a listed company warn the market?","url":"https://alberttansinhon.com/asean-esg-law/digest/"},
+      {
+        "@type": "CollectionPage",
+        "@id": "https://alberttansinhon.com/asean-esg-law/cases/#guide",
+        "name": "ASEAN case law for ESG research",
+        "url": "https://alberttansinhon.com/asean-esg-law/cases/"
+      },
+      {
+        "@type": "CollectionPage",
+        "name": "ASEAN ESG Enforcement Observatory",
+        "url": "https://alberttansinhon.com/asean-esg-law/enforcement/"
+      }
+    ],
+    "citation": [
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://doi.org/10.1163/22134514-bja10122",
+        "name": "Converging Standards, Divergent Accountability: Sustainability Reporting in Singapore and Thailand",
+        "datePublished": "2026-10-01",
+        "author": {"@id": "https://alberttansinhon.com/#person"},
+        "isPartOf": {"@type": "Periodical", "name": "European Journal of Comparative Law and Governance"},
+        "url": "https://research.rug.nl/en/publications/converging-standards-divergent-accountability-sustainability-repo/"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Sustainability disclosure in Singapore and Thailand",
+        "url": "https://github.com/Albertito-AI/sg-th-disclosure-data",
+        "description": "A comparison of target and stakeholder disclosure provisions for the 2023 and 2025 calendar financial years."
+      }
+    ]
+  }
+  </script>
+  <style>
+    .opening, .route { display:grid; gap:clamp(1.5rem, 5vw, 4rem); }
+    .opening { grid-template-columns:minmax(0, 1.32fr) minmax(0, 1fr); align-items:center; }
+    .opening p { margin:0; }
+    .opening .question { margin-block:1.5rem 1rem; text-wrap:balance; }
+    .at-editorial-page .opening h1 { font-size:clamp(2.35rem, 6.8vw, 5.9rem); max-width:13ch; }
+    .at-editorial-page .reading { margin:0 6px 6px 0; padding:clamp(1.2rem, 3vw, 2.25rem); }
+    .reading h2 { color:var(--at-lime); }
+    .at-editorial-page .reading h2 { font:700 .88rem/1.4 var(--at-mono); text-transform:uppercase; letter-spacing:.06em; }
+    .reading p { font-size:.96rem; line-height:1.55; }
+    .reading h3 { font-size:clamp(1.16rem, 2vw, 1.45rem); line-height:1.22; letter-spacing:-.025em; margin:0 0 .7rem; text-wrap:pretty; }
+    .reading h3 + p { margin-bottom:.6rem; }
+    .reading h3:nth-of-type(2) { padding-top:1.25rem; margin-top:1.25rem; border-top:1px solid currentColor; }
+    .guide-nav, footer .wrap { display:flex; flex-wrap:wrap; align-items:center; gap:.25rem 1.6rem; }
+    .guide-nav { padding-block:.85rem; border-block:2px solid; margin-top:clamp(2rem, 5vw, 4.5rem); }
+    .guide-nav strong { font:700 .86rem/1.4 var(--at-mono); text-transform:uppercase; }
+    .guide-nav a, footer a { display:inline-flex; align-items:center; min-height:44px; font-weight:700; }
+    .guide-nav a:hover, .route a:hover { color:var(--at-purple); }
+    .route { grid-template-columns:minmax(0, .85fr) minmax(0, 2.2fr); padding:clamp(2rem, 5vw, 3.8rem) 0; border-bottom:1px solid var(--at-ink); scroll-margin-top:1rem; }
+    .route:target .kicker { background:var(--at-lime); color:var(--at-ink); }
+    .route .kicker { margin:0; width:fit-content; padding:.15rem .25rem; }
+    .route .place { margin:.35rem 0 0 .25rem; color:var(--at-ink-soft); font-size:.94rem; }
+    .route h2 { text-wrap:balance; }
+    .route p, .route li { max-width:69ch; }
+    .route a { font-weight:700; }
+    .route ol { padding-left:1.35rem; }
+    .route li + li { margin-top:.8em; }
+    .route li::marker { font-family:var(--at-mono); font-weight:bold; color:var(--at-purple); }
+    .route :last-child { margin-bottom:0; }
+    .at-editorial-page .closing { margin:2.3rem 0 0; border-left:6px solid var(--at-orange); padding-left:1rem; }
+    footer .wrap strong { margin-right:auto; }
+    @media (max-width:850px) {
+      .opening, .route { grid-template-columns:minmax(0, 1fr); }
+      .at-editorial-page .opening h1 { font-size:clamp(2rem, 11vw, 5rem); }
+      .route { gap:1rem; }
+      .route header { display:flex; align-items:baseline; flex-wrap:wrap; gap:.2rem 1rem; }
+      .guide-nav { gap:.1rem 1rem; }
+      .guide-nav strong { flex-basis:100%; margin-bottom:.3rem; }
+    }
+    @media print {
+      .guide-nav, footer { display:none; }
+      .opening, .route { display:block; }
+      .at-editorial-page .reading { margin-top:1.5rem; }
+      .reading h2 { color:inherit; }
+      .opening h1, .route h2, .route header, .reading h3 { break-after:avoid; }
+      .route p, .route li { break-inside:avoid; }
+    }
+  </style>
+</head>
+<body class="at-site-page at-editorial-page">
+  <a class="at-site-skip" href="#main">Skip to content</a>
+  <header class="at-site-bar">
+    <div class="at-site-inner">
+      <a class="at-wordmark" href="https://alberttansinhon.com/" aria-label="Albert Tan, home">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2v28M2 16h28M6 6l20 20M26 6 6 26" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>
+        Albert Tan
+      </a>
+      <nav class="at-site-links" aria-label="Albert Tan site navigation">
+        <a href="cases.html">Case law</a>
+        <a href="enforcement.html">Enforcement</a>
+        <a href="https://alberttansinhon.com/explore/">Explore</a>
+        <a href="https://alberttansinhon.com/#research">Research</a>
+        <a href="https://alberttansinhon.com/writings/">Writings</a>
+        <a href="https://alberttansinhon.com/ibol/">Open book</a>
+        <a href="https://alberttansinhon.com/the-human-question/">Journal</a>
+        <a href="https://alberttansinhon.com/listen-and-learn/">Listen &amp; learn</a>
+        <a href="https://alberttansinhon.com/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <div class="opening">
+      <header>
+        <p class="kicker">Albert Tan Sin Hon · Research guide</p>
+        <h1>ESG law and <em>governance</em></h1>
+        <p class="question">When a company’s sustainability statement is wrong, who can challenge it, what must they prove and what remedy can they obtain?</p>
+        <p class="intro">I study environmental, social and governance disclosure in Singapore and Thailand. Across ASEAN, I ask how far common reporting standards change what boards must do and what investors, suppliers and regulators can do when a claim is disputed.</p>
+      </header>
+      <aside class="reading feature" aria-labelledby="start">
+        <h2 id="start">My article and data</h2>
+        <h3><a href="https://research.rug.nl/en/publications/converging-standards-divergent-accountability-sustainability-repo/">Converging Standards, Divergent Accountability: Sustainability Reporting in Singapore and Thailand</a></h3>
+        <p><cite>European Journal of Comparative Law and Governance</cite>, published online 1 October 2026.</p>
+        <p><a href="https://doi.org/10.1163/22134514-bja10122">DOI 10.1163/22134514-bja10122</a></p>
+        <h3><a href="https://github.com/Albertito-AI/sg-th-disclosure-data">Singapore and Thailand disclosure data</a></h3>
+        <p>Compare the clauses on targets and stakeholders for 2023 and 2025. Each observation links back to the applicable wording. The coding awaits independent legal review.</p>
+      </aside>
+    </div>
+    <nav id="routes" class="guide-nav" aria-label="Five reading routes">
+      <strong>Five reading routes</strong>
+      <a href="#legislation">Legislation and rules</a>
+      <a href="#judgments">Judgments</a>
+      <a href="#enforcement">Enforcement</a>
+      <a href="#literature">Literature</a>
+      <a href="#company-disclosure">Company disclosure</a>
+    </nav>
+
+    <section id="legislation" class="route" aria-labelledby="duty">
+      <header><p class="kicker">01 / Legislation and rules</p><p class="place">Singapore and Thailand</p></header>
+      <div>
+        <h2 id="duty">Can disclosure wait until the annual report?</h2>
+        <p>Suppose a fire closes part of a listed company’s operations. I would first identify the date of the closure and the rule in force that day.</p>
+        <p>In Singapore, <a href="https://rulebook.sgx.com/rulebook/sustainability-report">SGX Mainboard rules 711A and 711B</a> govern annual sustainability reporting. Under <a href="https://rulebook.sgx.com/rulebook/practice-note-76-sustainability-reporting-guide">Practice Note 7.6, para 1.2</a>, the separate Rule 703 duty still applies. Ask whether disclosure is necessary to avoid a false market or whether the information would likely materially affect the price or value of the securities.</p>
+        <p>In Thailand, compare sections 56 and 57(2) of the <a href="https://www.sec.or.th/TH/Documents/ActandRoyalEnactment/Act/act-sea2535-codified.pdf" hreflang="th">Securities and Exchange Act (Thai PDF, pp. 24–25)</a>. For issuers within its scope, section 57 requires a report with reasons without delay when operations cease in whole or in part. Section 58 sets out the regulator’s powers to seek further evidence.</p>
+        <p><a href="digest.html">When must a listed company warn the market?</a> Work through a partial shutdown from the viewpoint of a Thai operator and its Singapore parent. Compare the two draft announcements, then change one term in a contract. <a href="https://alberttansinhon.com/asean-esg-law/digest/ASEAN-ESG-Law-2026-12-16.zip">Download the public research collection</a> or <a href="https://github.com/Albertito-AI/Albertito-AI/tree/main/projects/asean-esg-law">inspect its GitHub record</a>.</p>
+      </div>
+    </section>
+
+    <section id="judgments" class="route" aria-labelledby="board">
+      <header><p class="kicker">02 / Judgments</p><p class="place">Singapore · Airocean</p></header>
+      <div>
+        <h2 id="board">Did the director read the announcement?</h2>
+        <p>In <a href="https://www.elitigation.sg/gd/s/2011_SGHC_93"><cite>Ong Chow Hong v Public Prosecutor</cite> [2011] SGHC 93</a> at [31]–[35], the High Court examined the chairman’s failure to review the final draft. At [33] the judge expressly left its accuracy aside.</p>
+        <p>Other directors faced different charges. In <a href="https://www.elitigation.sg/gd/s/2012_SGHC_153"><cite>Madhavan Peter v Public Prosecutor</cite> [2012] SGHC 153</a> at [114]–[120] and [191], follow the court’s reasoning on non-disclosure through to the result. The court set aside disclosure convictions while upholding Chong’s insider trading conviction.</p>
+        <p>I use these decisions by analogy. In a sustainability dispute, the board papers might show who reviewed a claim. Establishing its accuracy would require evidence of the underlying activity.</p>
+        <p><a href="cases.html">Explore the ASEAN case law guide</a>. Compare the Airocean decisions with a Thai court’s order to establish a pollution register. Who must collect the information, and how can a court check that the duty has been fulfilled?</p>
+      </div>
+    </section>
+
+    <section id="enforcement" class="route" aria-labelledby="order">
+      <header><p class="kicker">03 / Enforcement</p><p class="place">Thailand · Energy Earth</p></header>
+      <div>
+        <h2 id="order">When did the company have the evidence?</h2>
+        <p>Thailand’s Securities and Exchange Commission (SEC) questioned the valuation of mining rights. I use this dispute to examine how a regulator tests the assumptions behind a reported figure.</p>
+        <ol>
+          <li><a href="https://www.sec.or.th/TH/Pages/News_Detail.aspx?Lang=en&amp;NewsNo=22&amp;NewsYear=2018">16 March 2018, SEC 22/2018</a>. The final paragraph records a section 58(1) order to clarify the existence and value of rights over two Indonesian mines and disclose the answers through the exchange within 30 days.</li>
+          <li><a href="https://www.sec.or.th/EN/Pages/News_Detail.aspx?SECID=7319">31 January 2019, SEC 11/2019</a>. Read item (2) and the next two paragraphs. The SEC refused a further extension because, among other reasons, it said the company had received the valuation on 7 December, before the revised deadline of 31 December 2018.</li>
+          <li><a href="https://www.sec.or.th/EN/Pages/News_Detail.aspx?SECID=7911">26 December 2019, SEC 190/2019</a>. The SEC announced a criminal complaint alleging that the valuation included coal outside the concession period. Its final paragraph reserves the question of guilt for the courts.</li>
+        </ol>
+        <p><a href="enforcement.html">Search the ASEAN ESG Enforcement Observatory</a> to compare the timing of a disclosure, a request for evidence and the response. Which document tells you when the regulator intervened? Which tells you when investors learnt about it?</p>
+      </div>
+    </section>
+
+    <section id="literature" class="route" aria-labelledby="standards">
+      <header><p class="kicker">04 / Literature</p><p class="place">Singapore, Thailand and ASEAN</p></header>
+      <div>
+        <h2 id="standards">What travels with a common standard?</h2>
+        <p>In <a href="#start">my comparative article</a>, sections 6–7, pp. 35–38, I ask what a commercial buyer can do when it relies on a supplier’s sustainability claim. Read the discussion of contractual protection against the limits of investor remedies. The article examines the law as at 30 July 2026.</p>
+        <p>For a Thai perspective, <a href="https://so05.tci-thaijo.org/index.php/lawjournal/article/view/281809" hreflang="th"><span lang="th">กิ่งฟ้า ม่วงศิริ</span> on Form 56-1 One Report</a> (2025, in Thai, pp. 210 and 223) asks how much latitude issuers have to explain omissions. Treat the proposed climate rule on p. 223 as a recommendation for reform.</p>
+        <p>At regional level, <a href="https://wrap.warwick.ac.uk/id/eprint/190483/">Apolline Simons and Lena Rethel on Southeast Asian sustainable finance</a> (2025, pp. 1690–1693) trace how policymakers adapted European ideas in developing the ASEAN Taxonomy. Identifying a sustainable activity and establishing a company’s duty to report it are separate legal questions.</p>
+      </div>
+    </section>
+
+    <section id="company-disclosure" class="route" aria-labelledby="record">
+      <header><p class="kicker">05 / Company disclosure</p><p class="place">Singapore · First Resources</p></header>
+      <div>
+        <h2 id="record">Who asked for what after the fires?</h2>
+        <p>In its <a href="https://www.first-resources.com/wp-content/uploads/2026/10/First-Resources-Response-to-Queries-from-SGX-RegCo.pdf">30 October 2026 reply to SGX RegCo (PDF)</a>, First Resources described board oversight of fire prevention. Compare question 1(c) with question 5, pp. 2 and 6–7. The company said it received a statutory notice from Singapore’s National Environment Agency on 23 October, five days before the exchange’s questions.</p>
+        <p>In its <a href="https://www.first-resources.com/wp-content/uploads/2026/11/FR-Appointment-of-Assessor-and-Submission-of-Documents-to-NEA.pdf">2 November update (PDF, first two paragraphs)</a>, the company reported an initial submission and said more documents would follow. It described its agreement to engage an assessor as voluntary.</p>
+        <p>In <a href="https://www.mse.gov.sg/latest-news/2nd-reading-of-the-transboundary-haze-pollution--amendment--bill---closing-speech-by-minister-grace-fu/">her 4 November parliamentary speech, para 62</a>, Minister Grace Fu reported that all ten Singapore-based companies had responded. That count leaves open whether any individual response was complete and who bore responsibility for the fires.</p>
+      </div>
+    </section>
+    <p class="closing"><strong>For a case note</strong>, put the date of the event, the date the board learnt of it and the date of disclosure side by side. If the record gives only the first and last dates, leave the middle one open.</p>
+  </main>
+  <footer>
+    <div class="wrap">
+      <strong>Albert Tan Sin Hon</strong>
+      <a href="#routes">Back to the five routes</a>
+      <a href="https://alberttansinhon.com/#research">Research</a>
+      <a href="https://alberttansinhon.com/#contact">Contact</a>
+      <a href="https://alberttansinhon.com/privacy/">Privacy</a>
+    </div>
+  </footer>
+</body>
+</html>
