@@ -1,5 +1,17 @@
 # Profile change record
 
+## 16 December 2026 · ASEAN ESG law public edition
+
+The [public edition](../projects/asean-esg-law/README.md) links the research guide,
+case law, enforcement timelines and a comparative teaching exercise. The profile,
+Research Lab and agent guide point readers to the same sources. The edition
+records its scope and source dates separately. Its checksums cover the extracted files.
+
+Prepared with AI assistance from main `bcefa97a30ad827b2a599f5d4a1a7f2327d76387`.
+The release checks covered the public selection, primary source links, timeline
+joins and archive integrity. The associated pull request and GitHub checks
+record the contributor, exact revisions and delivery status.
+
 ## 20 November 2026: state current academic affiliations
 
 The opening now identifies Albert as a PhD researcher in law at the University
