@@ -1,12 +1,22 @@
 # Albert Tan Sin Hon
 
-I study **ESG law and governance in Singapore, Thailand and across ASEAN**. When a listed company leaves an important fact out of a sustainability report, who can require it to correct the record? My work follows that question from the reporting rule to the boardroom, the regulator and the court.
+I study **ESG law and governance in Singapore, Thailand and across ASEAN**. If a listed company omits an important fact from its sustainability report, who can demand a correction? What evidence would a court need?
 
 I am a PhD researcher at the University of Groningen and a Visiting Professor in the Faculty of Law at Prince of Songkla University, Thailand.
 
-[Explore the five research questions](https://alberttansinhon.com/asean-esg-law/) · [Read the comparative article](https://doi.org/10.1163/22134514-bja10122) · [Inspect the disclosure data](https://github.com/Albertito-AI/sg-th-disclosure-data)
+## Sustainability reporting in Singapore and Thailand
 
-[Disclosure digest](https://alberttansinhon.com/asean-esg-law/digest/) · [Case law](https://alberttansinhon.com/asean-esg-law/cases/) · [Enforcement Observatory](https://alberttansinhon.com/asean-esg-law/enforcement/) · [Public edition and source tables](https://github.com/Albertito-AI/Albertito-AI/tree/main/projects/asean-esg-law) · [Zenodo DOI 10.5281/zenodo.25271239](https://doi.org/10.5281/zenodo.25271239)
+My article [*Converging Standards, Divergent Accountability*](https://doi.org/10.1163/22134514-bja10122) compares how the two systems connect reporting standards to supervision, liability and remedies. It examines the law as at **30 July 2026**. [Read the abstract and download the citation](https://alberttansinhon.com/writings/sustainability-reporting-singapore-thailand/) or [inspect the disclosure data](https://github.com/Albertito-AI/sg-th-disclosure-data).
+
+| Research question | Evidence to examine |
+| --- | --- |
+| A factory stops production. Can the board wait until it knows the loss? | [Compare the disclosure rules](https://alberttansinhon.com/asean-esg-law/digest/) in a fictional board exercise. |
+| What did a judge actually decide? | [Read the ASEAN case law guide](https://alberttansinhon.com/asean-esg-law/cases/) alongside nine court texts. |
+| Who prompted a company to correct its report? | [Trace the dated records in the Enforcement Observatory](https://alberttansinhon.com/asean-esg-law/enforcement/). A correction alone does not establish a breach. |
+
+[Explore the five research questions](https://alberttansinhon.com/asean-esg-law/) · [Inspect the source tables](https://github.com/Albertito-AI/Albertito-AI/tree/main/projects/asean-esg-law) · [Cite the December 2026 edition](https://doi.org/10.5281/zenodo.25271239)
+
+**[Request a research brief or workshop](https://alberttansinhon.com/work-with-albert/)** · [Search the public resource library](https://albertito-ai.github.io/Albertito-AI/public-library/) · [Open the Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/)
 
 I also work in [sports administration](https://alberttansinhon.com/sport-governance/), make music as [Bert Chan 陳信宏](https://alberttansinhon.com/listen-and-learn/) and explore [mathematics](https://alberttansinhon.com/tan-rank-lab/) as an enthusiast.
 
@@ -22,7 +32,7 @@ My essay [*In Whose Keeping?*](https://doi.org/10.5281/zenodo.25156627) returns 
 
 | Question | Where to begin |
 | --- | --- |
-| Who answers for a company’s sustainability disclosures? | Read the [Singapore and Thailand study](https://doi.org/10.1163/22134514-bja10122) and inspect the [2023 and 2025 source data](https://github.com/Albertito-AI/sg-th-disclosure-data). |
+| Who can authorise payment when a government settles an investment dispute? | Read my article [*Authority to Settle*](https://doi.org/10.84197/5zvy8qdemb) or [download the citation](https://alberttansinhon.com/writings/authority-to-settle/). |
 | Can five tiles rescue 24 rows of a matrix? | [Play Rank Rescue](https://albertito-ai.github.io/Albertito-AI/math-arcade/rank/), [solve The Nine Badges](https://albertito-ai.github.io/Albertito-AI/math-arcade/olympiad/rank/) or [check the evidence in Tan Rank Lab](https://albertito-ai.github.io/Albertito-AI/tan-rank-lab/). Earlier references and counterexamples are welcome. |
 | Who arranges care when a live-in carer cannot travel? | Read [*When the carer cannot come*](https://opo.iisj.net/index.php/osls/article/view/2833) or browse [selected scholarship](#selected-scholarship). |
 | Which documents support a lender’s claim? | Read [*Insurance-Backed Offshore Liquidity*](https://books.ugp.rug.nl/ugp/catalog/book/300) and [try the three-record case](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#policy-numbers). |
@@ -395,11 +405,15 @@ Download a reference for [*Metaverse Realities*](https://alberttansinhon.com/wri
 
 **[The Human Question: A Journal of Humanistic Inquiry (2026, Number 1)](https://thehumanquestionjournal.com/issues/2026-number-1/)** is available to read and download free of charge.
 
-Published on **9 November 2026**, the issue brings together five articles on climate data and international sales, equal standing and care, authority to settle investment disputes, insurance and social protection, and legal reasoning with generative artificial intelligence in Thai universities.
+The first issue appeared on **9 November 2026**. I serve as President and Editor-in-Chief. I wrote *Authority to Settle*. Each article below links to its own DOI.
 
-The contributors are **Ong Shuyin, Izhar Ahmed, Albert Tan Sin Hon, Terence Chia Qi Han and Panupong Chalermsin**. Visit the journal for the complete issue, individual articles and publication details.
-
-I am **President and Editor-in-Chief** of this open-access journal, which explores what ideas, institutions and discoveries mean for human life.
+| Author | Article |
+| --- | --- |
+| Ong Shuyin | [When an Estimate Becomes a Warranty: Climate Data and Revision Risk under the CISG](https://doi.org/10.84197/yrncmbjhfs) |
+| Izhar Ahmed | [Equal Standing and the Justification of Social Power](https://doi.org/10.84197/aax9hp3uw5) |
+| Albert Tan Sin Hon | [Authority to Settle: Public Law and the Enforceability of Investor-State Mediated Settlements](https://doi.org/10.84197/5zvy8qdemb) |
+| Terence Chia Qi Han | [Insurance Underwriting and Social Protection in ASEAN](https://doi.org/10.84197/g323hda2bh) |
+| Panupong Chalermsin | [Teaching and Assessing Legal Reasoning with Generative AI in Thai Universities](https://doi.org/10.84197/a5hveagkkj) |
 
 [**Read the issue**](https://thehumanquestionjournal.com/issues/2026-number-1/) · [Author instructions](https://thehumanquestionjournal.com/#authors) · [Editorial policies](https://thehumanquestionjournal.com/#policies) · [Open-source website](https://github.com/Albertito-AI/open-humanities-journal)
 

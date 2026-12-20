@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Albert Tan Sin Hon studies ESG law and governance in Singapore, Thailand and across ASEAN, with a focus on corporate disclosure, board oversight and enforcement.">
-  <title>Research Lab · Albert Tan</title>
+  <title>Research Lab · Albert Tan Sin Hon · ESG law in ASEAN</title>
   <link rel="canonical" href="https://albertito-ai.github.io/Albertito-AI/lab/">
   <style>
     :root{color-scheme:light;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#271e2c;background:#fffdf9}
@@ -21,13 +21,18 @@
 <body>
   <main>
     <p class="eyebrow">ALBERT TAN SIN HON · ESG LAW AND GOVERNANCE</p>
-    <h1>Research you can inspect and reproduce.</h1>
-    <p class="hero-context"><strong>Who can require a company to correct a sustainability report?</strong><br><a href="https://alberttansinhon.com/asean-esg-law/">ESG law and governance in Singapore, Thailand and ASEAN</a> · <a href="https://doi.org/10.1163/22134514-bja10122">Comparative article</a> · <a href="https://github.com/Albertito-AI/sg-th-disclosure-data">Disclosure data</a><br><a href="https://alberttansinhon.com/asean-esg-law/digest/">Disclosure digest</a> · <a href="https://alberttansinhon.com/asean-esg-law/cases/">Case law</a> · <a href="https://alberttansinhon.com/asean-esg-law/enforcement/">Enforcement Observatory</a> · <a href="https://github.com/Albertito-AI/Albertito-AI/tree/main/projects/asean-esg-law">Public edition and sources</a> · <a href="https://doi.org/10.5281/zenodo.25271239">Zenodo DOI</a></p>
-    <p><strong>One sign changes a determinant from 25 to 1.</strong> <a href="https://alberttansinhon.com/tan-rank-lab/">Tan Rank Lab</a> · <a href="https://alberttansinhon.com/tan-rank-lab/manual/">Field manual</a> · <a href="https://albertito-ai.github.io/Albertito-AI/math-arcade/club-relay/">15-minute club relay</a></p>
-    <p><a class="button" href="math-arcade/">Play the Math Arcade</a> Can a move that lights more lamps actually help you win?</p>
-    <p>Explore recorded examples, research tools and source-linked resources in the Research Lab.</p>
-    <p><a id="lab-entry" class="button" href="lab/">Open the Research Lab</a></p>
-    <nav aria-label="Related work"><a href="https://alberttansinhon.com/work-with-albert/">Workshops and commissioned services</a><a href="https://thehumanquestionjournal.com/">The Human Question journal</a><a href="https://alberttansinhon.com/explore/">Explore Albert’s work</a><a href="https://github.com/Albertito-AI/Albertito-AI">GitHub profile</a><a href="https://alberttansinhon.com/">Website</a><a href="https://alberttansinhon.com/listen-and-learn/">Listen &amp; Learn</a><a href="https://alberttansinhon.com/shan-zhong-yu/"><span lang="zh-Hant">山中玉</span> · Jade in the Mountain</a></nav>
+    <h1>Who can demand a correction to a sustainability report?</h1>
+    <p>Albert Tan Sin Hon studies ESG law and governance in Singapore, Thailand and across ASEAN. His <a href="https://doi.org/10.1163/22134514-bja10122">comparative article</a> examines how reporting duties connect to supervision, liability and remedies.</p>
+    <p><a id="lab-entry" class="button" href="lab/">Open the Research Lab</a> &nbsp; <a href="public-library/">Search the public resource library</a></p>
+    <nav aria-label="Disclosure research">
+      <a href="https://alberttansinhon.com/asean-esg-law/">ASEAN research guide</a>
+      <a href="https://alberttansinhon.com/asean-esg-law/digest/">Disclosure digest</a>
+      <a href="https://alberttansinhon.com/asean-esg-law/cases/">Case law</a>
+      <a href="https://alberttansinhon.com/asean-esg-law/enforcement/">Enforcement Observatory</a>
+    </nav>
+    <p><a href="https://github.com/Albertito-AI/sg-th-disclosure-data">Disclosure data</a> · <a href="https://github.com/Albertito-AI/Albertito-AI/tree/main/projects/asean-esg-law">Source tables</a> · <a href="https://doi.org/10.5281/zenodo.25271239">Cite the December 2026 edition</a></p>
+    <p><a href="math-arcade/">Play the Math Arcade</a> · <a href="https://alberttansinhon.com/tan-rank-lab/">Tan Rank Lab</a> · <a href="https://alberttansinhon.com/tan-rank-lab/manual/">Field manual</a> · <a href="math-arcade/club-relay/">15-minute club relay</a></p>
+    <nav aria-label="Related work"><a href="https://alberttansinhon.com/work-with-albert/">Workshops and commissioned services</a><a href="https://thehumanquestionjournal.com/">The Human Question journal</a><a href="https://alberttansinhon.com/explore/">Explore Albert’s work</a><a href="https://github.com/Albertito-AI">GitHub profile</a><a href="https://alberttansinhon.com/">Website</a><a href="https://alberttansinhon.com/listen-and-learn/">Listen &amp; Learn</a><a href="https://alberttansinhon.com/shan-zhong-yu/"><span lang="zh-Hant">山中玉</span> · Jade in the Mountain</a></nav>
     <p class="author-contact">Research and teaching enquiries: <a href="mailto:info@alberttansinhon.com">info@alberttansinhon.com</a> · <a href="https://alberttansinhon.com/">Albert Tan’s website</a></p>
   </main>
   <script>
@@ -39,7 +44,7 @@
         var value = current.searchParams.get(key);
         if (value !== null && value.length <= 200) target.searchParams.set(key, value);
       });
-      var anchors = ["#main", "#replay", "#guide", "#library", "#projects", "#research", "#teaching", "#references", "#watch-listen", "#verification"];
+      var anchors = ["#main", "#disclosure", "#publishing", "#replay", "#guide", "#library", "#projects", "#research", "#teaching", "#references", "#watch-listen", "#verification"];
       if (anchors.includes(current.hash)) target.hash = current.hash;
       document.getElementById("lab-entry").href = target.href;
       window.location.replace(target.href);

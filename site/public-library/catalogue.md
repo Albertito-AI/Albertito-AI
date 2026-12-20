@@ -1,8 +1,10 @@
 # Albert Tan Sin Hon | Public resource library
 
-Snapshot of 13 December 2026. This directory contains 109 public catalogue records, including captured work entries. Publication versions and software records retain separate identities. The source inventory contains 67 captured ORCID work groups, including 35 SSRN-linked identifiers. Coverage of the full SSRN profile remains unverified.
+Snapshot of 20 December 2026. This directory contains 118 public catalogue records, including captured work entries. Publication versions and software records retain separate identities. The source inventory contains 67 captured ORCID work groups, including 35 SSRN-linked identifiers. Coverage of the full SSRN profile remains unverified.
 
 [Read the human directory](https://albertito-ai.github.io/Albertito-AI/public-library/) · [Download the machine-readable catalogue](https://albertito-ai.github.io/Albertito-AI/public-library/catalogue.json) · [Download the offline directory](https://albertito-ai.github.io/Albertito-AI/public-library/public-library-offline.zip)
+
+[Singapore and Thailand study](https://doi.org/10.1163/22134514-bja10122) · [Disclosure digest](https://alberttansinhon.com/asean-esg-law/digest/) · [Case law](https://alberttansinhon.com/asean-esg-law/cases/) · [Enforcement Observatory](https://alberttansinhon.com/asean-esg-law/enforcement/) · [Research briefs and workshops](https://alberttansinhon.com/work-with-albert/)
 
 ## Profiles and communities
 
@@ -37,9 +39,26 @@ A textbook for university courses and working administrators, with 22 documented
 Attribution: Scholarship by Albert Tan Sin Hon. Cite the published work using its bibliographic record.<br>
 Rights: All rights reserved; consult the source and licence for conditions.
 
-[Download the GitHub release PDF (v1.1.0)](https://github.com/Albertito-AI/sport-governance-and-administration/releases/download/v1.1.0/Sport_Governance_and_Administration.pdf) · [Book DOI](https://doi.org/10.5281/zenodo.24531222) · [Catalogue destination](https://alberttansinhon.com/writings/sport-governance-and-administration/Sport_Governance_and_Administration.pdf) · [Citation and contributor details](https://alberttansinhon.com/writings/sport-governance-and-administration/)
+The author’s teaching page and repository provide chapter-linked exercises, editable instruments and a runnable laboratory.
 
-## Articles and scholarship (10)
+Albert Tan Sin Hon, Sport Governance and Administration (Tan Sin Hon Albert, corrected digital edition 1.1, 2026). https://doi.org/10.5281/zenodo.24531222
+
+[Download the GitHub release PDF (v1.1.0)](https://github.com/Albertito-AI/sport-governance-and-administration/releases/download/v1.1.0/Sport_Governance_and_Administration.pdf) · [Book DOI](https://doi.org/10.5281/zenodo.24531222) · [Catalogue destination](https://alberttansinhon.com/writings/sport-governance-and-administration/Sport_Governance_and_Administration.pdf) · [Citation and contributor details](https://alberttansinhon.com/writings/sport-governance-and-administration/) · [Teaching archive · all 57 cases](https://alberttansinhon.com/sport-governance/#teaching-archive) · [S03 and T08 corrections](https://alberttansinhon.com/sport-governance/#corrections) · [Club case · Can we award the trophy?](https://alberttansinhon.com/sport-governance/#certify)
+
+## Articles and scholarship (11)
+
+### Authority to Settle: Public Law and the Enforceability of Investor-State Mediated Settlements
+
+When a government negotiator promises compensation, who can authorise payment? The article examines how a record of domestic approvals could help a foreign court decide whether to enforce an investor-State settlement.
+
+[Read the journal article](https://thehumanquestionjournal.com/articles/authority-to-settle/) · Published
+
+Attribution: Article by Albert Tan Sin Hon. The author also serves as President and Editor-in-Chief of The Human Question.<br>
+Rights: This article is published under CC BY-NC-ND 4.0. Follow the journal’s terms for reuse.
+
+Albert Tan Sin Hon, ‘Authority to Settle: Public Law and the Enforceability of Investor-State Mediated Settlements’ (2026) The Human Question - A Journal of Humanistic Inquiry, no. 1, 25–36. https://doi.org/10.84197/5zvy8qdemb
+
+[Citation files and reading guide](https://alberttansinhon.com/writings/authority-to-settle/) · [DOI](https://doi.org/10.84197/5zvy8qdemb)
 
 ### WHEN DOES A SUSTAINABILITY REPORT COUNT AS SECURITIES DISCLOSURE IN CHINA? CHANNEL INTEGRATION AND REMEDIAL CONSEQUENCES
 
@@ -538,7 +557,53 @@ Rights: No reuse licence supplied by the captured summary. Consult the original 
 
 [Source of metadata](https://pub.orcid.org/v3.0/0009-0001-8996-7933/works) · [Recorded metadata and coverage](https://alberttansinhon.com/works/#record-orcid-work-224369057-0cbc575d) · [Source-listed work link](https://app.dimensions.ai/details/publication/pub.1205288128) · [Public ORCID assertion](https://pub.orcid.org/v3.0/0009-0001-8996-7933/work/227422507)
 
-## Teaching (15)
+## Teaching (19)
+
+### Tan Rank Lab
+
+Check a 17-term construction of rank 242 with determinant 1 for five factors of size three. Trace the 21-term puzzle, explore five dimensions and test a missing reading. The proposed fixed-basis minimum awaits external review. Priority and the general formula remain unresolved. A separate emissions bonus experiment uses a synthetic model.
+
+[Explore Tan Rank Lab](https://alberttansinhon.com/tan-rank-lab/)
+
+Attribution: Albert Tan Sin Hon, project director and publisher (ORCID 0009-0001-8996-7933). Developed with OpenAI Codex assistance.<br>
+Rights: Albert Tan Sin Hon reserves all rights in new material to the extent protected. Existing licences retain their scope. Independent checks, citations and corrections are welcome.
+
+[Read the manual](https://alberttansinhon.com/tan-rank-lab/manual/) · [Explore the emissions bonus](https://alberttansinhon.com/tan-rank-lab/#emissions) · [Check the signed construction](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/research/rank_lab/signed.md) · [Reproduce a research receipt](https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/receipts) · [Test the incentive model](https://github.com/Albertito-AI/atlas-quant/tree/main/research/incentives) · [Play Rank Rescue](https://alberttansinhon.com/math-arcade/rank/) · [Try The Nine Badges](https://alberttansinhon.com/math-arcade/olympiad/rank/) · [17-term result and evidence](https://alberttansinhon.com/tan-rank-lab/results/) · [Applications and limits](https://alberttansinhon.com/tan-rank-lab/physics/) · [Sport Governance and Administration · club exercise](https://alberttansinhon.com/sport-governance/#certify) · [Project source](https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/rank_lab)
+
+### Rank Rescue
+
+A tile can light up a row without making it independent. Build matrices across three rounds of the Maths Arcade, then try to explain why five carefully chosen tiles can recover 24 of 27 directions and four cannot.
+
+[Play Rank Rescue](https://alberttansinhon.com/math-arcade/rank/)
+
+Attribution: Albert Tan Sin Hon, project director and publisher (ORCID 0009-0001-8996-7933). Developed with OpenAI Codex assistance.<br>
+Rights: Albert Tan Sin Hon reserves all rights in new material to the extent protected. Existing licences retain their scope. Independent checks, citations and corrections are welcome.
+
+[Read the five-tile argument](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/research/rank_lab/five.md) · [Try The Nine Badges](https://alberttansinhon.com/math-arcade/olympiad/rank/) · [Open Tan Rank Lab](https://alberttansinhon.com/tan-rank-lab/) · [Sport Governance and Administration · club exercise](https://alberttansinhon.com/sport-governance/#certify) · [Project source](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/research/rank_lab/check_five.py)
+
+### The Nine Badges
+
+Choose a team from 27 three-digit badges. How many teams can play together? Test one of 36 starting teams in this Atlas Math Olympiad puzzle, prove the bound and classify the largest rosters.
+
+[Try The Nine Badges](https://alberttansinhon.com/math-arcade/olympiad/rank/)
+
+Attribution: Albert Tan Sin Hon, project director and publisher (ORCID 0009-0001-8996-7933). Developed with OpenAI Codex assistance.<br>
+Rights: Albert Tan Sin Hon reserves all rights in new material to the extent protected. Existing licences retain their scope. Independent checks, citations and corrections are welcome.
+
+[Read the proof](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/research/olympiad/labs/rank.md) · [Play Rank Rescue](https://alberttansinhon.com/math-arcade/rank/) · [Open Tan Rank Lab](https://alberttansinhon.com/tan-rank-lab/) · [Sport Governance and Administration · club exercise](https://alberttansinhon.com/sport-governance/#certify) · [Project source](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/research/olympiad/labs/check_rank.py)
+
+### Sport Governance and Administration: Cases, Simulations and Practitioner Tools
+
+57 distinct cases, three hearings and 16 editable instruments. Read the corrections for the S03 scoring rota and the T08 readiness checklist before using the original files.
+
+[Open the teaching archive](https://zenodo.org/records/25232712)
+
+Attribution: Albert Tan Sin Hon, programme director. OpenAI Codex assisted with research, drafting, design, programming and checks.<br>
+Rights: © 2026 Albert Tan. All rights reserved. Personal reading and completion of instruments for your own use are permitted. Statutory exceptions and third-party rights remain unaffected.
+
+Albert Tan Sin Hon, Sport Governance and Administration: Cases, Simulations and Practitioner Tools (Tan Sin Hon Albert, teaching archive 1.0.0, 15 December 2026). https://doi.org/10.5281/zenodo.25232712
+
+[Sport Governance and Administration · book and citation](https://alberttansinhon.com/writings/sport-governance-and-administration/) · [Read the textbook (PDF)](https://alberttansinhon.com/writings/sport-governance-and-administration/Sport_Governance_and_Administration.pdf) · [Corrections and tests](https://github.com/Albertito-AI/sport-governance-and-administration/blob/f25f12ea03b64830a779bb83fd8f70b134357517/teaching/corrections-1.0.0.md) · [Reading guide](https://zenodo.org/records/25232712/files/A_Reading_Guide.pdf?download=1) · [Textbook, edition 1.1](https://doi.org/10.5281/zenodo.24531222) · [Club case · Can we award the trophy?](https://alberttansinhon.com/sport-governance/#certify) · [Citation record](https://doi.org/10.5281/zenodo.25232712) · [Teaching archive and corrections](https://alberttansinhon.com/sport-governance/#teaching-archive)
 
 ### Atlas Law Faculty | Law School 5.0
 
@@ -692,18 +757,18 @@ Public versioned companion with documented case files, facilitator guidance, pro
 Attribution: Albert Tan Sin Hon, 2026.<br>
 Rights: All rights reserved. Free to read.
 
-[Citation record](https://doi.org/10.5281/zenodo.24531222)
+[Citation record](https://doi.org/10.5281/zenodo.24531222) · [Sport Governance and Administration · book and citation](https://alberttansinhon.com/writings/sport-governance-and-administration/) · [Read the textbook (PDF)](https://alberttansinhon.com/writings/sport-governance-and-administration/Sport_Governance_and_Administration.pdf) · [Teaching archive · all 57 cases](https://alberttansinhon.com/sport-governance/#teaching-archive) · [S03 and T08 corrections](https://alberttansinhon.com/sport-governance/#corrections) · [Club case · Can we award the trophy?](https://alberttansinhon.com/sport-governance/#certify)
 
 ### Sport Governance and Administration teaching companion
 
 15 December 2026 update. The teaching archive includes the 22 original exercises in its 57 cases, plus three board hearings and 16 editable instruments. Read the corrections to the volunteer rota (S03) and the event readiness check (T08) before use.
 
-[Teaching archive 1.0.0](https://doi.org/10.5281/zenodo.25232712) · [Read the S03 and T08 corrections](https://alberttansinhon.com/sport-governance/#corrections)
+[Teaching archive 1.0.0](https://doi.org/10.5281/zenodo.25232712)
 
 Attribution: Albert Tan Sin Hon, 2026.<br>
 Rights: All rights reserved. Free to read.
 
-[Teaching archive DOI](https://doi.org/10.5281/zenodo.25232712) · [Teaching page](https://alberttansinhon.com/sport-governance/) · [Working materials on GitHub](https://github.com/Albertito-AI/sport-governance-and-administration) · [Textbook DOI](https://doi.org/10.5281/zenodo.24531222)
+[Read the S03 and T08 corrections](https://alberttansinhon.com/sport-governance/#corrections) · [Teaching archive DOI](https://doi.org/10.5281/zenodo.25232712) · [Teaching page](https://alberttansinhon.com/sport-governance/) · [Working materials on GitHub](https://github.com/Albertito-AI/sport-governance-and-administration) · [Textbook DOI](https://doi.org/10.5281/zenodo.24531222) · [Sport Governance and Administration · book and citation](https://alberttansinhon.com/writings/sport-governance-and-administration/) · [Read the textbook (PDF)](https://alberttansinhon.com/writings/sport-governance-and-administration/Sport_Governance_and_Administration.pdf) · [Teaching archive · all 57 cases](https://alberttansinhon.com/sport-governance/#teaching-archive) · [Club case · Can we award the trophy?](https://alberttansinhon.com/sport-governance/#certify)
 
 ## Tools (38)
 
@@ -1136,12 +1201,19 @@ Rights: The call is available for circulation. Manuscripts go privately to the e
 
 ### The Human Question: A Journal of Humanistic Inquiry
 
-An open-access journal examining human questions across disciplinary boundaries. Its first issue contains five articles.
+The founding issue brought five writers together on climate estimates, social power, public authority, insurance and the teaching of law. Each article has its own DOI and byline.
 
-[Open original resource](https://thehumanquestionjournal.com/)
+[Open the journal](https://thehumanquestionjournal.com/)
 
 Attribution: Albert Tan Sin Hon is President and Editor-in-Chief. Each article retains its actual authors.<br>
 Rights: Consult each article for its licence. Editorial responsibility does not confer authorship of other contributors’ articles.
+
+- [Ong Shuyin · When an Estimate Becomes a Warranty: Climate Data and Revision Risk under the CISG](https://doi.org/10.84197/yrncmbjhfs)
+- [Izhar Ahmed · Equal Standing and the Justification of Social Power](https://doi.org/10.84197/aax9hp3uw5)
+- [Albert Tan Sin Hon · Authority to Settle: Public Law and the Enforceability of Investor-State Mediated Settlements](https://doi.org/10.84197/5zvy8qdemb)
+- [Terence Chia Qi Han · Insurance Underwriting and Social Protection in ASEAN](https://doi.org/10.84197/g323hda2bh)
+- [Panupong Chalermsin · Teaching and Assessing Legal Reasoning with Generative AI in Thai Universities](https://doi.org/10.84197/a5hveagkkj)
+- [Read the complete issue](https://thehumanquestionjournal.com/issues/2026-number-1/)
 
 ## Audio and video (3)
 
@@ -1178,7 +1250,63 @@ Rights: Individual recordings and underlying material keep their own rights. A p
 
 [Catalogue destination](https://alberttansinhon.com/listen-and-learn/)
 
-## Other research outputs (3)
+## Other research outputs (7)
+
+### ASEAN case law for ESG research
+
+Start with Singapore and Thailand, then compare decisions from Indonesia, Malaysia and the Philippines. Nine court texts show how judges assess board oversight, disclosure duties and evidence of compliance with environmental orders.
+
+[Read the case guide](https://alberttansinhon.com/asean-esg-law/cases/) · Public case law research guide
+
+Attribution: Albert Tan Sin Hon wrote the guide. Each court is responsible for its own reasons and orders.<br>
+Rights: Credit Albert Tan Sin Hon when citing the commentary. Cite each court text separately and check the reuse terms of its source.
+
+A selection of decisions, including a follow-up resolution. The guide distinguishes holdings from analogies. Check the cited passages and subsequent proceedings before relying on a decision.
+
+[ESG law and governance research](https://alberttansinhon.com/asean-esg-law/) · [Singapore and Thailand disclosure data](https://github.com/Albertito-AI/sg-th-disclosure-data) · [Singapore and Thailand disclosure digest](https://alberttansinhon.com/asean-esg-law/digest/) · [Cite the December 2026 collection on Zenodo](https://doi.org/10.5281/zenodo.25271239)
+
+### ASEAN ESG Enforcement Observatory
+
+Who prompted a change to a sustainability report? Search and compare timelines from Singapore and Thailand. Follow an issuer’s correction, an exchange query or a regulator’s order back to the dated public record and check what happened next.
+
+[Explore the timelines](https://alberttansinhon.com/asean-esg-law/enforcement/) · Public research guide to disclosure and enforcement
+
+Attribution: Albert Tan Sin Hon compiled the Observatory. Each issuer, exchange, regulator or court is responsible for its own statements.<br>
+Rights: Credit Albert Tan Sin Hon for the selection and commentary. Cite each underlying source separately and check its terms of reuse.
+
+These selected records cannot establish enforcement rates. A correction alone does not prove a breach or intervention. Distinguish allegations from findings and an order from evidence of compliance.
+
+[ESG law and governance research](https://alberttansinhon.com/asean-esg-law/) · [ASEAN case law guide](https://alberttansinhon.com/asean-esg-law/cases/) · [Singapore and Thailand disclosure data](https://github.com/Albertito-AI/sg-th-disclosure-data) · [Singapore and Thailand disclosure digest](https://alberttansinhon.com/asean-esg-law/digest/) · [Cite the December 2026 collection on Zenodo](https://doi.org/10.5281/zenodo.25271239)
+
+### When must a listed company warn the market?
+
+A factory stops production. Must the company speak before it knows the loss? Compare SGX Mainboard Rule 703 with Thai section 57 and SET disclosure rules through a board exercise and linked authorities.
+
+[Try the board exercise](https://alberttansinhon.com/asean-esg-law/digest/) · Comparative research and teaching guide
+
+Attribution: Comparative analysis and board exercise by Albert Tan Sin Hon.<br>
+Rights: Credit Albert Tan Sin Hon for the analysis and exercise. Cite each authority separately. Rights in linked materials remain with their respective holders.
+
+Fictional exercise. No numerical threshold is implied. English explanations of Thai law are editorial summaries. Check the Thai originals and the instrument in force on the event date. This comparison offers research and teaching material, not advice on a live filing.
+
+Albert Tan Sin Hon, ‘When must a listed company warn the market? A Singapore and Thailand disclosure digest’ (ASEAN ESG Law, 16 December 2026), https://alberttansinhon.com/asean-esg-law/digest/
+
+[ESG research guide](https://alberttansinhon.com/asean-esg-law/) · [Judgments and orders](https://alberttansinhon.com/asean-esg-law/cases/) · [Enforcement Observatory](https://alberttansinhon.com/asean-esg-law/enforcement/) · [Board exercise](https://alberttansinhon.com/asean-esg-law/digest/#board) · [Questions in JSON](https://alberttansinhon.com/asean-esg-law/digest/digest.json) · [Source pinpoints in CSV](https://alberttansinhon.com/asean-esg-law/digest/sources.csv) · [GitHub archive](https://github.com/Albertito-AI/Albertito-AI/tree/main/projects/asean-esg-law) · [Related Zenodo collection](https://zenodo.org/communities/asia-sustainability-disclosure/) · [Cite the December 2026 collection on Zenodo](https://doi.org/10.5281/zenodo.25271239) · [Preserved public edition](https://alberttansinhon.com/asean-esg-law/digest/ASEAN-ESG-Law-2026-12-16.zip)
+
+### ASEAN ESG Law and Governance. Singapore and Thailand disclosure, cases and enforcement
+
+The December 2026 public edition includes the five research routes, case guide, disclosure digest and 21 enforcement timelines. The files include the source table, public event ledger and checksums.
+
+[Open the Zenodo archive](https://zenodo.org/records/25271239) · Public dataset on Zenodo, version 1.0
+
+Attribution: Compiled by Albert Tan Sin Hon. Cite individual authorities for their own decisions and statements.<br>
+Rights: All rights reserved. Consult the terms for each source separately.
+
+The Observatory covers selected events through 15 December 2026. The collection DOI identifies this edition only. It does not identify the individual authorities or measure enforcement rates.
+
+Albert Tan Sin Hon, ASEAN ESG Law and Governance. Singapore and Thailand disclosure, cases and enforcement (version 1.0, Zenodo, 16 December 2026), https://doi.org/10.5281/zenodo.25271239
+
+[Research guide](https://alberttansinhon.com/asean-esg-law/) · [Versioned source files](https://github.com/Albertito-AI/Albertito-AI/tree/be96fb224fcdfd0d2bbe9dc562b65660327f5f28/projects/asean-esg-law) · [Download the public edition](https://alberttansinhon.com/asean-esg-law/digest/ASEAN-ESG-Law-2026-12-16.zip) · [Citation record](https://doi.org/10.5281/zenodo.25271239)
 
 ### Credibility in Practice: A Channel-Based Framework for ESG Disclosure Reliability
 
