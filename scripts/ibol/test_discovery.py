@@ -28,7 +28,7 @@ class CanonicalParser(HTMLParser):
 def local_file(url):
     if not url.startswith(BASE):
         raise ValueError("URL is outside this GitHub Pages project")
-    suffix = url[len(BASE):]
+    suffix = urlsplit(url).path.removeprefix(urlsplit(BASE).path)
     path = SITE / suffix
     return path / "index.html" if not suffix or suffix.endswith("/") else path
 
@@ -77,7 +77,16 @@ class PublicDiscoveryTests(unittest.TestCase):
         for url in urls:
             if url.startswith(BASE):
                 with self.subTest(url=url):
-                    self.assertTrue(local_file(url).is_file(), url)
+                    target = local_file(url)
+                    self.assertTrue(target.is_file(), url)
+                    fragment = urlsplit(url).fragment
+                    if fragment:
+                        source = target.read_text(encoding="utf-8")
+                        # Tabs may be addressed by a JavaScript hash route.
+                        self.assertTrue(
+                            f'id="{fragment}"' in source or f'"#{fragment}"' in source,
+                            url,
+                        )
         self.assertIn("https://books.ugp.rug.nl/ugp/catalog/book/300", urls)
         self.assertIn("https://alberttansinhon.com/ibol/", urls)
 
