@@ -1,6 +1,6 @@
 # Catalogue and discovery routes
 
-This guide records practical routes for discovering Albert Tan Sin Hon’s *Insurance-Backed Offshore Liquidity* and supplying accurate bibliographic data. Checks are dated 7 November 2026. A catalogue record, local library holding, course adoption and human reading require separate evidence. No catalogue submissions or messages were sent during this review.
+This guide records practical routes for discovering Albert Tan Sin Hon’s *Insurance-Backed Offshore Liquidity* and supplying accurate bibliographic data. The original checks date from 7 November 2026. Links to OAPEN’s publisher guidance, press profile and OER Commons’ licensing guidance were reviewed on 20 December 2026. A catalogue record, local library holding, course adoption and human reading require separate evidence. No catalogue submissions or messages were sent during this review.
 
 ## Practical priorities
 
@@ -53,13 +53,13 @@ DOAB’s [metadata service](https://doabooks.org/en/librarians/doab-metadata) of
 
 ## OAPEN: full-text deposit, preservation and distribution
 
-**Title deposit: unconfirmed.** OAPEN publishes a [UGP peer-review profile](https://www.oapen.org/article/16244634-university-of-groningen-press), which describes the press’s review arrangements. This publisher-level evidence does not establish a deposit of this book. A bounded DOI web search produced no matching title record; the earlier blocked direct catalogue query was not repeated.
+**Title deposit: unconfirmed.** OAPEN publishes a [UGP peer-review profile](https://oapen.org/article/university-of-groningen-press), which describes the press’s review arrangements. This publisher-level evidence does not establish a deposit of this book. A bounded DOI web search produced no matching title record; the earlier blocked direct catalogue query was not repeated.
 
-OAPEN’s [admission route](https://oapen.org/publishers/join-oapen-library) works with academic publishers and requires information about peer review. Its [upload instructions](https://oapen.org/article/upload-instructions) allow participating publishers to submit metadata through the supplied spreadsheet or ONIX 3.0, together with PDF or EPUB files and a direct original-content link. The authenticated upload account belongs to the publisher.
+OAPEN’s [admission route](https://oapen.org/publishers/join-oapen-library) works with academic publishers and requires information about peer review. The [file submission guidelines](https://oapen.org/publishers/file-submission-guidelines) link to the publisher handbook. Publishers can supply metadata in Excel or ONIX. If the publisher does not submit a PDF or EPUB file, it must provide a link that downloads the publication directly.
 
 Ask UGP to confirm whether it has deposited this title, provide a matching repository handle, or arrange a deposit through its existing workflow. The packet should identify the exact DOI, both format-specific ISBNs, ORCID, publication date, subject terms and CC BY-NC-ND 4.0 licence. Preserve the published text and licence; do not relabel the book under the companion’s CC BY licence. Eligibility and any arrangements or charges remain for the publisher to confirm.
 
-OAPEN’s [publisher services](https://oapen.org/publishers/services-publishers) describe metadata distribution to library discovery platforms and automatic DOAB indexing of books hosted in its library. They also identify Portico and CLOCKSS preservation services and a publisher usage dashboard. A successful deposit could therefore support several discovery and preservation routes through one publisher action. Record the actual title handle and downstream records when available; general service integration does not prove this title has reached every platform.
+OAPEN describes [preservation through Portico and distribution of metadata to libraries](https://oapen.org/publishers/why-publishers-choose-oapen). The submission guidelines specify that DOAB inclusion depends on meeting DOAB criteria. For this book, ask for the OAPEN record and check each catalogue separately.
 
 UGP separately states an [archiving policy](https://www.rug.nl/research/ugp/policies-funding/?lang=en) for its books in the Koninklijke Bibliotheek’s e-Depot. That policy is useful background, while a title-specific receipt remains the stronger evidence of completed preservation. OAPEN’s separate EU-funded deposit scheme should only be used where the book’s funding actually meets its criteria; no such eligibility is asserted here.
 
@@ -152,7 +152,7 @@ This campaign inspected public information only. It did not sign in, claim a rec
 
 **Submission status: prepared only.** The original companion teaching materials carry CC BY 4.0; the book carries CC BY-NC-ND 4.0, and companion code carries MIT. These permissions must remain separate in any directory record.
 
-OER Commons’ [introduction](https://help.oercommons.org/support/solutions/articles/42000046846-introduction-to-oer) explicitly excludes NoDerivatives licences from its definition of open educational resources, although its broader [usage-rights guide](https://help.oercommons.org/support/solutions/articles/42000046845-usage-rights) also explains “share only” materials. Accordingly, offer the original CC BY seminar as an adaptable teaching resource and identify the linked book’s different licence. Do not describe the book itself as freely remixable.
+OER Commons’ [definition of OER](https://help.oercommons.org/support/solutions/articles/42000120235-what-is-oer-) explicitly excludes NoDerivatives licences from its definition of open educational resources, although its broader [usage-rights guide](https://help.oercommons.org/support/solutions/articles/42000120234-usage-rights) also explains “share only” materials. Accordingly, offer the original CC BY seminar as an adaptable teaching resource and identify the linked book’s different licence. Do not describe the book itself as freely remixable.
 
 The [OER Commons submission workflow](https://help.oercommons.org/support/solutions/articles/42000046849-submit-oer) uses a signed-in account and **Create → Submit from Web**. Enter the resource URL, verify the suggested title, description, provider, licence, subject, type, language and tags, then submit for review. Pending status precedes librarian approval. Its [authorship guidance](https://help.oercommons.org/support/solutions/articles/42000119485-role-of-author-on-oer-commons-resources) requires checking automatically detected authors; the uploader and creator need not be the same person.
 
