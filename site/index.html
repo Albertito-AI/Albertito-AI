@@ -17,6 +17,22 @@
     a:focus-visible{outline:3px solid #ca710d;outline-offset:4px}
     nav{display:flex;flex-wrap:wrap;gap:20px;margin-top:25px;font-size:.9rem}
   </style>
+  <link rel="stylesheet" href="print/identity.css">
+  <link rel="stylesheet" href="print/discover.css">
+  <style>
+  @media screen {
+    body {color:var(--print-black);background:var(--print-paper) var(--print-grain);font:1.075rem/1.55 system-ui,sans-serif}
+    main {width:min(100%,58rem);max-width:100%;min-width:0}
+    p {color:inherit}
+    .eyebrow {color:var(--print-black);font:700 .88rem/1.4 monospace;letter-spacing:.05em;padding:.75rem 0;border-bottom:3px solid}
+    .eyebrow::before {content:"";display:inline-block;width:2.4em;height:2.4em;background:var(--print-spark) center/contain no-repeat;vertical-align:middle;margin-right:1em}
+    h1 {font:400 clamp(2.5rem,7vw,5.25rem)/1.04 var(--print-title);text-transform:uppercase;overflow-wrap:anywhere;text-wrap:balance}
+    a {color:var(--print-violet);font-weight:700}
+    a:hover {text-decoration:underline 3px var(--print-orange)}
+    .button {background:var(--print-lime);color:var(--print-black);border:2px solid;border-radius:0;box-shadow:4px 4px var(--print-black);margin:.45rem 0}
+    main > nav:not(.ats-discover) {padding:.8rem 0;border-block:1px solid;gap:.7rem 1.4rem;}
+  }
+  </style>
 </head>
 <body>
   <main>
@@ -34,6 +50,7 @@
     <p><a href="math-arcade/">Play the Math Arcade</a> · <a href="https://alberttansinhon.com/tan-rank-lab/">Tan Rank Lab</a> · <a href="https://alberttansinhon.com/tan-rank-lab/manual/">Field manual</a> · <a href="math-arcade/club-relay/">15-minute club relay</a></p>
     <nav aria-label="Related work"><a href="https://alberttansinhon.com/work-with-albert/">Workshops and commissioned services</a><a href="https://thehumanquestionjournal.com/">The Human Question journal</a><a href="https://alberttansinhon.com/explore/">Explore Albert’s work</a><a href="https://github.com/Albertito-AI">GitHub profile</a><a href="https://alberttansinhon.com/">Website</a><a href="https://alberttansinhon.com/listen-and-learn/">Listen &amp; Learn</a><a href="https://alberttansinhon.com/shan-zhong-yu/"><span lang="zh-Hant">山中玉</span> · Jade in the Mountain</a></nav>
     <p class="author-contact">Research and teaching enquiries: <a href="mailto:info@alberttansinhon.com">info@alberttansinhon.com</a> · <a href="https://alberttansinhon.com/">Albert Tan’s website</a></p>
+  <nav class="ats-discover" aria-label="Explore more"><strong>Try a case</strong><a href="https://alberttansinhon.com/asean-esg-law/practice/">Take a board decision</a><a href="evidence-challenges/">Check the evidence</a><details class="ats-index"><summary>More from Albert</summary><div><a href="https://alberttansinhon.com/listen-and-learn/#music">Bert Chan’s music</a><a href="https://alberttansinhon.com/math-arcade/">Math Arcade</a><a href="https://alberttansinhon.com/writings/#book">Books</a><a href="https://thehumanquestionjournal.com/issues/2026-number-1/">THQ Journal</a><a href="https://github.com/Albertito-AI">GitHub projects</a><a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3025132">SSRN papers</a><a href="https://alberttansinhon.com/explore/">Explore all work</a></div></details></nav>
   </main>
   <script>
     (function () {

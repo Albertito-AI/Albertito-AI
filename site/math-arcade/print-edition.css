@@ -1,0 +1,180 @@
+/* Use the same masthead and opening typography on all Arcade pages.
+   The play areas, charts, answer colours and printable sheets keep their own rules. */
+@media screen {
+  body > header {
+    background: var(--print-paper) var(--print-grain);
+    color: var(--print-black);
+    border-bottom: 3px solid var(--print-black);
+  }
+  body > header :is(.mast-inner,.nav,nav,.nav-links) {
+    flex-wrap: wrap;
+    row-gap: .15rem;
+  }
+  body > header :is(.nav,.mast-inner) { padding-block: .3rem; }
+  body > header nav a, body > header.mast nav a,
+  body > header.mast :is(.nav nav a,.parent-link),
+  body > header .parent-link > :last-child {
+    font: 700 .95rem/1.3 Arial, sans-serif;
+    color: var(--print-black);
+    letter-spacing: -.02em;
+    text-decoration: none;
+  }
+  body > header nav a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  body > header .parent-link > :last-child { color: var(--print-violet); }
+  body > header a.brand, body > header nav a.brand, body > header nav.mast > a {
+    display: inline-flex;
+    align-items: center;
+    gap: .2em;
+    font: 400 clamp(1.22rem,2.1vw,1.7rem)/1.12 var(--print-title);
+    text-transform: uppercase;
+    color: var(--print-black);
+    letter-spacing: .008em;
+    text-decoration: none;
+    min-height: 2.75rem;
+  }
+  body > header a.brand :is(strong,b,span:last-child) { font-weight: 400; color: inherit; }
+  body > header a.brand::before, body > header nav.mast > a::before {
+    content: "";
+    width: 1.32em;
+    height: 1.32em;
+    flex: none;
+    margin-right: .18em;
+    background: var(--print-spark) center / contain no-repeat;
+  }
+  body > header .brand :is(.symbol,.brand-mark) { display: none; }
+  body > header :is(nav,.nav-links,.mast-inner) a:is(:hover,:focus-visible),
+  body > header.mast .nav nav a:hover,
+  body > header.mast nav a[aria-current]:not([aria-current="false"]) {
+    color: var(--print-violet);
+    text-decoration: underline .18em var(--print-orange);
+    text-underline-offset: .32em;
+  }
+  body > header.mast nav a[aria-current]:not([aria-current="false"])::after { content: none; }
+  body > header a:focus-visible { outline: 3px solid var(--print-violet); outline-offset: 2px; }
+  body :is(.intro,.lead,.hero,.cover,.opening,.player,.play-heading,.problem-head) h1,
+  body :is(.game-library .section-heading,.note,.closing,#materials) h2 {
+    font-family: var(--print-title);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: .006em;
+    overflow-wrap: anywhere;
+    line-height: 1.06;
+  }
+  body :is(.intro,.hero,.cover,.opening) h1 em {
+    font: italic 840 .9em/1.1 var(--print-slant);
+    letter-spacing: -.03em;
+    text-transform: none;
+    color: var(--print-violet);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    padding: 0 .12em;
+    background: var(--print-paper) var(--print-grain);
+  }
+  body :is(.intro,.cover,.opening-copy,.hero-copy) :is(.label,.eyebrow,.kicker) {
+    font: 700 .875rem/1.4 ui-monospace, monospace;
+    letter-spacing: .055em;
+    color: var(--print-lime);
+  }
+  body :is(.intro,.cover,.hero,.opening-copy) h1 { margin-bottom: .31em; }
+  body :is(.opening-copy,.hero-copy) h1 em {
+    width: fit-content;
+    max-width: 100%;
+    margin-top: .05em;
+    transform: rotate(-2deg);
+  }
+  body :is(.player,.play-heading,.problem-head) h1 { color: var(--print-paper); }
+  body :is(.cover,.opening-copy,.parcel-invitation) a.button,
+  #lobby :is(.action,.game-card,.hero,.boardroom-feature) { border-radius: 0; }
+  body :is(.cover,.parcel-invitation) a.button.primary,
+  body .opening-copy a.button.solid,
+  #lobby .hero-actions .action.primary {
+    color: var(--print-black);
+    background: var(--print-lime);
+    border: 2px solid var(--print-lime);
+  }
+  body :is(.cover,.parcel-invitation) a.button.primary:hover,
+  body .opening-copy a.button.solid:hover,
+  #lobby .hero-actions .action.primary:hover {
+    background: var(--print-paper);
+    border-color: var(--print-paper);
+  }
+  #lobby .hero { border-color: var(--print-paper); box-shadow: 5px 5px var(--print-orange); }
+  #lobby .game-card:is(:hover,:focus-visible) { border-color: var(--print-lime); box-shadow: 4px 4px var(--print-violet); }
+  #lobby .hero h1 { font-size: clamp(2.5rem,7.4vw,6.3rem); }
+  #lobby .hero-art { pointer-events: none; }
+  body > header :is(.hero-copy,.lead) p { color: var(--print-black); }
+  body:has(> header > .wrap) {
+    --lime: var(--print-lime);
+    --forest: var(--print-black);
+    --ink: var(--print-black);
+    background: var(--print-paper) var(--print-grain);
+  }
+  body :is(.note,.closing,#materials) h2, body:has(> header > .wrap) :is(main,footer) a:not(.ats-discover a) { color: var(--print-violet); }
+  body .note a.play { display:inline-block; padding:.48rem .78rem; }
+  body :is(.note,.closing,#materials) a:is(.play,.file) {
+    background: var(--print-lime);
+    color: var(--print-black);
+    border: 2px solid var(--print-black);
+    box-shadow: 3px 3px var(--print-black);
+    border-radius: 0;
+  }
+  body footer a { text-decoration: underline; text-underline-offset: .2em; }
+  body footer a:is(:hover,:focus-visible) { text-decoration-thickness: 3px; text-decoration-color: var(--print-orange); }
+}
+@media screen and (max-width: 42.5rem) {
+  body > header :is(.mast-inner,.nav,nav,.nav-links) { column-gap: .85rem; }
+  body > header :is(.mast-inner,.nav) { justify-content: space-between; }
+  body > header nav:not(.mast) a:not(.brand), body > header.mast :is(.nav nav a,.parent-link) { font-size: .875rem; }
+  #lobby .hero h1 { font-size: clamp(2.5rem,10.2vw,4.5rem); }
+  #lobby .hero .eyebrow { font-size: .75rem; letter-spacing: .015em; }
+  #lobby .hero-art { top: 1.5rem; height: clamp(6.8rem,29vw,12rem); }
+  #lobby .hero-copy > p { margin-top: 1.45rem; }
+  body :is(.intro,.hero,.cover,.opening) h1 { font-size: clamp(2.15rem,10vw,4rem); }
+}
+@media screen and (max-width: 27rem) {
+  body > header .mast-inner:has(.parent-link) .brand { width: 100%; }
+  body > header .mast-inner:has(.parent-link) nav a { min-height: 2.4rem; }
+}
+
+/* The GitHub edition includes the relay and extra links in the lobby. */
+@media screen {
+  #lobby .hero-copy p a {
+    color: var(--print-lime);
+    text-decoration: underline;
+    text-underline-offset: .18em;
+  }
+  #lobby .hero-copy p + p { margin-top: .7rem; }
+  body > header nav.mast > a { font-size: clamp(1.22rem,2.1vw,1.7rem); }
+  html:has(#clock[role="timer"]) {
+    --ink: var(--print-black);
+    --accent: var(--print-violet);
+    --red: #aa3013;
+    background: var(--print-paper) var(--print-grain);
+  }
+  body > header > strong {
+    display: flex;
+    gap: .55rem;
+    align-items: center;
+    font: 400 clamp(1.2rem,2vw,1.65rem)/1.15 var(--print-title);
+    text-transform: uppercase;
+  }
+  body > header > strong::before {
+    content: "";
+    width: 1.3em;
+    height: 1.3em;
+    flex: none;
+    background: var(--print-spark) center / contain no-repeat;
+  }
+  body .top:has(.timer) h1 {
+    font: 400 clamp(2.5rem,6.2vw,4.85rem)/1.07 var(--print-title);
+    text-transform: uppercase;
+    letter-spacing: .005em;
+  }
+  body:has(#clock) h2 { font: italic 775 2rem/1.15 var(--print-slant); }
+  body:has(#clock) :is(.timer,article,.play) { border-radius: 0; }
+  body:has(#clock) .timer { box-shadow: 5px 5px var(--print-orange); }
+  body:has(#clock) .timer .eyebrow { color: var(--print-lime); }
+  body:has(#clock) .play { color: var(--print-black); background: var(--print-lime); border: 2px solid; box-shadow: 3px 3px; }
+  nav.ats-discover a { margin-right: 0; }
+}
+@media print { .ats-discover { display: none; } }

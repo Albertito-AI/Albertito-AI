@@ -1,0 +1,36 @@
+/* Print identity. Local fonts only. Tools retain their own controls and reading surfaces. */
+@font-face {
+  font-family: "Anton";
+  src: url("anton-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("fraunces-italic-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+:root {
+  --print-paper: #fff9e9;
+  --print-black: #18151a;
+  --print-violet: #6022c9;
+  --print-lime: #cefa2b;
+  --print-orange: #ff481e;
+  --print-title: "Anton", "Poster fallback", Impact, "Arial Narrow", sans-serif;
+  --print-slant: "Fraunces", Georgia, serif;
+  --print-grain: url("paper.svg");
+}
+
+/* Match the measure of the condensed capitals while the font loads. */
+@font-face {
+  font-family: "Poster fallback";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("DejaVu Sans Bold");
+  size-adjust: 61%;
+  font-weight: 400;
+}
+@media screen {
+  :root { --print-spark: url("spark.svg"); }
+  ::selection { background: var(--print-lime); color: var(--print-black); }
+}

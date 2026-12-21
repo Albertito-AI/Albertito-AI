@@ -311,3 +311,65 @@ summary{cursor:pointer;font-size:.74rem;color:#6b536c;font-weight:600}
  .lab-shell{padding:0}.section{padding:25px 0}.catalog-grid{grid-template-columns:1fr}.evidence-workspace{display:block}.claims-sidebar{border-right:0}
  a{color:black}.catalog-card,.receipt,.provenance-panel{break-inside:avoid;box-shadow:none}
 }
+
+/* The question, evidence file and reading desk share the site's print palette.
+   Keep the replay, guide and catalogue controls in their original layout. */
+@media screen {
+  :root {
+    --ink:var(--print-black); --muted:#4a4449; --ground:var(--print-paper);
+    --plum:var(--ink); --plum-soft:#29232b;
+    --amber:var(--print-violet); --amber-dark:#42158d; --gold:var(--print-lime);
+    --line:#aaa19b; --radius:0; --shadow:3px 3px var(--ink);
+  }
+  body { background:var(--ground) var(--print-grain); }
+  .site-header, .hero { background:transparent; color:var(--ink); border-bottom:2px solid; }
+  .brand, .site-header nav a { color:var(--ink); font-size:.94rem; font-weight:700; }
+  .brand strong { font:400 1.5rem/1.2 var(--print-title); text-transform:uppercase; }
+  .brand-mark {
+    color:var(--ink); background:var(--print-lime); border:2px solid; border-radius:0;
+    box-shadow:3px 3px var(--ink); transform:rotate(-7deg); font-family:Georgia,serif;
+  }
+  .site-header nav { gap:.25rem 1.14rem; }
+  .site-header nav a { display:inline-flex; min-height:44px; align-items:center; }
+  .site-header nav a:hover, .brand:hover { color:var(--amber); text-decoration:underline .16em var(--print-orange); }
+  .eyebrow, .eyebrow.light { color:var(--amber); font:700 .88rem/1.4 'Courier New',monospace; letter-spacing:.04em; }
+  .hero h1, h2:not(.eyebrow) { font-family:var(--print-title); font-weight:400; letter-spacing:0; text-transform:uppercase; overflow-wrap:anywhere; }
+  .hero h1 { font-size:clamp(2.65rem,5.3vw,4.6rem); line-height:1.1; }
+  .hero h1 em {
+    color:var(--amber); font:italic 850 .92em/1 var(--print-slant); text-transform:none; letter-spacing:-.04em;
+    font-variation-settings:"opsz" 120; background:url("../print/underline.svg") bottom left / 100% .13em no-repeat;
+  }
+  .hero-lead, .study-credit { color:var(--ink); }
+  .hero a { color:var(--amber); }
+  .hero-links { font-size:1rem; }
+  .hero-links .study-link { border:2px solid; box-shadow:4px 4px var(--ink); border-radius:0; }
+  .hero-links .study-link:hover { background:var(--amber); color:white; border-color:var(--ink); }
+  .hero a:focus-visible, .site-header a:focus-visible { outline-color:var(--amber); }
+  .source-notes {
+    padding:clamp(1.1rem,2.5vw,2rem); background:var(--ink); border:none;
+    box-shadow:.42rem .42rem var(--print-violet); overflow-wrap:anywhere;
+  }
+  .source-notes .eyebrow { color:var(--gold); display:flex; align-items:center; gap:.65rem; margin-bottom:1rem; }
+  .source-notes h2::before { content:""; width:2.4rem; height:2.4rem; background:var(--print-spark) center / contain no-repeat; }
+  .source-notes a { border-top-color:#857f87; }
+  .source-notes a:focus-visible { outline-color:var(--gold); }
+  .source-notes strong { font:italic 750 clamp(1.4rem,2vw,1.7rem)/1.12 var(--print-slant); font-variation-settings:"opsz" 90; }
+  .source-notes span { color:var(--ground); font-size:1rem; }
+  .visitor-routes { border:2px solid; }
+  .visitor-routes a:is(:first-child,:last-child), .guide-workspace, .catalog-card, .feedback-section, .button { border-radius:0; }
+  .visitor-routes a:hover { background:var(--gold); }
+  .route-number { color:var(--amber); font:400 1.6rem/1.2 var(--print-title); }
+  .visitor-routes strong, .reading-desk article, .section-intro, .guide-intro p:not(.eyebrow) { font-size:1rem; }
+  .visitor-routes small, .site-footer, .site-footer strong { font-size:.875rem; }
+  .reading-desk article { border-color:var(--ink); }
+  .section:target, .reading-desk:target { box-shadow:inset 0 4px var(--print-orange); }
+  #guide-answer a, #guide-answer h3 { color:var(--gold); }
+  .feedback-section { background:#eee4ff; border:2px solid; }
+  .site-footer { color:var(--muted); }
+}
+@media screen and (max-width:760px) {
+  .site-header nav { justify-content:flex-start; gap:0 1rem; }
+  .site-header nav a { font-size:.91rem; }
+  .hero h1 { font-size:clamp(2.25rem,9vw,4rem); }
+  .hero-lead { font-size:1rem; }
+}

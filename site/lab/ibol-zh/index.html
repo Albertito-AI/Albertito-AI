@@ -27,6 +27,29 @@
     .book { font-weight: 700; }
     .id { white-space: nowrap; }
   </style>
+  <link rel="stylesheet" href="../../print/identity.css">
+  <link rel="stylesheet" href="../../print/discover.css">
+  <style>
+    @media screen {
+      body { color:var(--print-black); background:var(--print-paper) var(--print-grain); }
+      h1 {
+        font:400 clamp(2.35rem,8vw,4.9rem)/1.1 var(--print-title); color:var(--print-black);
+        text-transform:uppercase; overflow-wrap:anywhere; text-wrap:balance;
+      }
+      h1::before { display:block; content:""; width:.85em; height:.85em; margin-bottom:.25em; background:var(--print-spark) center / contain no-repeat; }
+      header p { font:italic 700 1.22rem/1.35 var(--print-slant); color:var(--print-violet); }
+      a, summary { color:var(--print-violet); }
+      header a { padding:.42rem 1rem; border:2px solid; text-decoration:none; font-weight:bold; color:var(--print-black); background:var(--print-lime); box-shadow:3px 3px var(--print-black); }
+      header a:hover { background:var(--print-violet); color:white; }
+      section { border-top:3px solid var(--print-black); }
+      section:target { border-color:var(--print-orange); }
+      h2 { color:var(--print-black); width:fit-content; padding-bottom:.24em; background:url("../../print/underline.svg") left bottom / 100% .25em no-repeat; }
+      details { background:#fffefa; border-left:5px solid var(--print-violet); }
+      li::marker { color:var(--print-violet); font-weight:bold; }
+      .id { background:var(--print-lime); padding:0 .13em; font-weight:700; }
+      :is(a,summary):focus-visible { outline-color:var(--print-violet); }
+    }
+  </style>
 </head>
 <body>
   <main>
@@ -70,6 +93,12 @@
       <p><a class="book" href="https://books.ugp.rug.nl/ugp/catalog/book/300">前往出版社下載免費英文全書（PDF）</a>。參閱第三章第 3.8.1 及 3.8.5 節，印刷頁碼第 111–112、114–115 頁。</p>
       <p>本案取自英文練習 <a href="https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#policy-numbers" lang="en">Albert Tan Sin Hon, The two policy numbers</a>。<a href="https://alberttansinhon.com/ibol/#teach">查看八套英文研討課教案</a>。</p>
     </section>
+    <nav class="ats-discover" aria-label="Explore more" lang="en">
+      <strong>Which rights can the lender enforce?</strong>
+      <a href="../../ibol/lessons/03.html">Policy rights and collateral</a>
+      <a href="../#publishing">Back to the Research Lab</a>
+      <details class="ats-index"><summary>More from Albert</summary><div><a href="https://alberttansinhon.com/listen-and-learn/#music">Bert Chan’s music</a><a href="https://alberttansinhon.com/math-arcade/">Math Arcade</a><a href="https://alberttansinhon.com/writings/#book">Books</a><a href="https://thehumanquestionjournal.com/issues/2026-number-1/">THQ Journal</a><a href="https://github.com/Albertito-AI">GitHub projects</a><a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3025132">SSRN papers</a><a href="https://alberttansinhon.com/explore/">Explore all work</a></div></details>
+    </nav>
   </main>
 </body>
 </html>

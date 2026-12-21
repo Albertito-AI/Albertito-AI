@@ -28,6 +28,8 @@ def dump(path, obj):
 def lesson_page(lesson):
     esc = html.escape
     number = lesson['id']
+    next_reading = (f'<a href="{number+1:02d}.html">Seminar {number+1}</a>' if number < 8
+                    else '<a href="../activities/worksheet.html">Apply the method</a>')
     canonical = BASE + f'lessons/{number:02d}'
     title = lesson['title'] + ' | IBOL seminar | Albert Tan Sin Hon'
     goals = ''.join('<li>' + esc(goal) + '</li>' for goal in lesson['goals'])
@@ -45,7 +47,7 @@ def lesson_page(lesson):
 <title>{esc(title)}</title><meta name="description" content="{esc(lesson['guide'][:170], quote=True)}">
 <link rel="canonical" href="{canonical}"><link rel="stylesheet" href="../styles.css">
 <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False).replace('<', chr(92)+'u003c')}</script>
-</head><body><a class="skip" href="#main">Skip to seminar</a>
+<link rel="stylesheet" href="../../print/identity.css"><link rel="stylesheet" href="../../print/discover.css"><link rel="stylesheet" href="../print-edition.css"></head><body><a class="skip" href="#main">Skip to seminar</a>
 <header><a class="brand" href="../index.html">IBOL <span>OPEN LEARNING</span></a><nav aria-label="Seminar navigation"><a href="../index.html#teach">All seminars</a><a href="{PUBLISHER}">Read the book</a></nav></header>
 <main id="main"><section><p class="eyebrow">CHAPTER {number} · 90-MINUTE SEMINAR</p><h1>{esc(lesson['title'])}</h1>
 <p>Companion to Albert Tan Sin Hon, <em>Insurance-Backed Offshore Liquidity</em> (University of Groningen Press, 2026).</p>
@@ -54,7 +56,7 @@ def lesson_page(lesson):
 <h2>Learning goals</h2><ul>{goals}</ul><h2>90-minute seminar</h2><ol>{plan}</ol></section>{sections}
 <section><h2>Source and reuse</h2><p>Book DOI: <a href="https://doi.org/{DOI}">{DOI}</a>. Book licence: CC BY-NC-ND 4.0. Original companion teaching material: CC BY 4.0.</p>
 <p>This fictional exercise is an AI-assisted teaching supplement commissioned by the author, separately prepared and not publisher-reviewed. Check current primary sources before applying law to a real matter.</p>
-<p><a href="{number:02d}.md">Markdown version</a> · <a href="../RIGHTS.md">Rights and attribution</a> · <a href="../VERIFICATION.md">Verification</a></p></section></main>
+<p><a href="{number:02d}.md">Markdown version</a> · <a href="../RIGHTS.md">Rights and attribution</a> · <a href="../VERIFICATION.md">Verification</a></p></section><nav class="ats-discover" aria-label="Explore more"><strong>After the seminar</strong>{next_reading}<a href="../activities/study-lab.html">Review the evidence</a><a href="https://alberttansinhon.com/legal-reasoning/">Test a legal argument</a><details class="ats-index"><summary>More from Albert</summary><div><a href="https://alberttansinhon.com/listen-and-learn/#music">Bert Chan’s music</a><a href="https://alberttansinhon.com/math-arcade/">Math Arcade</a><a href="https://alberttansinhon.com/writings/#book">Books</a><a href="https://thehumanquestionjournal.com/issues/2026-number-1/">THQ Journal</a><a href="https://github.com/Albertito-AI">GitHub projects</a><a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3025132">SSRN papers</a><a href="https://alberttansinhon.com/explore/">Explore all work</a></div></details></nav></main>
 <footer><a href="../index.html">Return to the open learning companion</a><p class="author-contact">Research and teaching enquiries: <a href="mailto:info@alberttansinhon.com">info@alberttansinhon.com</a> · <a href="https://alberttansinhon.com/">Albert Tan’s website</a></p></footer></body></html>'''
 
 def main():
@@ -169,7 +171,20 @@ Published 6 November 2026 by University of Groningen Press. DOI: {DOI}. The book
     with zipfile.ZipFile(SITE/'downloads/IBOL_Classroom_Kit.zip','w',zipfile.ZIP_DEFLATED) as z:
         for p in sorted(paths):
             info=zipfile.ZipInfo('IBOL_Classroom_Kit/'+str(p.relative_to(SITE)),(2026,11,7,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED
-            z.writestr(info,p.read_bytes())
+            payload = p.read_bytes()
+            if p.suffix == '.html':
+                # Keep the kit self-contained when the companion leaves the site tree.
+                prefix = '../' * (len(p.relative_to(SITE).parts) - 1)
+                payload = payload.replace(f'href="{prefix}../print/'.encode(),
+                                          f'href="{prefix}print/'.encode())
+            z.writestr(info,payload)
+        # Include only the shared screen resources used by this edition.
+        for name in ('identity.css', 'discover.css', 'paper.svg', 'spark.svg',
+                     'anton-latin.woff2', 'fraunces-italic-latin.woff2',
+                     'Anton-OFL.txt', 'Fraunces-OFL.txt'):
+            info = zipfile.ZipInfo('IBOL_Classroom_Kit/print/' + name, (2026,11,7,0,0,0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            z.writestr(info, (SITE.parent / 'print' / name).read_bytes())
         for p in sorted((ROOT/'scripts/ibol').iterdir()):
             if not p.is_file() or p.name not in {'catalog.py', 'cli.py', 'fetch_book.py', 'mcp_server.py', 'requirements.txt'}:
                 continue
