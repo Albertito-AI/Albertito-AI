@@ -11,6 +11,7 @@ My article [*Converging Standards, Divergent Accountability*](https://doi.org/10
 | Research question | Evidence to examine |
 | --- | --- |
 | A factory stops production. Can the board wait until it knows the loss? | [Compare the disclosure rules](https://alberttansinhon.com/asean-esg-law/digest/) in a fictional board exercise. |
+| Can a manager earn more by choosing the proposal with higher emissions? | [Play Boardroom Bonus](https://albertito-ai.github.io/Albertito-AI/math-arcade/boardroom/) and [check the calculation](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/docs/BOARDROOM_WHITE_PAPER.md). |
 | What did a judge actually decide? | [Read the ASEAN case law guide](https://alberttansinhon.com/asean-esg-law/cases/) alongside nine court texts. |
 | Who prompted a company to correct its report? | [Trace the dated records in the Enforcement Observatory](https://alberttansinhon.com/asean-esg-law/enforcement/). A correction alone does not establish a breach. |
 
@@ -36,12 +37,15 @@ My essay [*In Whose Keeping?*](https://doi.org/10.5281/zenodo.25156627) returns 
 | Can five tiles rescue 24 rows of a matrix? | [Play Rank Rescue](https://albertito-ai.github.io/Albertito-AI/math-arcade/rank/), [solve The Nine Badges](https://albertito-ai.github.io/Albertito-AI/math-arcade/olympiad/rank/) or [check the evidence in Tan Rank Lab](https://albertito-ai.github.io/Albertito-AI/tan-rank-lab/). Earlier references and counterexamples are welcome. |
 | Who arranges care when a live-in carer cannot travel? | Read [*When the carer cannot come*](https://opo.iisj.net/index.php/osls/article/view/2833) or browse [selected scholarship](#selected-scholarship). |
 | Which documents support a lender’s claim? | Read [*Insurance-Backed Offshore Liquidity*](https://books.ugp.rug.nl/ugp/catalog/book/300) and [try the three-record case](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#policy-numbers). |
+| The clock reads 42.09 seconds. Who can certify a national record? | [Make the call in a fictional race](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#record-book), then [read about regulatory authority in sport](https://alberttansinhon.com/writings/constraint-without-succession/). |
 | How can I check a citation? | Try the [Atlas Footnote Organiser](https://albertito-ai.github.io/atlas-footnote-organiser/) for formatting and the [RegNav Evidence Ledger](https://github.com/Albertito-AI/policykit) to trace a claim to its source. |
 | Can I reuse a project or connect an agent? | Explore the [Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/), [check attribution and reuse terms](docs/AGENT_START_HERE.md#attribute-the-work-used) or [start with the agent guide](docs/AGENT_START_HERE.md). |
 
 For a [research brief or workshop](#work-with-me), [email me](mailto:info@alberttansinhon.com) with your question, audience and timing. Please leave out confidential material.
 
 Atlas has two faculties. In [Atlas Law Faculty](https://alberttansinhon.com/atlas-law-faculty/), I am developing a curriculum in which students argue a legal position and revisit it when the governing rule or evidence changes. [Atlas Agent School](https://alberttansinhon.com/atlas-agent-school/) studies how software agents reason about evidence. Its [public curriculum](https://github.com/Albertito-AI/atlas-agent-school-public) includes eight lessons on logic and evidence.
+
+Two working papers follow a climate claim from filing to enforcement. [What does a reporting platform actually check?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7678640) And when a public building gets too hot, [what can a Singapore buyer enforce under the construction contract?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771659)
 
 **[What does the record prove?](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/)** In this fictional case, a ferry operator reports a 10% fall in emissions. Two ships left the fleet. Would you sign its statement? [Examine the figures](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#ferry-emissions).
 
@@ -362,14 +366,19 @@ and current maintainer-review status so the work can be inspected directly.
 
 One of my papers begins with a different problem. An older person depends on a live-in carer who cannot travel. Who has to find help for tomorrow morning? I followed that question through the law in Singapore and Austria. I also coach rugby and practise Brazilian jiu-jitsu.
 
-[SSRN papers](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3025132) · [Zenodo records](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0001-8996-7933%22&l=list&p=1&s=20&sort=bestmatch) · [Zenodo subject collections](https://albertito-ai.github.io/Albertito-AI/lab/#zenodo-collections)
+[Google Scholar](https://scholar.google.com/citations?user=PYhexccAAAAJ) · [SSRN papers](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3025132) · [Zenodo records](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0001-8996-7933%22&l=list&p=1&s=20&sort=bestmatch) · [Zenodo subject collections](https://albertito-ai.github.io/Albertito-AI/lab/#zenodo-collections)
 
+- **Recognising Animal Sentience in Singapore Law: Dogs as a Defensible Paradigm for Part 4 Welfare Reform.**
+  *Annual Review of Law and Policy in Health and Social Work* (2026), 207–220.
+  [Read the abstract and cite the article](https://alberttansinhon.com/writings/animal-sentience/)
+  · [Journal article](https://doi.org/10.55574/rirh9208)
 - **Converging Standards, Divergent Accountability: Sustainability Reporting in
   Singapore and Thailand.** *European Journal of Comparative Law and Governance*
   (2026, advance online publication).
   [Institutional record and access](https://research.rug.nl/en/publications/converging-standards-divergent-accountability-sustainability-repo/)
   · [DOI](https://doi.org/10.1163/22134514-bja10122)
   · [Companion dataset and primary sources on targets and stakeholders, 2023 and 2025](https://github.com/Albertito-AI/sg-th-disclosure-data)
+  · [Trace eight observations to the relevant clauses in version 0.1.0](https://github.com/Albertito-AI/sg-th-disclosure-data/releases/tag/v0.1.0)
 - **When Does a Sustainability Report Count as Securities Disclosure in China?
   Channel Integration and Remedial Consequences.** *The Tsinghua China Law Review*
   18(2) (2026), 3–48.
