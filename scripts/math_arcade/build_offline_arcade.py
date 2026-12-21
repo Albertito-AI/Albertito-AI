@@ -95,6 +95,14 @@ def change_once(text, old, new):
 
 def build(src, repo, output):
     text = src.get('index.html').decode()
+    # The public site and GitHub mirror use different paths for online-only
+    # navigation and styling. Keep the standalone edition on its self-contained game theme.
+    text = re.sub(r'<link rel="stylesheet" (?:media="screen" )?href="(?:'
+                  r'(?:/assets/|\.\./)print/(?:identity|discover)\.css|'
+                  r'/assets/rank-invitation\.css|(?:/math-arcade/)?print-edition\.css'
+                  r')(?:\?[^"]*)?">\n?', '', text)
+    text = re.sub(r'<nav class="ats-discover"[^>]*>.*?</nav>', '', text, flags=re.S)
+    text = re.sub(r'<aside class="at-rank\b[^"]*"[^>]*>.*?</aside>', '', text, flags=re.S)
     modules = {}
     computing = set()
     def module(name):
@@ -129,6 +137,8 @@ def build(src, repo, output):
         css = re.sub(r"""url\((['"]?)([^()'"]+)\1\)""", asset, css)
         return '<style>\n' + css + '\n</style>'
     text = re.sub(r'<link rel="stylesheet" href="([^"]+)">', style, text)
+    if re.search(r'<link\b[^>]*\brel="stylesheet"', text):
+        raise ValueError('A stylesheet was not embedded in the offline edition')
     text = re.sub(r'<link rel="(?:canonical|alternate|icon)"[^>]+>', '', text)
     text = re.sub(r'<meta (?:property="og:[^"]+"|name="twitter:[^"]+")[^>]*>', '', text)
     text = re.sub(r'<script type="application/ld\+json">.*?</script>', '', text, flags=re.S)
@@ -144,6 +154,9 @@ def build(src, repo, output):
         text = change_once(text, 'href="teaching/">Teaching guide</a>',
                            'href="' + GUIDE + '">Teaching guide (PDF)</a>')
     text = text.replace('href="/"', 'href="https://alberttansinhon.com/"')
+    # On the mirror, keep the links out to the lab and library working under file://.
+    text = text.replace('href="../', 'href="https://albertito-ai.github.io/Albertito-AI/')
+    text = re.sub(r'<a href="offline/Maths_Arcade_Offline\.zip" download>.*?</a>\s*', '', text, flags=re.S)
     text = change_once(text, '>Copy puzzle link</button>', '>Copy online puzzle link</button>')
     text = change_once(text, '<title>Maths Arcade |', '<title>Offline Maths Arcade |')
     links = '<a href="'+GUIDE+'">Teaching guide (PDF)</a> · <a href="'+SHEETS+'">Player sheets (PDF)</a>'

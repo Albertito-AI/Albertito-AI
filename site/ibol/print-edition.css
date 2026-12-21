@@ -1,0 +1,141 @@
+/* The web companion and portable kit share a screen design. Print editions,
+   presentation controls and publisher figures retain their original layouts. */
+@media screen {
+  :root {
+    --ink: var(--print-black);
+    --muted: #40393d;
+    --paper: var(--print-paper);
+    --green: var(--print-violet);
+    --accent: var(--print-violet);
+    --brick: var(--print-violet);
+    --line: var(--ink);
+    --pale: #f0e9ff;
+    --white: #fffefa;
+    background: var(--paper) var(--print-grain);
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  body { background: var(--paper) var(--print-grain); color: var(--ink); font-family: Arial,Helvetica,sans-serif; }
+  a { color: var(--accent); text-underline-offset: .2em; text-decoration-thickness: .1em; overflow-wrap: anywhere; }
+  a:hover { text-decoration-color: var(--print-orange); }
+  :is(a,button,summary,input,select):focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+  .skip { background: var(--print-lime); color: var(--ink); z-index: 20; }
+  body > header {
+    padding-block: .75rem;
+    flex-wrap: wrap;
+    gap: .3rem 1.6rem;
+    border-bottom: 2px solid var(--ink);
+    background: var(--paper) var(--print-grain);
+  }
+  body > header nav { flex-wrap: wrap; gap: .15rem 1.25rem; }
+  body > header a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font: 700 1rem/1.25 Arial, sans-serif;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  body > header > a:first-child {
+    font: 400 clamp(1.4rem,2.2vw,1.85rem)/1.15 var(--print-title);
+    letter-spacing: .008em;
+  }
+  body > header > a:first-child::before {
+    content: "";
+    width: 1.42em;
+    height: 1.42em;
+    margin-right: .6rem;
+    flex: none;
+    background: var(--print-spark) center / contain no-repeat;
+  }
+  body > header .brand span { font: 700 .87rem/1.3 "Courier New",monospace; letter-spacing: .07em; }
+  body > header a:is(:focus-visible,:hover) {
+    color: var(--accent);
+    text-decoration: underline solid .18em var(--print-orange);
+    text-underline-offset: .28em;
+  }
+  main :is(h1,h2), .hero h1 {
+    font-family: var(--print-title);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: .005em;
+    text-transform: uppercase;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+  main:not(.slides) .eyebrow, .hero .eyebrow, .card .label {
+    font: 700 .875rem/1.45 "Courier New",monospace;
+    color: var(--accent);
+    letter-spacing: .045em;
+  }
+  .hero { padding-block: clamp(1.8rem,4.2vw,4.3rem); grid-template-columns: minmax(0,1.4fr) minmax(0,1fr); }
+  .hero h1 { font-size: clamp(2rem,5.4vw,4.5rem); letter-spacing: -.008em; }
+  .hero .subtitle { font: 700 1.36rem/1.3 Arial,sans-serif; letter-spacing: -.025em; }
+  .hero .book-panel { background: var(--ink); color: var(--paper); box-shadow: 7px 7px var(--print-orange); }
+  .hero .book-panel .eyebrow, .book-panel a { color: var(--print-lime); }
+  .book-panel .big-question {
+    font: italic 800 clamp(2rem,3.1vw,3rem)/1.1 var(--print-slant);
+    letter-spacing: -.023em;
+    overflow-wrap: anywhere;
+  }
+  .book-panel .rule-line { background: var(--print-orange); height: 4px; width: 5rem; transform: rotate(-3deg); }
+  .book-panel .panel-number { color: var(--accent); opacity: .52; }
+  .book-panel a { font-size: .9rem; }
+  .book-panel a:focus-visible, .slides .cover a:focus-visible { outline-color: var(--paper); }
+  .numbers strong, .slides .step { font-family: var(--print-slant); font-weight: 800; font-style: italic; color: var(--accent); }
+  .card, .workbench, .citation-box, .lab, .file, main[aria-labelledby="book-title"] {
+    border: 2px solid var(--ink); border-radius: 0; box-shadow: 4px 4px var(--ink);
+  }
+  .card .label { display: inline-block; padding: .24rem .52rem; background: var(--print-lime); color: var(--ink); }
+  .card h3, summary, #quiz-card h3, #case-card h3 {
+    font-family: Arial,Helvetica,sans-serif;
+    font-weight: 750; line-height: 1.2; letter-spacing: -.023em;
+  }
+  .card p, .callout p, .lesson-body p, .workbench .feedback { font-size: 1rem; }
+  .card a, .section-heading > a, .file-links a, footer a, footer p, .small { font-size: .92rem; }
+  :is(.button,.plain,.controls button,.lab button), .links a, .slides .cover .button, .controls #next {
+    border: 2px solid var(--ink);
+    border-radius: 0;
+    box-shadow: 3px 3px var(--ink);
+    font-weight: 700;
+    font-size: .96rem;
+    background: var(--print-lime);
+    color: var(--ink);
+  }
+  .button.secondary, .links a.secondary, button.secondary, .plain, .controls button {
+    background: var(--paper); color: var(--ink);
+  }
+  .button:hover, .links a:hover, .controls button:enabled:hover, .controls #next:hover,
+  .plain:hover, .lab button:enabled:hover, .slides .cover .button:hover {
+    color: white; background: var(--accent); text-decoration: none;
+  }
+  .callout { border: 2px solid; background: var(--print-lime); }
+  .callout .button { background: var(--ink); color: var(--paper); white-space: normal; }
+  .callout .button:hover { background: var(--accent); }
+  input, select, .choice { border-radius: 0; border-color: var(--ink); }
+  .choice.correct { background: var(--print-lime); border-color: var(--ink); }
+  .choice.incorrect { background: #ffdfd4; border-color: var(--ink); }
+  main:not(.slides) details[open]:not(.ats-index) > summary { color: var(--accent); }
+  main:not(.slides) section:target { box-shadow: inset 0 4px var(--print-orange); }
+  .slide.cover { background: var(--ink); color: var(--paper); }
+  .slides .cover :is(.eyebrow,.deck-title,a) { color: var(--print-lime); }
+  .slides .cover .bigmark { color: var(--accent); opacity: .48; }
+  .slides .notes { border-left-color: var(--print-orange); }
+  .slides .cover .button.secondary { background: var(--paper); color: var(--ink); }
+  html body :is(.slides,main[aria-labelledby="book-title"]) nav.ats-discover {
+    font-size: .91rem; margin: 1rem 0; padding: .5rem .7rem; gap: .16rem .8rem;
+  }
+  html body :is(.slides,main[aria-labelledby="book-title"]) nav.ats-discover > strong { font-size: 1.13rem; }
+  html body :is(.slides,main[aria-labelledby="book-title"]) nav.ats-discover > a[href] { min-height: 38px; }
+}
+@media screen and (max-width: 47.5rem) {
+  .hero { grid-template-columns: minmax(0,1fr); }
+  .hero h1 { font-size: clamp(1.83rem,9.4vw,3.9rem); }
+  body > header nav { gap: 0 .75rem; }
+  body > header a { font-size: .91rem; }
+  .hero .actions .button { max-width: 100%; }
+}
+@media screen and (min-width: 58rem) and (min-height: 37rem) {
+  body:not(:has(.slides)) > header { position: sticky; top: 0; z-index: 4; }
+  html:not(:has(.slides)) { scroll-padding-top: 6rem; }
+}

@@ -1,0 +1,76 @@
+/* Screen print edition. Keep the evidence, references and print handouts intact. */
+@media screen {
+  :root {
+    --paper: var(--print-paper);
+    --ink: var(--print-black);
+    --sheet: #fffdf5;
+    --muted: #40393d;
+    --line: #99928d;
+    --deep: var(--print-violet);
+    --accent: var(--print-black);
+    --sans: Arial, Helvetica, sans-serif;
+    scroll-padding-top: 1rem;
+  }
+  body { background-image: var(--print-grain); }
+  a { text-decoration-thickness: .09em; }
+  a:hover { text-decoration-color: var(--print-orange); }
+  .mast { border-bottom: 2px solid var(--ink); padding-block: .82rem; flex-wrap: wrap; gap: .2rem 1.25rem; }
+  .mast a { color: var(--ink); font-size: .97rem; min-height: 44px; display: inline-flex; align-items: center; }
+  .mast .byline {
+    gap: .55rem; font: 400 clamp(1.45rem,2.2vw,1.8rem)/1.14 var(--print-title);
+    text-transform: uppercase; letter-spacing: .008em;
+  }
+  .mast a:hover { color: var(--print-violet); }
+  .sig { display: none; }
+  .byline::before {
+    content: ""; flex: none; width: 1.42em; height: 1.42em;
+    background: var(--print-spark) center / contain no-repeat;
+  }
+  .hero { border-bottom: 2px solid var(--ink); align-items: center; }
+  h1,h2 {
+    font: 400 clamp(2rem,3.4vw,3.15rem)/1.09 var(--print-title);
+    letter-spacing: .003em; overflow-wrap: anywhere;
+  }
+  h1 {
+    font-size: clamp(3.15rem,7.7vw,6.4rem);
+    line-height: 1.03; letter-spacing: -.01em; text-transform: uppercase;
+  }
+  h1 em {
+    width: fit-content; margin-bottom: .12em;
+    font: italic 840 .62em/1.14 var(--print-slant);
+    color: var(--print-violet); text-transform: none; letter-spacing: -.032em;
+    transform: rotate(-2deg);
+  }
+  .intro strong { font: 750 clamp(1.25rem,1.9vw,1.62rem)/1.16 var(--sans); letter-spacing: -.03em; color: var(--ink); }
+  .intro p + p { margin-top: 1rem; }
+  .host-links a,footer a { min-height: 44px; display: inline-flex; align-items: center; font-size: .96rem; font-weight: 700; }
+  .side-title,.label { font: bold .89rem/1.42 "Courier New",monospace; letter-spacing: .045em; color: var(--print-violet); }
+  .case-links { border-color: var(--ink); }
+  .case-links a:hover { background: #eee6ff; }
+  .case-links a[aria-current="page"] { background: var(--print-lime); border-color: var(--ink); }
+  .nav-title { font: 750 1.1rem/1.15 var(--sans); letter-spacing: -.02em; color: var(--ink); }
+  .nav-topic { font-size: .84rem; }
+  article { border: 2px solid var(--ink); box-shadow: 5px 5px var(--ink); margin-right: 5px; }
+  article h3,article summary { font: 750 1.26rem/1.22 var(--sans); letter-spacing: -.025em; }
+  article summary { color: var(--print-violet); }
+  .exhibit { background: #f6efdc; border-left: 4px solid var(--print-orange); }
+  .exhibit dt { font-size: .92rem; }
+  button {
+    border: 2px solid var(--ink); border-radius: 0;
+    box-shadow: 3px 3px var(--ink); background: var(--print-lime); color: var(--ink);
+    font-size: .93rem; min-height: 44px; font-weight: 700;
+  }
+  button:hover { color: white; background: var(--print-violet); }
+  .tools { gap: .95rem 1.18rem; }
+  .permalink,.status { font-size: .93rem; }
+  footer { gap: .3rem 1.35rem; border-color: var(--ink); }
+}
+@media screen and (min-width: 55rem) and (min-height: 40rem) {
+  .layout nav { position: sticky; top: 1.75rem; }
+}
+@media screen and (max-width: 48rem) {
+  h1 { font-size: clamp(2.85rem,12vw,5.25rem); }
+  .hero { gap: 1.45rem; padding-block: 1.75rem; }
+  .case-links .nav-title { font-size: 1rem; }
+  .host-links { gap: .15rem 1rem; }
+}

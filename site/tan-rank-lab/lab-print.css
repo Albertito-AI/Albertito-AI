@@ -1,0 +1,119 @@
+/* Screen typography and navigation only. Data colours, plots, mathematical
+   notation, the paper's serif body and the manual's print layout stay local. */
+@media screen {
+  body {
+    color: var(--print-black);
+    background: var(--print-paper) var(--print-grain);
+  }
+  ::selection { color: var(--print-black); background: var(--print-lime); }
+  body > header, main > header, body > .actions {
+    border-bottom: 2px solid var(--print-black);
+    background: var(--print-paper) var(--print-grain);
+    padding-block: .85rem;
+  }
+  body > header .brand, main > header b, body > .actions a:first-child {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    font: 400 clamp(1.32rem,2.25vw,1.8rem)/1.15 var(--print-title);
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--print-black);
+    letter-spacing: .008em;
+    overflow-wrap: anywhere;
+  }
+  header .brand svg, main > header b svg { display: none; }
+  :is(header .brand, main > header b, body > .actions a:first-child)::before {
+    content: "";
+    width: 1.4em;
+    height: 1.4em;
+    flex: none;
+    background: var(--print-spark) center / contain no-repeat;
+  }
+  main > header span, main .eyebrow {
+    font: 700 .875rem/1.4 "Courier New", monospace;
+    color: var(--print-violet);
+    text-transform: uppercase;
+    letter-spacing: .04em;
+  }
+  main h1, main h2 {
+    font-family: var(--print-title);
+    font-weight: 400;
+    letter-spacing: .004em;
+    line-height: 1.12;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+  main h1 { text-transform: uppercase; line-height: 1.07; }
+  main h1 em, main h2 em {
+    font: italic 830 .91em/1.03 var(--print-slant);
+    font-variation-settings: "opsz" 96;
+    letter-spacing: -.033em;
+    text-transform: none;
+    color: var(--print-violet);
+  }
+  main :is(h1,h2):target { text-decoration: underline var(--print-orange) .08em; text-underline-offset: .14em; }
+  body a:where(:not(.button,.primary,.brand,.ats-discover a)), body .running a { color: var(--print-violet); }
+  body a:not(.button,.primary,.ats-discover a):hover { color: var(--print-black); text-decoration: underline var(--print-orange) .16em; }
+  body a:focus-visible { outline: 3px solid var(--print-violet); outline-offset: 3px; }
+  body :is(header nav,main > nav:not(.ats-discover),footer nav) a[href] {
+    display: inline-flex;
+    align-items: center;
+    color: var(--print-black);
+    font: 700 .96rem/1.25 Arial, sans-serif;
+    letter-spacing: -.018em;
+    min-height: 44px;
+    text-decoration: none;
+  }
+  body :is(header nav,main > nav:not(.ats-discover),footer nav) a:is(:hover,:focus-visible,[aria-current=page]),
+  body > .actions a:first-child:hover, body > header a.brand:hover {
+    color: var(--print-violet);
+    text-decoration: underline var(--print-orange) .18em;
+    text-underline-offset: .29em;
+  }
+  main :is(.actions .button,.action a.primary), main > nav:not(.ats-discover) button[aria-pressed="true"] {
+    background: var(--print-lime);
+    color: var(--print-black);
+    border: 2px solid var(--print-black);
+    border-radius: 0;
+    box-shadow: 3px 3px var(--print-black);
+    font-weight: 700;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+  }
+  main :is(.actions .button,.action a.primary):hover, main > nav:not(.ats-discover) button:hover {
+    background: var(--print-violet); color: white;
+  }
+  main > nav:not(.ats-discover) button[aria-pressed="false"] { border: 2px solid var(--print-black); border-radius: 0; }
+  main > nav:not(.ats-discover) button:focus-visible { outline-color: var(--print-violet); }
+  #math .panel { background: var(--print-black); }
+  #math .challenge { border-top: 3px solid var(--print-violet); background: #efe4ff; }
+  main > .sheet.cover { background: var(--print-paper); border-top-color: var(--print-orange); }
+  body > .actions { margin-top: 0; box-shadow: none; }
+  body > .actions a:first-child { font-size: 1.25rem; }
+  body:has(> .actions) :target { scroll-margin-top: 8rem; }
+  main > .sheet .running { border-color: var(--print-violet); }
+  html body:has(> .actions) > nav.ats-discover { max-width: 53rem; padding-inline: clamp(1rem, 3.2vw, 2rem); margin-inline: auto; }
+  nav.ats-discover a { margin-left: 0; grid-template-columns: none; border-bottom: 0; }
+  body > footer, main > footer { border-top: 2px solid var(--print-black); }
+}
+@media screen and (min-width: 53rem) and (min-height: 32rem) {
+  body > header { position: sticky; top: 0; z-index: 4; }
+  html:has(body > header) { scroll-padding-top: 6.5rem; }
+}
+@media screen and (max-width: 49rem) {
+  body > header nav, main > nav:not(.ats-discover), footer nav { gap: .25rem 1rem; }
+  body > header nav { margin-top: .42rem; }
+  main h1 { font-size: clamp(2.15rem,9.6vw,4.35rem); }
+  main h2 { font-size: clamp(1.58rem,6.3vw,2.2rem); }
+  main > nav:not(.ats-discover) button { flex: 1 1 9.25rem; }
+  main > nav:not(.ats-discover) a { margin-left: 0; }
+  body > .actions { position: static; gap: .32rem 1rem; }
+  body > .actions a { padding-block: .42rem; }
+  body:has(> .actions) :target { scroll-margin-top: 1rem; }
+}
+@media screen and (max-height: 31rem) {
+  body > .actions { position: static; }
+  body:has(> .actions) :target { scroll-margin-top: 1rem; }
+}

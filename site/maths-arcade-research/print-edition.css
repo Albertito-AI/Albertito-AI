@@ -1,0 +1,65 @@
+/* The same edition as the games, with a light, quieter reading surface. */
+@media screen {
+  :root {
+    --ink: var(--print-black);
+    --link: var(--print-violet);
+    --muted: #4b414c;
+    --line: #9c9492;
+  }
+  body { background: var(--print-paper) var(--print-grain); }
+  header {
+    background: transparent;
+    color: var(--print-black);
+    padding: 0 0 1.25rem;
+    border-bottom: 3px solid var(--print-black);
+  }
+  header nav { padding-block: .65rem; border-bottom: 2px solid var(--print-black); gap: .2rem 1.25rem; }
+  header nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font: 700 .95rem/1.3 Arial, sans-serif;
+    color: var(--print-black);
+    text-decoration: none;
+  }
+  header nav a:first-child {
+    font: 400 clamp(1.25rem,2.15vw,1.6rem)/1.15 var(--print-title);
+    text-transform: uppercase;
+    gap: .5rem;
+  }
+  header nav a:first-child::before {
+    content: "";
+    flex: none;
+    width: 1.35em;
+    height: 1.35em;
+    background: var(--print-spark) center / contain no-repeat;
+  }
+  header .byline {
+    color: var(--print-violet);
+    font: 700 .92rem/1.45 ui-monospace,monospace;
+    text-transform: uppercase;
+    margin-top: 2.25rem;
+  }
+  header p a { color: var(--print-violet); font-weight: 700; }
+  header h1 {
+    font: 400 clamp(2.65rem,7.8vw,6.5rem)/1.05 var(--print-title);
+    letter-spacing: -.005em;
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+    max-width: 15ch;
+  }
+  main h2 {
+    font: italic 800 clamp(1.85rem,4vw,2.75rem)/1.1 var(--print-slant);
+    letter-spacing: -.03em;
+  }
+  main section:target h2 { color: var(--print-violet); }
+  main section { scroll-margin-top: 1.8rem; }
+  main .worked { border-left: 5px solid var(--print-orange); background: #f1eafa; }
+  thead { background: var(--print-lime); }
+  :is(main,header,aside,footer) a:is(:hover,:focus-visible) {
+    color: var(--print-black); text-decoration: underline solid .16em var(--print-orange); text-underline-offset: .24em;
+  }
+  :focus-visible { outline-color: var(--print-violet); }
+  footer { border-top: 2px solid var(--print-black); }
+}
+@media print { .ats-discover { display: none; } }
