@@ -401,6 +401,10 @@ The software listed here carries no implied university or journal endorsement.
 
 ### Papers citing this research
 
+[Follow the citations and mentions](https://alberttansinhon.com/citations/) by author, title or subject. Each entry links back to the original source. The [open reference file](https://alberttansinhon.com/citations/references.json) records who wrote the citing publication, which work it refers to and where to look.
+
+For a classroom example, compare [the Nepal banking preprint](https://alberttansinhon.com/writings/preprints/pze6u/) with [Áron Badinszky’s use of page 9 in ELTE Law Journal, p. 126, note 94](https://real-j.mtak.hu/28964/1/ELJ_2025_1.pdf#page=127). Which part of the original claim survives the move from banking to AI?
+
 Download a reference for [*Metaverse Realities*](https://alberttansinhon.com/writings/working-papers/4393422/) or [the Nepal fintech sandbox paper](https://alberttansinhon.com/writings/working-papers/4398919/). Each page gives the original SSRN record and shows where later authors cited it.
 
 - My paper [*Metaverse Realities*](https://doi.org/10.2139/ssrn.4393422) appears in two discussions of how virtual worlds are governed. [Frosio and Obafemi, footnote 62](https://pure.qub.ac.uk/en/publications/regulating-data-access-in-the-metaverse/), compare approaches to cross-border data flows. [Mauro and Lemma, note 56](https://openreviewmbf.org/2023/05/02/metaverse-economic-entropy-and-market-regulation-processes/), ask what protections people need when they transact in virtual markets.
