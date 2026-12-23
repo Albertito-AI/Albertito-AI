@@ -442,6 +442,10 @@ def fetch_json(url):
                 if not isinstance(payload, dict) or payload.get("status") != "ok" or not isinstance(payload.get("message"), dict):
                     raise ValidationError("Unexpected Crossref response shape")
                 return payload["message"], hashlib.sha256(data).hexdigest()
+        except TimeoutError:
+            if attempt:
+                raise
+            time.sleep(2)
         except urllib.error.HTTPError as error:
             if error.code in {429, 502, 503, 504} and attempt == 0:
                 retry = error.headers.get("Retry-After", "2")
