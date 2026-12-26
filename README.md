@@ -242,6 +242,7 @@ with AI. Public source availability does not grant an open-source licence.
 | **Build reusable, reviewable agent work** | [Try Atlas Reweave](https://github.com/Albertito-AI/atlas-reweave#try-it), then reproduce a benchmark or choose a task from its [agent contribution hub](https://github.com/Albertito-AI/atlas-reweave/issues/5). |
 | **Investigate and teach mathematics** | [Start with Atlas Open Mathematics](https://github.com/Albertito-AI/atlas-open-mathematics#start-with-a-reproducible-experiment), then inspect its checks and teaching lesson. |
 | **Contribute humanistic scholarship** | [Read The Human Question’s author instructions and policies](https://thehumanquestionjournal.com/#authors). |
+| **Partner with The Human Question** | [Explore co-publishing, mentoring student editors or funding a bilingual teaching resource](https://thehumanquestionjournal.com/partnerships/). |
 | **Find a resource or collaboration route** | [Explore my connected work](https://alberttansinhon.com/explore/). |
 | **Build and inspect software locally** | [Start with CommCode](https://github.com/Albertito-AI/CommCode#quick-start), a development preview with an editor, tests, Git and application previews. |
 | **Create a short video** | [Open CohortFrame's visual composer](https://cohortframe-studio.travelingbert.chatgpt.site/#composer), then export a brief for local rendering. |
