@@ -88,6 +88,8 @@ limitations, contribution routes and reuse terms.
 
 ## Investigate mathematics and make it teachable
 
+**Can two expanding universes agree on five distances while only one accelerates today?** [Try the Five Spheres experiment](https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/dark-sector/), add a sixth observation and [check the working paper, version 5.1](https://doi.org/10.5281/zenodo.25700755). [Proofs and code](https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross/v5).
+
 **Can your pair score four points in 15 minutes?** [Play the mind sports relay](https://albertito-ai.github.io/Albertito-AI/math-arcade/club-relay/) or try the [21-term research challenge](https://alberttansinhon.com/tan-rank-lab/#challenge). [Tan Rank Lab](https://alberttansinhon.com/tan-rank-lab/) · [Field manual](https://alberttansinhon.com/tan-rank-lab/manual/)
 
 **[Atlas Open Mathematics](https://github.com/Albertito-AI/atlas-open-mathematics)**

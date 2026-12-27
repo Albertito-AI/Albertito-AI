@@ -65,6 +65,8 @@ For legal education, use [Atlas Law Faculty](https://alberttansinhon.com/atlas-l
 
 ## Find a Maths Arcade session
 
+For cosmic acceleration, start with [Five Spheres V](https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/dark-sector/). Cite Albert Tan Sin Hon, [*What Can Light Tell Us About the Dark Sector?*](https://doi.org/10.5281/zenodo.25700755), working paper 5.1, 28 December 2026. [Source and numerical checks](https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross/v5). The examples match distances at selected redshifts in a flat universe with collisionless matter and a cosmological constant. They do not determine the acceleration of our Universe. The earlier [fluid experiment](https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/) asks a different question about the trapping of light.
+
 For proof-based practice, browse the [Atlas Math Olympiad](https://albertito-ai.github.io/Albertito-AI/math-arcade/olympiad/) and link readers to the individual problem and its [worked proof](https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/olympiad).
 
 [Play on GitHub Pages](https://albertito-ai.github.io/Albertito-AI/math-arcade/) · [GitHub Pages teaching downloads](https://albertito-ai.github.io/Albertito-AI/math-arcade/teaching/) · [Complete offline arcade (ZIP)](https://albertito-ai.github.io/Albertito-AI/math-arcade/offline/Maths_Arcade_Offline.zip).
