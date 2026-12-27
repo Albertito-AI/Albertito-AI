@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five Spheres · The 9, 10, 9 Challenge</title>
+<meta name="author" content="Albert Tan Sin Hon">
+<meta name="description" content="Must the middle be the peak? Sketch a curve through three points, try four Olympiad-style problems and explore the slopes in an interactive lab. By Albert Tan Sin Hon.">
+<meta name="theme-color" content="#071725">
+<link rel="canonical" href="https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/puzzle/">
+<meta property="og:title" content="Five Spheres · The 9, 10, 9 Challenge">
+<meta property="og:description" content="Must the middle be the peak? A free Olympiad-style practice round for individuals and teams. Four problems, 90 minutes, 28 marks.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Open Mathematics">
+<meta property="og:url" content="https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/puzzle/">
+<meta property="og:image" content="https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/puzzle/challenge.png">
+<meta property="og:image:alt" content="Five Spheres. The 9, 10, 9 Challenge by Albert Tan Sin Hon.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/puzzle/challenge.png">
+<style>
+:root{color-scheme:dark;--ink:#071725;--panel:#0d2334;--line:#2e4b5c;--mint:#72edcd;--gold:#ffd18b;--mist:#b7cad2;--paper:#f0f6f7;--coral:#ff9988;--serif:Georgia,'Times New Roman',serif;--mono:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--paper);background:radial-gradient(ellipse 69% 660px at 81% 8%,#113549,transparent),var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+main,header,footer{width:min(1160px,92%);margin:auto}
+header,footer,.row,.brand,.buttons,.legend,.toolstrip{display:flex;align-items:center;gap:1rem}
+header,footer,.row{justify-content:space-between}
+header,footer{padding:17px 0;font-size:.89rem}
+header{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);font-size:.82rem;padding:21px 0;color:var(--mist)}
+.brand{gap:10px;color:var(--paper);text-decoration:none;font-weight:600}
+.brand svg{width:34px;height:34px;flex-shrink:0}
+.by{color:var(--mist);font-weight:400}
+button,a,input,summary{outline-offset:5px;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--gold)}
+button,summary{cursor:pointer}
+a,summary{color:var(--mint);text-underline-offset:4px}
+a:hover,summary:hover{color:white}
+button,.action{font:inherit;color:var(--paper);background:#102b3e;border:1px solid #456070;padding:.65rem .95rem;font-size:.91rem;font-weight:600;border-radius:.58rem;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;line-height:1.3;min-height:44px}
+button:hover,.action:hover{border-color:var(--mint);background:#194054}
+button:disabled{cursor:default;opacity:.58}
+button[aria-pressed=true],.primary{background:var(--mint);border-color:var(--mint);color:var(--ink)}
+.primary:hover{background:#a2ffe5;color:var(--ink)}
+button:active,.action:active{transform:translateY(1px)}
+#copy{min-height:40px;font-weight:500;font-size:.85rem;background:transparent}
+#shareLink{width:100%;margin-top:12px;font:1rem/1.8 var(--mono);background:var(--panel);border:1px solid var(--line);color:var(--paper)}
+.icon{width:18px;height:18px;flex-shrink:0;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;stroke:currentColor;fill:none}
+h1,h2,h3,p,figure,ol{margin:0}
+h1,h2,h3{font:400 clamp(1.85rem,3vw,2.5rem)/1.12 var(--serif);letter-spacing:-.033em}
+h1{font-size:clamp(3.2rem,5.5vw,5rem);line-height:1;letter-spacing:-.047em;margin:17px 0 21px}
+h1 em{color:var(--gold)}
+.kicker{font-size:.74rem;font-weight:650;text-transform:uppercase;letter-spacing:.15em;color:var(--mint)}
+.hero,.round,.origins,.panel{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%}
+.hero{padding:clamp(35px,5vw,72px) 0}
+.lead,.muted,.copy{color:var(--mist)}
+.lead{font-size:1.08rem;max-width:49ch}
+.lead strong{color:var(--paper);font-weight:600}
+.buttons{flex-wrap:wrap;gap:.7rem;margin-top:25px}
+.sheet{overflow:hidden;border:1px solid #355668;border-radius:17px;background:radial-gradient(ellipse at 50% 35%,#143f53 0%,#0a2031 75%)}
+#sketch,#plot{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}
+#sketch{touch-action:pinch-zoom;cursor:crosshair}
+.gridText{font:17px var(--mono);text-anchor:middle;fill:#c7dce6}
+.toolstrip{padding:8px 16px;border-top:1px solid var(--line);font-size:.84rem;min-height:58px;gap:.6rem;color:var(--mist)}
+.toolstrip button,.bare{border:0;background:none;color:var(--mint);font-size:.84rem;padding:.45rem;min-height:40px;margin-left:auto}
+.toolstrip button:enabled:hover,.bare:hover{background:#1c4152}
+.round{border-block:1px solid var(--line);padding:34px 0;grid-template-columns: .91fr 1.09fr}
+.round h2,.origins h2,.next h2,.lab h2{margin:8px 0 12px}
+.round .muted{max-width:47ch}
+.round ol{list-style:none;padding:0}
+.round li{display:grid;grid-template-columns:1.7rem 1fr;column-gap:1rem;padding:10px 0}
+.round li+li{border-top:1px solid var(--line)}
+.num{font:1.14rem/1.45 var(--mono);color:var(--mint)}
+.round li p{font-size:.92rem;color:var(--mist);margin-top:1px}
+.solutions{color:var(--gold);display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.92rem;margin-top:19px}
+summary{font-weight:600}
+details>summary{list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary:before{content:'+';font:1.2rem/1 var(--mono);margin-right:.48rem}
+details[open]>summary:before{content:'−'}
+.lab{padding:37px 0;border-bottom:1px solid var(--line)}
+.labhead{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.tools{flex-wrap:wrap;gap:.75rem;display:flex;align-items:center}
+#hint{margin-top:15px;border-left:3px solid var(--gold);padding-left:18px;max-width:70ch;color:var(--mist)}
+.panel{grid-template-columns:1.43fr 1fr;gap:0;margin-top:25px;background:var(--panel);align-items:stretch}
+.chart{background:radial-gradient(ellipse at 50% 40%,#143e53,#091e2f 73%);padding:24px 12px 18px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.formula{color:var(--paper);font:1.34rem/1.5 var(--serif);text-align:center;padding:0 8px}
+.formula span{display:inline-block}
+.legend{justify-content:center;gap:1rem;font-size:.86rem;color:var(--mist);flex-wrap:wrap}
+.legend i{display:inline-block;width:21px;border-top:3px solid var(--mint);margin:0 7px 4px 0}
+.legend .tan{border-top:2px dashed var(--gold)}
+.controls{padding:23px 25px;border-left:1px solid var(--line)}
+.modes{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.modes button{font-size:.85rem;padding:7px 11px;min-height:40px}
+.slider{margin:16px 0;--tint:var(--gold)}
+.slider label{font-size:.93rem;font-weight:600}
+.slider label i{color:var(--tint);font:italic 1.22rem var(--serif)}
+output{color:var(--tint);font:600 1.05rem var(--mono)}
+.track{display:flex;align-items:center;gap:.5rem;margin-top:4px}
+.track button{font-size:1.15rem;padding:0;width:37px;min-height:37px;flex-shrink:0}
+input[type=range]{accent-color:var(--tint);cursor:pointer;width:100%;height:35px;margin:0;min-width:5rem}
+.verdict{border-top:1px solid var(--line);padding-top:15px;line-height:1.55;font-size:.9rem;color:var(--mist)}
+.verdict b{display:block;color:var(--mint);font-size:1.08rem;margin-bottom:3px}
+.verdict.failed b{color:var(--coral)}
+#why{margin:17px 0 0;font-size:.92rem}
+#why p{margin-top:10px;max-width:80ch;color:var(--mist)}
+.math{color:var(--gold);font:1.11em/1.4 var(--serif);white-space:nowrap}
+.origins{padding:40px 0;gap:8%;grid-template-columns:.8fr 1.2fr}
+.origins svg{width:100%;height:auto;display:block}
+.origins a{display:inline-block;margin-top:14px}
+.next{background:linear-gradient(110deg,#123947,#0a273a);border:1px solid #3a6570;border-radius:17px;margin-bottom:38px;padding:27px 31px;gap:2rem}
+.next p{max-width:67ch}
+.next .action{flex-shrink:0}
+[hidden]{display:none!important}
+@media(max-width:980px){
+.hero{grid-template-columns:1fr 1fr;gap:3%}.buttons{gap:.6rem}.buttons .action{font-size:.86rem;padding:.6rem .7rem}
+.panel{grid-template-columns:1.25fr 1fr}.controls{padding:18px 16px}.origins{gap:4%}.toolstrip{font-size:.79rem;padding:6px 10px}
+}
+@media(max-width:810px){
+main,header,footer{width:min(92%,650px)}.hero,.round,.origins,.panel{grid-template-columns:1fr;gap:23px}
+.panel{gap:0}.hero{padding:33px 0 27px}.round{padding:28px 0}.lead{max-width:100%;font-size:1.03rem}
+h1{font-size:clamp(2.7rem,8.6vw,4rem);margin:12px 0 16px}.buttons{margin-top:18px}
+.controls{border:0;border-top:1px solid var(--line);padding:19px}
+.brand span span{display:block;font-size:.78rem}.brand .dot{display:none}
+.next,footer{align-items:flex-start;flex-direction:column;gap:14px}.next{padding:22px;margin-bottom:24px}
+.origins{padding:30px 0}.origins svg{width:min(100%,420px);margin:auto}
+.lab{padding:30px 0}.labhead{gap:18px}.formula{font-size:1.16rem}.chart{padding:16px 7px}
+}
+@media(max-width:490px){
+header{padding:12px 0;gap:.5rem}.brand{font-size:.82rem;gap:7px}.brand svg{width:28px;height:28px}
+#copy{padding:.42rem .62rem;font-size:.8rem}.long{display:none}
+.kicker{font-size:.68rem;letter-spacing:.125em}.buttons .action{font-size:.83rem;padding:.55rem .64rem}
+.legend{font-size:.76rem}.toolstrip{gap:.38rem}.toolstrip button{padding:.35rem}
+}
+@media(max-width:365px){.brand svg{display:none}.buttons .action{flex:1 1 100%}.modes button{padding:6px 8px}.toolstrip .icon{display:none}.tools button{padding:.55rem .63rem}}
+@media print{
+body{background:white;color:#111;--paper:#111;--mist:#333;--mint:#063c38;--gold:#741f14;--ink:#fff}
+button,.toolstrip,.lab,.next .action,footer a{display:none!important}.sheet,.next{background:white}svg{print-color-adjust:exact}.gridText{fill:#333}.hero,.round,.origins{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header>
+ <a href="../../" class="brand" aria-label="Atlas Open Mathematics, Maths Arcade">
+  <svg viewBox="0 0 40 40" fill="none" stroke="#72edcd" stroke-width="1.5" aria-hidden="true">
+   <circle cx="20" cy="20" r="17"/><ellipse cx="20" cy="20" rx="7" ry="17" transform="rotate(38 20 20)"/>
+   <ellipse cx="20" cy="20" rx="7" ry="17" transform="rotate(-38 20 20)"/><circle cx="20" cy="20" r="3" fill="#ffd18b" stroke="none"/>
+  </svg>
+  <span>Atlas Open Mathematics <span class="by"><span class="dot">· </span>Albert Tan Sin Hon</span></span>
+ </a>
+ <button id="copy" hidden>
+  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4Q15 2 13 2H4Q2 2 2 4V13Q2 15 4 15H5"/></svg>
+  <span id="copyText" aria-live="polite">Copy <span class="long">challenge </span>link</span>
+ </button>
+</header>
+<main>
+<input aria-label="Select and copy this challenge link" readonly hidden id="shareLink">
+<section class="hero" aria-labelledby="title">
+ <div>
+  <p class="kicker">Five Spheres &nbsp; / &nbsp; The 9, 10, 9 Challenge</p>
+  <h1 id="title">Must the middle<br>be <em>the peak?</em></h1>
+  <p class="lead">Sketch a smooth curve through the three points. Its slope can stay the same or decrease as you move right. <strong>Must the tangent at the middle point be horizontal?</strong></p>
+  <div class="buttons">
+   <a class="action primary" href="./Five_Spheres_Problems.pdf">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3H14L19 8V21H5Z M14 3V8H19 M9 12H15 M9 16H15"/></svg>Problems PDF
+   </a>
+   <a class="action" href="./handout.pdf">One-page warm-up <span class="long">PDF</span></a>
+  </div>
+ </div>
+ <figure class="sheet">
+  <svg id="sketch" viewBox="0 0 530 284" role="img" aria-label="Three fixed points at (−1, 9), (0, 10) and (1, 9). Sketch a smooth, concave curve through them.">
+   <defs>
+    <pattern id="cells" patternUnits="userSpaceOnUse" width="25" height="25" x="15" y="7"><path d="M0 25V0H25" fill="none" stroke="#315568" stroke-width="1"/></pattern>
+    <radialGradient id="shine"><stop stop-color="currentColor" stop-opacity=".38"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></radialGradient>
+    <g id="pin"><circle r="38" fill="url(#shine)"/><circle r="15" fill="none" stroke="currentColor" opacity=".48"/><circle r="7" fill="currentColor" stroke="#092537" stroke-width="2"/></g>
+   </defs>
+   <rect x="40" y="32" width="450" height="200" fill="url(#cells)"/>
+   <path d="M40 207H490M40 107H490 M65 32V232 M265 32V232 M465 32V232" fill="none" stroke="#467081" stroke-width="1" stroke-dasharray="4 5"/>
+   <path d="M39 232H499L493 228M499 232L493 236" stroke="#88a8b7" stroke-width="1.4" fill="none"/>
+   <g class="gridText"><text x="65" y="263">−1</text><text x="265" y="263">0</text><text x="465" y="263">1</text></g>
+   <text x="504" y="238" fill="#c7dce6" font-family="Georgia,serif" font-size="22" font-style="italic">t</text>
+   <g id="ink" stroke="#f0f6f7" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+   <use href="#pin" x="65" y="207" color="#72edcd"/><use href="#pin" x="265" y="107" color="#ffd18b"/><use href="#pin" x="465" y="207" color="#72edcd"/>
+   <g font-family="Georgia,serif" font-size="44" text-anchor="middle" fill="#72edcd" stroke="#0c293a" stroke-width="4" paint-order="stroke">
+    <text x="65" y="176">9</text><text x="265" y="76" fill="#ffd18b">10</text><text x="465" y="176">9</text>
+   </g>
+  </svg>
+  <figcaption id="sketchTools" class="toolstrip" hidden>
+   <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 16L16 4L20 8L8 20L3 21Z M13 7L17 11"/></svg>
+   <span>Sketch on the grid<span class="long"> with a mouse or finger</span></span>
+   <button id="clear" disabled>Clear</button>
+  </figcaption>
+ </figure>
+</section>
+<section class="round" aria-labelledby="round">
+ <div>
+  <p class="kicker">4 problems &nbsp; / &nbsp; 90 min &nbsp; / &nbsp; 28 marks</p>
+  <h2 id="round">Try the practice round</h2>
+  <p class="muted">Work solo or in a team. Allow about 90 minutes and justify every answer. No calculus is needed. This independent Olympiad-style round has no official affiliation.</p>
+  <a class="solutions" href="./Five_Spheres_Solutions.pdf">
+   <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+   Solutions PDF · contains spoilers
+  </a>
+ </div>
+ <ol>
+  <li><span class="num">01</span><div><b>Count the missing readings</b><p>Fill in 9, A, 10, B, 9 in tenths with non-increasing increments.</p></div></li>
+  <li><span class="num">02</span><div><b>The cubic challenge</b><p>How large can the linear coefficient be under midpoint concavity?</p></div></li>
+  <li><span class="num">03</span><div><b>A shared budget</b><p>Two rows of ten rates share a drop limit at every step.</p></div></li>
+  <li><span class="num">04</span><div><b>The quartic challenge</b><p>What changes when a fourth-degree term is allowed?</p></div></li>
+ </ol>
+</section>
+<section class="lab" aria-labelledby="labTitle" id="lab" hidden>
+ <div class="labhead">
+  <div>
+   <p class="kicker">After your first attempt</p>
+   <h2 id="labTitle">Explore the middle tangent</h2>
+   <p class="muted">The lab reveals a way to tackle problems 2 and 4.</p>
+  </div>
+  <div class="tools">
+   <button id="tip" aria-expanded="false" aria-controls="hint">Show hint</button>
+   <button id="reveal" class="primary" aria-expanded="false" aria-controls="experiment">Open the lab</button>
+  </div>
+ </div>
+ <p id="hint" hidden>Start with the parabola through the three points. Which polynomial could you add to it that vanishes at all three inputs? Check the slope throughout the interval.</p>
+ <div id="experiment" hidden>
+  <div class="panel sheet">
+   <figure class="chart">
+    <div class="formula"><span><i>P</i>(<i>t</i>) = 10 − <i>t</i>²</span> <span>+ <i>a</i><i>t</i>(1 − <i>t</i>²)</span> <span id="extra" hidden>+ <i>b</i><i>t</i>²(1 − <i>t</i>²)</span></div>
+    <svg id="plot" viewBox="0 0 530 280" role="img" aria-labelledby="plotCaption">
+     <title id="plotCaption">Curve and tangent at zero</title>
+     <rect x="65" y="32" width="400" height="200" fill="url(#cells)"/>
+     <path d="M65 32V232H465V32 M265 32V232 M65 107H465 M65 207H465" fill="none" stroke="#54798b" stroke-width="1.2"/>
+     <g class="gridText"><text x="65" y="260">−1</text><text x="265" y="260">0</text><text x="465" y="260">1</text><text x="41" y="213">9</text><text x="41" y="113">10</text></g>
+     <g fill="#c7dce6" font-family="Georgia,serif" font-size="19" font-style="italic"><text x="484" y="237">t</text><text x="40" y="28">P(t)</text></g>
+     <path id="curve" fill="none" stroke-width="3.6" stroke-linecap="round" stroke="#72edcd"/>
+     <path id="tangent" fill="none" stroke="#ffd18b" stroke-width="2.4" stroke-dasharray="8 5"/>
+     <g stroke="#091e2f" stroke-width="2" fill="#f0f6f7"><circle cx="65" cy="207" r="6"/><circle cx="265" cy="107" r="6"/><circle cx="465" cy="207" r="6"/></g>
+     <circle id="failSpot" fill="none" stroke="#ff9988" stroke-width="3.5" r="13" opacity="0"/>
+    </svg>
+    <figcaption class="legend"><span><i></i>Polynomial</span><span><i class="tan"></i>Tangent at 0</span></figcaption>
+   </figure>
+   <div class="controls">
+    <div class="modes" role="group" aria-label="Maximum degree">
+     <button id="cubic" aria-pressed="true">Cubic</button>
+     <button id="quartic" aria-pressed="false">Quartic</button>
+     <button id="reset" class="bare">Reset</button>
+    </div>
+    <div class="slider">
+     <div class="row"><label for="a">Middle slope <i>a</i> = <i>P</i>′(0)</label><output id="av" for="a">0</output></div>
+     <div class="track">
+      <button data-change="-1" aria-label="Decrease a by one sixtieth">−</button>
+      <input type="range" id="a" min="-60" max="60" value="0" step="1">
+      <button data-change="1" aria-label="Increase a by one sixtieth">+</button>
+     </div>
+    </div>
+    <div class="slider" id="brow" style="--tint:var(--mint)" hidden>
+     <div class="row"><label for="b">Extra term <i>b</i></label><output id="bv" for="b">0</output></div>
+     <div class="track">
+      <button data-change="-1" aria-label="Decrease b by one sixtieth">−</button>
+      <input type="range" id="b" min="-30" max="90" value="0" step="1">
+      <button data-change="1" aria-label="Increase b by one sixtieth">+</button>
+     </div>
+    </div>
+    <div class="verdict" id="verdict" role="status" aria-atomic="true">
+     <b id="decision"></b><p id="test"></p>
+    </div>
+   </div>
+  </div>
+  <details id="why">
+   <summary>How does the check work?</summary>
+   <p>On <span class="math">[−1, 1]</span>, the slope never increases exactly when <span class="math">−P″(t)/2 ≥ 0</span> everywhere. Here the expression to check is <span class="math">q(t) = 1 − b + 3at + 6bt²</span>. For a cubic, set <span class="math">b = 0</span>.</p>
+   <p>Compare both endpoints. If <span class="math">b &gt; 0</span> and the vertex <span class="math">t = −a/(4b)</span> lies in the interval, include it too. A negative minimum means the slope increases somewhere. The ring marks a point where this test fails.</p>
+  </details>
+  <p class="muted" style="margin-top:.75rem">Each slider moves in steps of 1/60. The test is exact for each setting, but the grid cannot prove the best possible slope. See the <a href="./Five_Spheres_Solutions.pdf">proofs in the solutions PDF</a>.</p>
+ </div>
+</section>
+<section class="origins" aria-labelledby="source">
+ <svg viewBox="0 0 420 182" role="img" aria-label="Two light rays pass through a common sphere of radius 10, with a sphere of radius 9 on either side of the crossing along each ray.">
+  <defs>
+   <g id="globe" fill="none" stroke="currentColor" stroke-width="1.4">
+    <circle r="31" fill="#0c283a"/>
+    <g opacity=".55"><ellipse rx="14" ry="31"/><ellipse rx="25" ry="31"/><ellipse rx="31" ry="11"/>
+     <path d="M-26 -17Q0 -31 26 -17Q0 -7 -26 -17 M-26 17Q0 31 26 17Q0 7 -26 17"/></g>
+   </g>
+  </defs>
+  <g stroke-width="1.8"><path d="M10 20L410 162" stroke="#72edcd"/><path d="M10 162L410 20" stroke="#ffd18b"/></g>
+  <g color="#72edcd"><use href="#globe" transform="translate(55 36) rotate(19) scale(.9)"/><use href="#globe" transform="translate(365 146) rotate(19) scale(.9)"/></g>
+  <g color="#ffd18b"><use href="#globe" transform="translate(55 146) rotate(-19) scale(.9)"/><use href="#globe" transform="translate(365 36) rotate(-19) scale(.9)"/></g>
+  <use href="#globe" color="#efffff" transform="translate(210 91)"/>
+  <g fill="#fff" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="21" stroke="#0b273a" stroke-width="4" paint-order="stroke">
+   <text x="55" y="43">9</text><text x="55" y="153">9</text><text x="210" y="98">10</text><text x="365" y="43">9</text><text x="365" y="153">9</text>
+  </g>
+ </svg>
+ <div>
+  <p class="kicker">From the research</p>
+  <h2 id="source">Why five spheres?</h2>
+  <p class="copy">Two light rays each give three radius readings, 9, 10, 9. They share the middle sphere, so there are five spheres in all. In the calibrated model, the two slopes <i>x</i> and <i>y</i> there give the compactness <span class="math">1 + <i>xy</i></span>. These teaching exercises alone cannot establish that a spacetime realises the curves.</p>
+  <a href="../">Five Spheres and the Weight of Light · v4.0 and earlier work&nbsp;→</a>
+ </div>
+</section>
+<section class="next row" aria-labelledby="further">
+ <div>
+  <p class="kicker">Research extension</p>
+  <h2 id="further">What happens at degree five?</h2>
+  <p class="muted">Keep the same readings and concavity condition. For each degree limit <i>n</i> ≥ 2, how large can the coefficient of <i>t</i> be? Share a proof, a counterexample or a sharper bound.</p>
+ </div>
+ <a class="action primary" href="https://github.com/Albertito-AI/atlas-open-mathematics/issues/40">Share your proof on GitHub<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19L19 5M5 5H19V19"/></svg></a>
+</section>
+</main>
+<footer><span>Atlas Open Mathematics · Albert Tan Sin Hon · Built with OpenAI Codex assistance</span><a href="https://zenodo.org/records/25688153">Teaching DOI · 10.5281/zenodo.25688153</a><a href="../../">Back to Maths Arcade</a></footer>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const canonical=document.querySelector('link[rel=canonical]').href;
+el('copy').hidden=false;
+el('shareLink').addEventListener('blur',()=>{el('shareLink').hidden=true});
+let shareTimer;
+el('copy').addEventListener('click',async()=>{
+  const link=el('shareLink'), label=el('copyText');
+  clearTimeout(shareTimer);
+  link.hidden=true;
+  try{
+    await navigator.clipboard.writeText(canonical);
+    label.textContent='Link copied';
+  }catch{
+    link.hidden=false; link.value=canonical;
+    link.focus(); link.select();
+    label.textContent='Copy below';
+  }
+  shareTimer=setTimeout(()=>{label.innerHTML='Copy <span class="long">challenge </span>link'},3500);
+});
+
+// Allow a freehand first attempt without drawing or suggesting the answer.
+const sketch=el('sketch'), ink=el('ink');
+let current=null, pointer=null;
+function trace(e){
+  const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(sketch.getScreenCTM().inverse());
+  const d=current.getAttribute('d')||'';
+  current.setAttribute('d',d+(d?'L':'M')+p.x.toFixed(1)+' '+p.y.toFixed(1));
+}
+if(window.PointerEvent && window.DOMPoint){
+  el('sketchTools').hidden=false;
+  sketch.addEventListener('pointerdown',e=>{
+    if(pointer!==null || e.button!==0 || !e.isPrimary)return;
+    pointer=e.pointerId;
+    sketch.setPointerCapture(pointer);
+    current=document.createElementNS('http://www.w3.org/2000/svg','path');
+    ink.append(current); trace(e); el('clear').disabled=false;
+  });
+  sketch.addEventListener('pointermove',e=>{if(e.pointerId===pointer)trace(e)});
+  sketch.addEventListener('lostpointercapture',e=>{
+    if(pointer===e.pointerId){pointer=null;current=null}
+  });
+  el('clear').addEventListener('click',()=>{ink.replaceChildren();el('clear').disabled=true});
+}
+function toggle(id,on,off){
+  const button=el(id), content=el(button.getAttribute('aria-controls'));
+  button.addEventListener('click',()=>{
+    content.hidden=!content.hidden;
+    button.setAttribute('aria-expanded',String(!content.hidden));
+    button.textContent=content.hidden?off:on;
+  });
+}
+toggle('tip','Hide hint','Show hint');
+toggle('reveal','Close the lab','Open the lab');
+
+// Slider values A and B are integer numerators with a common denominator D.
+// All tests use exact integer arithmetic. Only the SVG rendering uses floats.
+const D=60;
+function fraction(n,d=1){
+  if(!n)return '0';
+  let s=Math.abs(n), r=d;
+  while(r){[s,r]=[r,s%r]}
+  return (n<0?'−':'')+(Math.abs(n)/s)+(s===d?'':'/'+(d/s));
+}
+function minimum(A,B){
+  // q(t)=1-b+3at+6bt². A convex quadratic can have its minimum inside.
+  if(B>0 && Math.abs(A)<=4*B){
+    return {n:8*B*(D-B)-3*A*A,d:8*B*D,x:-A,y:4*B};
+  }
+  const left=D+5*B-3*A, right=D+5*B+3*A;
+  return left<=right ? {n:left,d:D,x:-1,y:1} : {n:right,d:D,x:1,y:1};
+}
+let isQuartic=false;
+function render(){
+  const A=Number(el('a').value), B=isQuartic?Number(el('b').value):0;
+  const a=A/D, b=B/D;
+  for(const id of ['a','b']){
+    const control=el(id), value=id==='a'?A:B;
+    const label=fraction(value,D);
+    el(id+'v').value=label;
+    control.setAttribute('aria-valuetext',label);
+    control.previousElementSibling.disabled=value===Number(control.min);
+    control.nextElementSibling.disabled=value===Number(control.max);
+  }
+  const X=t=>265+200*t;
+  const Y=t=>107+100*(t*t-(a*t+b*t*t)*(1-t*t));
+  let path='';
+  for(let j=-200;j<=200;j++){
+    path+=(j===-200?'M':'L')+(265+j)+' '+Y(j/200).toFixed(3);
+  }
+  el('curve').setAttribute('d',path);
+  el('tangent').setAttribute('d','M145 '+(107+60*a)+'L385 '+(107-60*a));
+  const {n,d,x,y}=minimum(A,B);
+  const spot=el('failSpot');
+  spot.setAttribute('cx',X(x/y));
+  spot.setAttribute('cy',Y(x/y));
+  spot.setAttribute('opacity',n<0?'1':'0');
+  el('verdict').classList.toggle('failed',n<0);
+  const decision=n<0?'Fails concavity':n===0?'Concave · boundary case':'Concave throughout';
+  el('decision').textContent=decision;
+  const check='Minimum of −P″(t)/2 is '+fraction(n,d)+' at t = '+fraction(x,y)+'.';
+  el('test').textContent=check+(n<0?' The red ring marks the failure.':'');
+  el('plotCaption').textContent='Curve through (−1, 9), (0, 10), (1, 9). Tangent at zero has slope '+fraction(A,D)+'. '+decision+'. '+check;
+}
+function degree(quartic){
+  isQuartic=quartic;
+  el('cubic').setAttribute('aria-pressed',String(!quartic));
+  el('quartic').setAttribute('aria-pressed',String(quartic));
+  el('extra').hidden=el('brow').hidden=!quartic;
+  render();
+}
+el('cubic').addEventListener('click',()=>degree(false));
+el('quartic').addEventListener('click',()=>degree(true));
+el('reset').addEventListener('click',()=>{el('a').value=el('b').value='0';render()});
+document.querySelectorAll('[data-change]').forEach(button=>{
+  button.addEventListener('click',()=>{
+    const input=button.parentElement.querySelector('input');
+    input.value=Number(input.value)+Number(button.dataset.change);
+    render();
+  });
+});
+for(const id of ['a','b'])el(id).addEventListener('input',render);
+render();
+el('lab').hidden=false;
+</script>
+</body>
+</html>

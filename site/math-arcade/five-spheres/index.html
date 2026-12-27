@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#071725">
-<meta name="description" content="Test which slopes survive a regular centre and an asymptotically flat end. Compare a scalar field with radial null dust, rotate the energy surface and explore noisy readings.">
+<meta name="description" content="Can five areas tell us when a fluid first traps light? Test a rigorous error bound, inspect the compactness profile and revisit the 3D energy surface.">
 <link rel="canonical" href="https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/">
 <link rel="icon" href="../favicon.ico">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Five Spheres and the Weight of Light">
-<meta property="og:description" content="The same five readings and the same distant exterior can hide a flat neighbourhood or a future trapped sphere. Explore the global geometry.">
+<meta property="og:description" content="Explore the fifth sphere in two collapsing fluids. Learn when the five readings can certify future trapping.">
 <title>Five Spheres and the Weight of Light · Maths Arcade</title>
 <style>
 :root{color-scheme:dark;--bg:#071725;--card:#0d2334;--line:#2a4354;--sea:#72edcd;--gold:#ffd18b;--text:#f0f6f7;--sub:#b7cad2;--serif:Georgia,'Times New Roman',serif;--mono:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
@@ -245,6 +245,123 @@ a svg{margin-left:.25em;vertical-align:-.1em}
  .hero{gap:18px}
 }
 
+
+/* Fluid experiment. The interval calculation is separate from the construction. */
+.fluidHero .intro{font-size:clamp(1.16rem,2vw,1.42rem);color:#f0e9d5;font-family:var(--serif);line-height:1.25}
+.fluidHero .jump{column-gap:1rem}
+.fluidHero .schematic{max-width:460px;justify-self:end}
+.fluidHero .intro+p{margin-top:10px;max-width:62ch;font-size:.96rem}
+.fluid{scroll-margin-top:14px}
+.fluid .switch{margin:0 auto;flex-shrink:0}
+.fluid .switch button{padding:.53rem 1rem}
+.fluid [hidden]{display:none!important}
+.fluid .lab{grid-template-columns:1.42fr 1fr}
+.fluid .stage{padding:20px 23px;min-width:0;justify-content:space-between;gap:9px}
+.fluid .controls{min-width:0;display:flex;flex-direction:column;justify-content:center;padding:22px 26px}
+.fluid figure{margin:0}
+.fluidChart{display:block;width:100%;height:auto;max-width:660px;margin:auto;cursor:crosshair;touch-action:pan-y pinch-zoom;user-select:none}
+.fluid .head h2{margin:0 0 9px}
+.fluid .head p{max-width:100ch;font-size:.98rem}
+.fluid .head b{color:var(--pale)}
+.fluid .control{margin-top:12px}
+.fluid .control label{font-size:.92rem;font-weight:600}
+.fluid .control .row{flex-wrap:wrap;gap:2px 14px}
+.fluid .control output{font-size:.98rem}
+.fluid .control input{margin-top:0}
+.fluid .readings{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);padding-top:12px;gap:.8rem}
+.fluid .readings span{display:block;font-size:.83rem;color:var(--sub)}
+.fluid .readings b{font:.95rem/1.6 var(--mono);display:block;white-space:nowrap}
+.fluid #checkVerdict{padding-bottom:13px;margin-bottom:2px;border-bottom:1px solid #365262}
+.fluid .fluidState{font:1.87rem/1.12 var(--serif);margin:6px 0;color:var(--gold);letter-spacing:-.015em}
+.fluid #checkVerdict[data-state=untrapped] .fluidState{color:var(--sea)}
+.fluid #checkVerdict[data-state=trapped] .fluidState{color:var(--coral)}
+.fluid #checkVerdict[data-state=marginal] .fluidState{color:var(--text)}
+.fluid #fluidExplanation{font-size:.89rem;margin-top:5px;min-height:2.9em;line-height:1.45}
+#fluidZ,#peakZ{font:clamp(.81rem,1.42vw,1.04rem)/1.55 var(--mono);color:var(--pale);font-variant-numeric:tabular-nums}
+.fluid .actions{display:flex;margin-top:14px;flex-wrap:wrap;gap:7px}
+.fluid .actions button{flex:1;font-size:.85rem;padding:.5rem .52rem;white-space:nowrap}
+.fluid .actions button:not([aria-pressed=true]):first-child{color:var(--sea)}
+.fluid .actions button:not([aria-pressed=true]):last-child{color:var(--gold)}
+.fluid .actions button:disabled{opacity:.66}
+.fluid .chartHead{display:flex;justify-content:space-between;align-items:baseline;gap:.3em .6em;flex-wrap:wrap;font-size:.92rem;color:var(--sub)}
+.fluid .chartHead strong{color:var(--pale);font-weight:500}
+.fluid .chartHead span{color:var(--gold);font-family:var(--mono);font-size:.86rem}
+.fluid .plotNote{font-size:.85rem;line-height:1.45;color:var(--sub)}
+.fluid .fluidCaution{font-size:.94rem;margin:15px 0 9px;max-width:109ch}
+.fluidCaution strong,.fluid details b{color:var(--pale)}
+.fluid details p{max-width:93ch}
+.fluid .peakExamples{margin:16px 0}
+.fluid .peakExamples p{font-size:.94rem;margin-top:11px}
+.fluid .peakExamples .math{font-size:1.24rem}
+.fluid .peakExamples b{color:var(--text)}
+.fluid .peakExamples sup{line-height:0}
+.fluid .peakExamples .subtle{font-size:.88rem}
+.fluid #peakChart{cursor:pointer}
+.fluid .stage .plateCaption{font-size:.83rem;color:var(--sub);border-top:1px solid var(--line);padding-top:12px}
+.fluid .boundControls{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.fluid .boundControls span{color:var(--sub);font-size:.8rem}
+.fluid .boundControls button{font-size:.82rem;min-height:35px;color:var(--gold)}
+.oldRecord{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:center;padding-top:29px}
+.oldRecord .kicker{margin-bottom:9px}
+.oldRecord p+p{margin-top:.55rem}
+.oldRecord .schematic{max-width:400px;justify-self:end}
+@media(max-width:1020px){
+ .fluid .lab{grid-template-columns:1.22fr 1fr}
+ .fluid .controls{padding:19px 17px}
+ .fluid .stage{padding:18px 14px;justify-content:center}
+ .fluid .readings b{font-size:.82rem}
+ .fluid #fluidZ{font-size:.85rem}
+ .fluid .actions button{font-size:.82rem;padding:.5rem}
+ .fluid .fluidState{font-size:1.74rem}
+}
+@media(max-width:835px){
+ .fluid .lab{grid-template-columns:1fr}
+ .fluid .controls{border:0;border-top:1px solid #355668}
+ .fluid .stage{padding:18px 21px}
+ .fluid .fluidState{font-size:1.8rem}
+ .fluid #fluidZ{font-size:1rem}
+ .fluid .readings b{font-size:.99rem}
+ .fluid #fluidExplanation{min-height:auto}
+ .fluid .peakExamples p,.fluid .peakExamples{margin-top:8px}
+}
+@media(max-width:760px){
+ .oldRecord{grid-template-columns:1fr;gap:16px;padding-top:25px}
+ .oldRecord .schematic,.fluidHero .schematic{justify-self:center;max-width:390px}
+ .fluidHero{gap:14px;padding:22px 0 20px}
+ .fluid .stage{padding:16px}
+ .fluid .head p,.oldRecord .muted,.fluid .fluidCaution{font-size:.92rem}
+}
+@media(max-width:540px){
+ .fluid .stage{padding:13px 11px;gap:10px}
+ .fluid .controls{padding:16px}
+ .fluid .switch button{font-size:.84rem;padding:7px 12px}
+ .fluid .chartHead,.fluid .chartHead span{font-size:.78rem}
+ .fluid .readings{gap:.5rem}
+ .fluid .readings span{font-size:.77rem}
+ .fluid .readings b{font-size:clamp(.72rem,3.25vw,.92rem)}
+ .fluid #fluidZ{font-size:clamp(.73rem,3.48vw,.96rem)}
+ .fluid .actions button{font-size:.81rem;padding:.5rem .44rem}
+ .fluid .plotNote{font-size:.81rem}
+ .fluid .fluidState{font-size:1.64rem}
+ .fluidHero .intro+p{font-size:.92rem}
+ .fluid .boundControls span{font-size:.76rem}
+ .fluid #fluidExplanation{min-height:2.9em}
+ .fluidHero .jump{gap:.3rem .78rem;font-size:.82rem}
+}
+@media(max-width:370px){
+ .fluid .stage{padding:13px 9px}
+ .fluid .controls{padding:14px 12px}
+ .fluid .switch button{font-size:.8rem;padding:7px 10px}
+ .fluid .readings{column-gap:3px}
+ .fluid .readings b{font-size:.695rem}
+ .fluid .readings span{font-size:.74rem}
+ .fluid .actions button{font-size:.765rem}
+ .fluid .chartHead span{font-size:.75rem}
+}
+
+.fluid .boundControls button[aria-pressed=true]{color:#071725}
+.fluid .head i{color:var(--pale)}
+
 </style>
 </head>
 <body>
@@ -256,18 +373,19 @@ a svg{margin-left:.25em;vertical-align:-.1em}
   </svg>
   <span>Atlas Open Mathematics <span class="by">· Albert Tan Sin Hon</span></span>
  </div>
- <nav aria-label="Project"><a href="../">← Maths Arcade</a><a href="./Five_Spheres_v3.pdf">Read the paper<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a></nav>
+ <nav aria-label="Project"><a href="../">← Maths Arcade</a><a href="./Five_Spheres_v4.pdf">Read the paper<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a></nav>
 </header>
 <main>
 <noscript>Enable JavaScript to rotate the surface and play. The paper below contains the derivation.</noscript>
-<section class="hero" aria-labelledby="title">
+<section class="hero fluidHero" aria-labelledby="title">
  <div>
-  <p class="kicker">General relativity · Version 3.0</p>
+  <p class="kicker">General relativity · Version 4.0</p>
   <h1 id="title">Five Spheres and the<br><em>Weight of Light</em></h1>
-  <p class="intro">Two light fronts cross at radius 10. Each has radius 9 one affine step before and after. Could a flat neighbourhood and a trapped sphere give all five readings, even with the same geometry far away?</p>
-  <div class="jump"><a href="#global">Global test ↓</a><a href="#local">Energy surface ↓</a><a href="#placement">Two readings ↓</a></div>
+  <p class="intro">Can five areas tell us when a fluid first traps light?</p>
+  <p class="muted">Two collapsing fluids can give the same five readings. In one, the rays meet before the first marginal round sphere appears. In the other, they meet after it.</p>
+  <div class="jump"><a href="puzzle/">Olympiad round ↗</a><a href="#fluid">Fluid lab ↓</a><a href="#global">Earlier record ↓</a><a href="#local">3D surface ↓</a><a href="#placement">Two readings ↓</a></div>
  </div>
- <svg class="schematic" viewBox="0 0 450 206" role="img" aria-label="Two radial light rays cross at radius 10. Four other spheres of radius 9 sit one calibrated affine unit before and after the crossing.">
+ <svg class="schematic" viewBox="0 0 450 206" role="img" aria-label="Two radial light rays meet at the sphere of radius 1. The minus and plus rays both point to the past, from the future cuts on the left towards the past cuts on the right. Sphere sizes are schematic.">
  <defs>
   <radialGradient id="glob" cx=".32" cy=".24" r=".81"><stop stop-color="#9ff4e1" stop-opacity=".34"/><stop offset=".72" stop-color="#11506b" stop-opacity=".52"/><stop offset="1" stop-color="#0b2636" stop-opacity=".93"/></radialGradient>
   <g id="sphere" fill="none" stroke="currentColor" stroke-width="1">
@@ -285,6 +403,139 @@ a svg{margin-left:.25em;vertical-align:-.1em}
  <g color="#72edcd"><use href="#sphere" transform="translate(74 47) rotate(19) scale(.9)"/><use href="#sphere" transform="translate(376 151) rotate(19) scale(.9)"/></g>
  <g color="#ffd18b"><use href="#sphere" transform="translate(74 151) rotate(-19) scale(.9)"/><use href="#sphere" transform="translate(376 47) rotate(-19) scale(.9)"/></g>
  <use href="#sphere" color="#efffff" transform="translate(225 99)"/>
+ <g fill="#f8ffff" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="17" stroke="#0b273a" stroke-width="4" paint-order="stroke">
+  <text x="74" y="53">r₋</text><text x="74" y="157">r₊</text><text x="225" y="105">R = 1</text><text x="376" y="53">r₊</text><text x="376" y="157">r₋</text>
+ </g>
+ <g fill="#c2d6de" text-anchor="middle" font-size="14" font-family="Arial,sans-serif">
+  <text x="74" y="201">Future · −h</text><text x="225" y="201">Crossing · 0</text><text x="376" y="201">Past · +h</text>
+ </g>
+ </svg>
+</section>
+<section class="fluid" id="fluid" aria-labelledby="fluidTitle">
+ <div class="head">
+  <h2 id="fluidTitle">Can you certify the crossing?</h2>
+  <p class="muted">The sphere at the crossing has radius 1. Take readings at −<i>h</i> and +<i>h</i> on each ray, with positive affine parameter pointing into the <b>past</b>. A central difference estimates each slope. <b>Try halving the spacing</b> and watch the uncertainty shrink around the trapping threshold.</p>
+ </div>
+ <div class="lab">
+  <div class="stage">
+   <div class="switch" role="group" aria-label="Fluid experiment">
+    <button id="boundView" aria-pressed="true" aria-controls="boundFigure boundSettings">Error bound</button>
+    <button id="peakView" aria-pressed="false" aria-controls="peakFigure peakSettings">Fluid profile</button>
+   </div>
+   <figure id="boundFigure">
+    <div class="chartHead"><strong>Compactness at the crossing</strong><span id="slopeError">±0.02 per slope</span></div>
+    <svg class="fluidChart" id="uncertainty" viewBox="0 0 500 295" tabindex="0" role="slider" aria-label="Illustrative affine spacing h" aria-valuemin="0.01" aria-valuemax="0.2" aria-valuenow="0.1" aria-describedby="bandHelp"></svg>
+    <figcaption id="bandHelp" class="plotNote">Drag the vertical line to change <i>h</i>. The ribbon encloses the compactness. The two white dots mark its bounds at your spacing.</figcaption>
+   </figure>
+   <div class="readings" id="boundSlopes">
+    <div class="x"><span>Ray − · slope interval</span><b id="aBound"></b></div>
+    <div class="y"><span>Ray + · slope interval</span><b id="bBound"></b></div>
+   </div>
+   <figure id="peakFigure" hidden>
+    <div class="chartHead"><strong>Background compactness</strong><span>2r² − r⁴</span></div>
+    <svg class="fluidChart" id="peakChart" viewBox="0 0 500 295" tabindex="0" role="slider" aria-label="Radius on the reference profile" aria-valuemin="0.5" aria-valuemax="1.02" aria-valuenow="0.92" aria-describedby="peakHelp"></svg>
+    <figcaption id="peakHelp" class="plotNote">Choose a point on the curve. At radius 1 the graph touches the threshold. Zoom in to see how it bends away on both sides.</figcaption>
+   </figure>
+   <div class="boundControls" id="peakScale" hidden>
+    <span id="scaleCaption">Radius from 0.50 to 1.02</span>
+    <button id="zoomPeak" aria-pressed="false">Zoom near 1</button>
+   </div>
+  </div>
+  <div class="controls" id="boundSettings">
+   <div id="checkVerdict" role="status" aria-atomic="true">
+    <p class="kicker">Illustrative data · R = 1</p>
+    <h3 class="fluidState" id="fluidState">Inconclusive</h3>
+    <p id="fluidZ"></p>
+    <p class="muted" id="fluidExplanation"></p>
+   </div>
+   <div class="control x">
+    <div class="row"><label for="stepH">Affine spacing h</label><output for="stepH" id="outH"></output></div>
+    <input type="range" id="stepH" min="1" max="20" step="1" value="10">
+    <div class="ticks" aria-hidden="true"><span>0.01</span><span>0.20</span></div>
+   </div>
+   <div class="control y">
+    <div class="row"><label for="thirdB">Third derivative bound B</label><output for="thirdB" id="outB"></output></div>
+    <input type="range" id="thirdB" min="0" max="18" step="3" value="12">
+    <div class="ticks" aria-hidden="true"><span>0</span><span>18</span></div>
+   </div>
+   <div class="control x">
+    <div class="row"><label for="slopeA">Ray − · central difference</label><output for="slopeA" id="outA"></output></div>
+    <input type="range" id="slopeA" min="-120" max="120" step="1" value="-12">
+    <div class="ticks" aria-hidden="true"><span>−0.120</span><span>0</span><span>+0.120</span></div>
+   </div>
+   <div class="control y">
+    <div class="row"><label for="slopeB">Ray + · central difference</label><output for="slopeB" id="outD"></output></div>
+    <input type="range" id="slopeB" min="50" max="150" step="5" value="90">
+    <div class="ticks" aria-hidden="true"><span>+0.50</span><span>+1.50</span></div>
+   </div>
+   <div class="actions">
+    <button id="halveH">Halve h</button>
+    <button id="reverseA">Flip first slope</button>
+    <button id="resetBound">Reset</button>
+   </div>
+  </div>
+  <div class="controls" id="peakSettings" hidden>
+   <p class="kicker">Reference slice · exact profile</p>
+   <div role="status" aria-atomic="true">
+    <h3 class="fluidState" id="peakState">Below the threshold</h3>
+    <p id="peakZ"></p>
+   </div>
+   <div class="control x">
+    <div class="row"><label for="radiusProbe">Radius r</label><output for="radiusProbe" id="outR"></output></div>
+    <input type="range" id="radiusProbe" min="500" max="1020" step="1" value="920">
+    <div class="ticks" aria-hidden="true"><span id="leftRadius">0.50</span><span>1.02</span></div>
+   </div>
+   <div class="actions">
+    <button id="findPeak">Go to r = 1</button>
+    <button id="resetPeak">Reset profile</button>
+   </div>
+   <div class="peakExamples">
+    <p class="math">1 − z = (1 − r²)²</p>
+    <p class="muted">The gap below the threshold is <b id="gapZ"></b>. It vanishes at radius 1, where the graph is horizontal. The gap grows quadratically with a small change of radius.</p>
+    <p class="muted subtle">This profile belongs to the background used in the proof on 0.50 ≤ <i>r</i> ≤ 1.02. The two collapsing solutions are perturbations of this background.</p>
+   </div>
+  </div>
+ </div>
+ <p class="fluidCaution muted" id="demoScope"><strong>The error test is conditional.</strong> The sliders use illustrative central differences and hold them fixed as <i>h</i> varies. Actual differences can change with spacing. An inconclusive bound alone cannot establish that two fluid solutions exist. The existence theorem gives two compactness values <b>1 − ch²</b> and <b>1 + ch²</b> for sufficiently small spacings.</p>
+ <details>
+  <summary>What exactly can the same five areas conceal?</summary>
+  <p>For each sufficiently small fixed <i>b</i> &gt; 0 and each sufficiently small spacing <i>h</i> &gt; 0, the paper constructs a family of smooth solutions of the Einstein–Euler equations. They agree on all five radii at the prescribed cuts for that spacing. The record can change with <i>h</i>. Their compactness values at the crossing fill the interval between</p>
+  <p class="math">z = 1 − ch² &nbsp; and &nbsp; z = 1 + ch², &nbsp; c &gt; 0.</p>
+  <p>At the lower endpoint every round sphere on the fluid slice through the meeting is untrapped. At the upper endpoint the meeting sphere itself is future trapped. The timing refers to the first marginal round sphere on these slices. This experiment locates no event horizon. Here <i>c</i> denotes a positive constant, unrelated to the speed of light. The theorem gives neither its numerical value nor a numerical threshold for <i>h</i>. The sample slider settings make no claim about those constants.</p>
+  <p>The ideal fluid has pressure <i>p</i> = κρ<sup>4/3</sup> with κ = <i>b</i>² in the chosen units, a positive central density and a smooth taper to vacuum. The fluid falls in rapidly while sound travels causally. The construction controls the fluid-frame gradients uniformly. Both examples have a regular centre, a causally geodesically complete past, one asymptotically flat end and identical initial data sufficiently far out. The total mass and the rate of fall at the crossing agree. A second construction uses a physical vacuum edge. The squared sound speed now falls linearly to zero and the metric has three continuous derivatives across the moving surface. Neither construction starts from rest.</p>
+ </details>
+ <details>
+  <summary>Why does halving the spacing divide the slope error bound by four?</summary>
+  <p>Convert each measured area <i>A</i> into its radius √(<i>A</i>/4π). Positive <i>h</i> points to the past. On either ray the symmetric difference is</p>
+  <p class="math">D = [r(h) − r(−h)] / (2h).</p>
+  <p>If |<i>r</i>‴| ≤ <i>B</i> throughout both arms, Taylor’s formula about zero bounds each cubic remainder by <i>Bh</i>³/6. Subtracting cancels the quadratic terms. Dividing by 2<i>h</i> gives</p>
+  <p class="math">|r′(0) − D| ≤ Bh²/6.</p>
+  <p>Call the two true slopes <i>x</i> and <i>y</i>. The rays start along the past unit fluid tangent minus or plus the outward unit radial vector. Their null tangents have inner product −2 at the crossing, so compactness is <i>z</i> = 1 + <i>xy</i>. Form a slope interval for each ray. Multiply the four possible pairs of endpoints, then add one to the least and greatest products. These bounds cover <i>z</i> even when the two slopes are physically coupled.</p>
+  <p>The + ray has positive slope throughout this demonstration. If both slopes are positive, both radii shrink to the future. An interval strictly above 1 therefore certifies future trapping. One strictly below 1 certifies an untrapped sphere. Equality throughout certifies a marginal direction. In every other case this test is inconclusive.</p>
+ </details>
+ <details>
+  <summary>Why did the five readings have to change?</summary>
+  <p>The earlier experiment put four radius-9 spheres one affine unit from a radius-10 crossing. Those readings force an outward light front to shrink towards the past. Under null convergence, focusing prevents it from returning to the ordinary outward behaviour required on an untrapped Cauchy slice that precedes <b>all five cuts</b>. The new fluid construction uses different readings. It does not extend that particular record to regular collapse.</p>
+  <p><a href="./Five_Spheres_v4.pdf">Read the fluid argument in version 4.0</a> or <a href="#global">revisit the earlier global test</a>.</p>
+ </details>
+</section>
+<section id="global" class="global" aria-labelledby="globalTitle">
+ <div class="head oldRecord">
+  <div>
+   <p class="kicker">Earlier record · Version 3.0</p>
+   <h2 id="globalTitle">Which slopes survive?</h2>
+   <p class="muted">Return to radius 10 with four readings of 9 at one affine step. This experiment requires a regular centre and a complete spatial slice with one asymptotically flat end. It allows a past with incomplete light rays.</p>
+   <p class="muted">Here both ray parameters increase towards the future. Choose the matter and move the point. The five radii stay fixed.</p>
+  </div>
+  <svg class="schematic" viewBox="0 0 450 206" role="img" aria-label="Two radial light rays cross at radius 10. Four other spheres of radius 9 sit one calibrated affine unit before and after the crossing.">
+ 
+ <g stroke-width="1.6">
+  <path d="M25 30L425 168" stroke="#72edcd" marker-end="url(#a)"/>
+  <path d="M25 168L425 30" stroke="#ffd18b" marker-end="url(#b)"/>
+ </g>
+ <g color="#72edcd"><use href="#sphere" transform="translate(74 47) rotate(19) scale(.9)"/><use href="#sphere" transform="translate(376 151) rotate(19) scale(.9)"/></g>
+ <g color="#ffd18b"><use href="#sphere" transform="translate(74 151) rotate(-19) scale(.9)"/><use href="#sphere" transform="translate(376 47) rotate(-19) scale(.9)"/></g>
+ <use href="#sphere" color="#efffff" transform="translate(225 99)"/>
  <g fill="#f8ffff" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="21" stroke="#0b273a" stroke-width="4" paint-order="stroke">
   <text x="74" y="54">9</text><text x="74" y="158">9</text><text x="225" y="106">10</text><text x="376" y="54">9</text><text x="376" y="158">9</text>
  </g>
@@ -292,11 +543,6 @@ a svg{margin-left:.25em;vertical-align:-.1em}
   <text x="74" y="201">Earlier · −1</text><text x="225" y="201">Crossing · 0</text><text x="376" y="201">Later · +1</text>
  </g>
  </svg>
-</section>
-<section id="global" class="global" aria-labelledby="globalTitle">
- <div class="head">
-  <h2 id="globalTitle">Which slopes survive?</h2>
-  <p class="muted">Require a regular centre and a complete spatial slice with one asymptotically flat end. Choose the matter, then move the point. Each pair gives the slopes of the two rays at the crossing. The five radii stay fixed.</p>
  </div>
  <div class="lab">
   <figure class="stage">
@@ -577,11 +823,14 @@ a svg{margin-left:.25em;vertical-align:-.1em}
 </section>
 <section class="research">
  <div>
-  <p class="kicker">Working paper 3.0 · Independent verification invited</p>
+  <p class="kicker">Working paper 4.0 · Independent verification invited</p>
   <h2>Five Spheres and the Weight of Light</h2>
-  <p class="muted">What remains when one requires a centre and an infinity</p>
-  <p><a href="https://zenodo.org/records/25685599">DOI 10.5281/zenodo.25685599</a></p>
+  <p class="muted">Can five areas tell us when a fluid first traps light?</p>
+  <p><a href="https://zenodo.org/records/25687978">DOI 10.5281/zenodo.25687978</a></p>
   <div class="archives">
+   <a href="https://zenodo.org/records/25685599">Version 3.0 on Zenodo</a>
+   <a href="./Five_Spheres_v3.pdf">Paper 3.0 (PDF)</a>
+   <a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross/v3">Version 3.0 code</a>
    <a href="https://zenodo.org/records/25684170">Version 2.0 on Zenodo</a>
    <a href="./Five_Spheres_v2.pdf">Paper 2.0 (PDF)</a>
    <a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross/v2">Version 2.0 code</a>
@@ -590,8 +839,8 @@ a svg{margin-left:.25em;vertical-align:-.1em}
   </div>
  </div>
  <div class="links">
-  <a href="./Five_Spheres_v3.pdf">Paper 3.0 (PDF)<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
-  <a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross/v3">Proof and code<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
+  <a href="./Five_Spheres_v4.pdf">Paper 4.0 (PDF)<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
+  <a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross/v4">Proof and code<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
  </div>
 </section>
 </main>
@@ -1052,6 +1301,194 @@ ask();
   $('pickBest').onclick=()=>{T.value=best();renderDesign()};
   $('resetDesign').onclick=()=>{T.value=2;E.value=1/16;K.value=1;renderDesign()};
   renderDesign();
+})();
+</script>
+
+<script>
+(() => {
+  const H=$('stepH'), B=$('thirdB'), A=$('slopeA'), D=$('slopeB'), R=$('radiusProbe');
+  const band=$('uncertainty'), peak=$('peakChart');
+  const left=63, right=476, top=27, bottom=243;
+  const X=x=>left+(right-left)*x;
+  const ink='#dbe9ec', mesh='#37596a', amber='#ffd18b', green='#72edcd', coral='#ffb293';
+  const val=(n,places=10)=>n.toFixed(places).replace(/(\.\d*?[1-9])0+$|\.0+$/,'$1').replace('-','−');
+  const fixed=(n,places)=>n.toFixed(places).replace('-','−');
+  const sign=(n,places)=>(n>0?'+':'')+fixed(n,places);
+  const pair=(a,b)=>'['+val(a)+', '+val(b)+']';
+  function showRange(input,out,text){
+    out.value=text;
+    input.setAttribute('aria-valuetext',text);
+    input.style.setProperty('--pct',100*(+input.value-input.min)/(input.max-input.min)+'%');
+  }
+  // All slider endpoints are integers in units of 10^-5. Products are at
+  // most 4e10, well below the safe integer limit. Decide before formatting.
+  function enclosure(k,b,a,d){
+    const Q=100000;
+    const e=5*(b/3)*k*k;
+    const u=a*100, v=d*1000;
+    const products=[(u-e)*(v-e),(u-e)*(v+e),(u+e)*(v-e),(u+e)*(v+e)];
+    const low=Math.min(...products),high=Math.max(...products);
+    const state=high<0?'untrapped':low>0?'trapped':low===0&&high===0?'marginal':'open';
+    return {e:e/Q,low:1+low/(Q*Q),high:1+high/(Q*Q),state,
+      s1:pair((u-e)/Q,(u+e)/Q),s2:pair((v-e)/Q,(v+e)/Q)};
+  }
+  function line(x1,y1,x2,y2,col=mesh,extra=''){
+    return '<path d="M'+x1+' '+y1+' L'+x2+' '+y2+'" fill="none" stroke="'+col+'" '+extra+'/>';
+  }
+  function label(x,y,text,col=ink,anchor='middle',size=15){
+    return '<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" font-size="'+size+'" fill="'+col+'">'+text+'</text>';
+  }
+  function point(x,y,col='#0d3446'){
+    return '<circle cx="'+x+'" cy="'+y+'" r="5.6" fill="'+col+'" stroke="#fff" stroke-width="2.3"/>';
+  }
+  function chartFrame(xticks,yticks,xTitle){
+    let s='';
+    for(const [x,t] of xticks){
+      s+=line(x,top,x,bottom)+label(x,bottom+22,t);
+    }
+    for(const [y,t] of yticks){
+      s+=line(left,y,right,y)+label(left-9,y+5,t,ink,'end');
+    }
+    return s+label((left+right)/2,291,xTitle,ink,'middle',16);
+  }
+  function renderBound(){
+    const k=+H.value, b=+B.value, a=+A.value, d=+D.value;
+    const r=enclosure(k,b,a,d);
+    const message={
+      untrapped:['Certified untrapped','The slopes have opposite signs. The entire compactness interval lies below 1.'],
+      trapped:['Certified future trapped','Both radii grow to the past, so both shrink to the future. The interval lies above 1.'],
+      marginal:['Certified marginal','The − ray has zero slope and the + ray has positive slope. Compactness equals 1.'],
+      open:['Inconclusive','The interval includes the threshold. The bound cannot rule out zero slope on the − ray.']
+    }[r.state];
+    $('checkVerdict').dataset.state=r.state;
+    $('fluidState').textContent=message[0];
+    $('fluidExplanation').textContent=message[1];
+    $('fluidZ').textContent=r.low===r.high?'z = '+val(r.low):'z ∈ '+pair(r.low,r.high);
+    $('aBound').textContent=r.s1;
+    $('bBound').textContent=r.s2;
+    $('slopeError').textContent='±'+val(r.e)+' per slope';
+    $('halveH').textContent=k===1?'Double h':k%2?'h − 0.01':'Halve h';
+    showRange(H,$('outH'),fixed(k/100,2));
+    showRange(B,$('outB'),String(b));
+    showRange(A,$('outA'),sign(a/1000,3));
+    showRange(D,$('outD'),sign(d/100,2));
+    // The plotted envelope is continuous in h. Endpoints shown in the
+    // readout are computed exactly on the slider grid above.
+    const widest=enclosure(20,b,a,d);
+    const max=Math.max(1-widest.low,widest.high-1);
+    const span=Math.max(.02,Math.ceil((max*1.12)/.02)*.02);
+    const Y=z=>(top+bottom)/2-(bottom-top)*(z-1)/(2*span);
+    const tick=[0,.25,.5,.75,1].map(t=>[X(t),fixed(t/5,2)]);
+    const ytick=[-1,-.5,0,.5,1].map(t=>[Y(1+span*t),fixed(1+span*t,2)]);
+    let html='<defs><linearGradient id="confidence" x1="0" y1="0" x2="0" y2="1"><stop stop-color="'+coral+'" stop-opacity=".30"/><stop offset="1" stop-color="'+green+'" stop-opacity=".34"/></linearGradient></defs>';
+    html+='<rect x="'+left+'" y="'+top+'" width="'+(right-left)+'" height="108" fill="#84482c" opacity=".12"/>';
+    html+='<rect x="'+left+'" y="'+Y(1)+'" width="'+(right-left)+'" height="108" fill="#20796e" opacity=".20"/>';
+    html+=chartFrame(tick,ytick,'Affine spacing h');
+    const upper=[],lower=[];
+    for(let j=0;j<=240;j++){
+      const raw=enclosure(j/12,b,a,d),x=X(j/240).toFixed(2);
+      upper.push(x+' '+Y(raw.high).toFixed(3));
+      lower.push(x+' '+Y(raw.low).toFixed(3));
+    }
+    html+='<path d="M'+upper.join('L')+'L'+lower.slice().reverse().join('L')+'Z" fill="url(#confidence)"/>';
+    html+='<path d="M'+upper.join('L')+'M'+lower.join('L')+'" stroke="#b8edf0" fill="none" stroke-width="2.1"/>';
+    html+=line(left,Y(1),right,Y(1),amber,'stroke-width="1.8" stroke-dasharray="6 5"');
+    html+=label(left,18,'Future trapped',coral,'start',15)+label(right,18,'Threshold   z = 1',amber,'end',15);
+    html+='<g stroke="#0c2a38" stroke-width="4" paint-order="stroke">'+label(left+8,bottom-10,'Untrapped',green,'start',15)+'</g>';
+    const x=X(k/20);
+    html+=line(x,top,x,bottom,'#d5e9f1','stroke-width="1.5" stroke-dasharray="3 4"');
+    html+=line(x,Y(r.low),x,Y(r.high),'#fff','stroke-width="3"');
+    html+=point(x,Y(r.low))+point(x,Y(r.high));
+    band.innerHTML=html;
+    band.setAttribute('aria-valuenow',k/100);
+    band.setAttribute('aria-valuetext','Spacing '+fixed(k/100,2)+'. '+$('fluidZ').textContent+'. '+message[0]);
+  }
+  let zoom=false;
+  function renderPeak(){
+    const k=+R.value;
+    const gap=(1000000-k*k)**2;
+    const z=1-gap/1e12;
+    const lo=zoom?980:500;
+    const span=zoom?.002:.6;
+    const Y=z=>top+17+(bottom-top-17)*(1-z)/span;
+    const Xr=j=>X((j-lo)/(1020-lo));
+    const ticks=zoom?[980,990,1000,1010,1020]:[500,600,700,800,900,1000];
+    const yTicks=zoom?[1,.9995,.999,.9985,.998]:[1,.85,.7,.55,.4];
+    const chart=chartFrame(ticks.map(j=>[Xr(j),fixed(j/1000,2)]),yTicks.map(z=>[Y(z),fixed(z,zoom?4:2)]),'Radius r');
+    let path='';
+    for(let i=0;i<=520;i++){
+      const n=lo+i*(1020-lo)/520;
+      const value=1-(1-(n/1000)**2)**2;
+      path+=(i===0?'M':'L')+Xr(n).toFixed(2)+' '+Y(value).toFixed(3);
+    }
+    let html='<defs><linearGradient id="peakFill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="'+green+'" stop-opacity=".30"/><stop offset="1" stop-color="'+green+'" stop-opacity=".02"/></linearGradient></defs>'+chart;
+    html+='<path d="'+path+'V'+bottom+'H'+left+'Z" fill="url(#peakFill)"/>';
+    html+=line(left,Y(1),right,Y(1),amber,'stroke-width="1.8" stroke-dasharray="6 5"');
+    html+=label(Xr(1000),19,'r = 1',amber,zoom?'middle':'end',16);
+    html+=line(Xr(1000),23,Xr(1000),bottom,amber,'stroke-dasharray="3 5"');
+    html+='<path d="'+path+'" fill="none" stroke="'+green+'" stroke-width="2.9"/>';
+    html+=line(Xr(k),Y(z),Xr(k),bottom,ink,'stroke-dasharray="4 4"')+point(Xr(k),Y(z));
+    peak.innerHTML=html;
+    $('peakState').textContent=gap===0?'At the threshold':'Below the threshold';
+    $('peakZ').textContent='z = '+val(z,12);
+    $('gapZ').textContent=val(gap/1e12,12);
+    $('scaleCaption').textContent=zoom?'Radius from 0.98 to 1.02':'Radius from 0.50 to 1.02';
+    $('zoomPeak').textContent=zoom?'Show full range':'Zoom near 1';
+    $('zoomPeak').setAttribute('aria-pressed',zoom);
+    $('leftRadius').textContent=fixed(lo/1000,2);
+    peak.setAttribute('aria-valuemin',lo/1000);
+    peak.setAttribute('aria-valuenow',k/1000);
+    peak.setAttribute('aria-valuetext','Radius '+fixed(k/1000,3)+'. Compactness '+val(z,12));
+    showRange(R,$('outR'),fixed(k/1000,3));
+  }
+  function changeZoom(state){
+    zoom=state;
+    R.min=zoom?980:500;
+    if(zoom)R.value=1000;
+    renderPeak();
+  }
+  function showPeak(on){
+    for(const id of ['boundFigure','boundSettings','boundSlopes','demoScope'])$(id).hidden=on;
+    for(const id of ['peakFigure','peakSettings','peakScale'])$(id).hidden=!on;
+    $('boundView').setAttribute('aria-pressed',!on);
+    $('peakView').setAttribute('aria-pressed',on);
+  }
+  function probe(svg,range,render,getValue){
+    const move=e=>{
+      const p=svg.createSVGPoint();
+      p.x=e.clientX;p.y=e.clientY;
+      const v=p.matrixTransform(svg.getScreenCTM().inverse());
+      range.value=Math.round(getValue((v.x-left)/(right-left)));
+      render();
+    };
+    svg.addEventListener('pointerdown',e=>{
+      if(!e.isPrimary||e.button!==0)return;
+      svg.setPointerCapture(e.pointerId);move(e);
+    });
+    svg.addEventListener('pointermove',e=>{
+      if(e.isPrimary&&svg.hasPointerCapture(e.pointerId))move(e);
+    });
+    svg.addEventListener('keydown',e=>{
+      const dir={ArrowLeft:-1,ArrowDown:-1,ArrowRight:1,ArrowUp:1,PageDown:-10,PageUp:10}[e.key];
+      if(dir===undefined && e.key!=='Home' && e.key!=='End')return;
+      e.preventDefault();
+      range.value=e.key==='Home'?range.min:e.key==='End'?range.max:+range.value+dir;
+      render();
+    });
+  }
+  $('boundView').onclick=()=>showPeak(false);
+  $('peakView').onclick=()=>showPeak(true);
+  for(const slider of [H,B,A,D])slider.addEventListener('input',renderBound);
+  $('halveH').onclick=()=>{const k=+H.value;H.value=k===1?2:k%2?k-1:k/2;renderBound()};
+  $('resetBound').onclick=()=>{H.value=10;B.value=12;A.value=-12;D.value=90;renderBound()};
+  $('reverseA').onclick=()=>{A.value=-A.value;renderBound()};
+  $('zoomPeak').onclick=()=>changeZoom(!zoom);
+  $('findPeak').onclick=()=>{R.value=1000;renderPeak()};
+  $('resetPeak').onclick=()=>{R.min=500;R.value=920;changeZoom(false)};
+  R.addEventListener('input',renderPeak);
+  probe(band,H,renderBound,f=>20*f);
+  probe(peak,R,renderPeak,f=>+R.min+(1020-R.min)*f);
+  renderBound();renderPeak();
 })();
 </script>
 </body>
