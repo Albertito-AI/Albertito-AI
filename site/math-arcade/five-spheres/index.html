@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#071725">
-<meta name="description" content="Explore how five fixed radii can admit a whole range of spherical energies. Rotate the energy surface and discover how two well-placed noisy readings can match continuous observation.">
+<meta name="description" content="Test which slopes survive a regular centre and an asymptotically flat end. Compare a scalar field with radial null dust, rotate the energy surface and explore noisy readings.">
 <link rel="canonical" href="https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/">
 <link rel="icon" href="../favicon.ico">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Five Spheres and the Weight of Light">
-<meta property="og:description" content="Can five areas distinguish a flat neighbourhood from a future trapped sphere? Rotate the energy surface and compare two possible spacetimes.">
+<meta property="og:description" content="The same five readings and the same distant exterior can hide a flat neighbourhood or a future trapped sphere. Explore the global geometry.">
 <title>Five Spheres and the Weight of Light · Maths Arcade</title>
 <style>
 :root{color-scheme:dark;--bg:#071725;--card:#0d2334;--line:#2a4354;--sea:#72edcd;--gold:#ffd18b;--text:#f0f6f7;--sub:#b7cad2;--serif:Georgia,'Times New Roman',serif;--mono:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
@@ -165,6 +165,86 @@ a svg{margin-left:.25em;vertical-align:-.1em}
 #designHint{font-size:.91rem}
 @media(max-width:850px){.design .lab{grid-template-columns:1fr}.design .controls{border:0;border-top:1px solid #355668}.design .stage{padding:18px}}
 @media(max-width:480px){.design .stage{padding:15px}.compare b{font-size:1.3rem}.compare div{font-size:.79rem}.design .actions button{font-size:.8rem;padding:.52rem .56rem}}
+/* The global experiment and the local laboratory share a pair of slopes. */
+:root{--coral:#ffb293;--pale:#dceef1}
+.jump{display:flex;gap:.55rem 1.2rem;flex-wrap:wrap;margin-top:14px;font-size:.92rem}
+.jump a{text-decoration:none;border-bottom:1px solid #448378}
+.global{scroll-margin-top:16px}
+.global .head{margin:0 0 16px}
+.global .head h2,.localTitle h2{margin:0 0 8px}
+.global .head p{max-width:93ch}
+.global .lab{grid-template-columns:1.16fr 1fr;align-items:stretch}
+.global .stage{padding:20px 18px 16px;justify-content:space-between;align-items:center}
+#square{display:block;width:100%;max-width:470px;cursor:crosshair;touch-action:pinch-zoom;user-select:none}
+#square:focus-visible{border-radius:6px}
+.switch{display:flex;border-radius:11px;border:1px solid #466577;background:#071f2f;gap:4px;padding:4px;align-self:center}
+.switch button{flex:1 0 auto;white-space:nowrap;border-color:transparent;background:transparent;padding:8px 15px;font-size:.89rem}
+.switch button[aria-pressed=true]{background:var(--sea);color:var(--bg);font-weight:600}
+.switch button:not([aria-pressed=true]):hover{background:#1b4454}
+#dust[aria-pressed=true]{background:var(--gold)}
+.mapCaption{font-size:.87rem;color:var(--sub);text-align:center}
+.mapCaption strong{color:var(--pale)}
+.global .controls{display:flex;flex-direction:column;justify-content:center;padding:24px 28px}
+.global .controls .control{margin-top:13px}
+.global .controls .presets{margin-top:16px}
+#verdict[data-valid=no]{--sea:var(--gold)}
+#verdict h3{font:1.9rem/1.15 var(--serif);color:var(--sea);margin:5px 0 7px;letter-spacing:-.02em}
+#verdict p:last-child{font-size:.93rem;line-height:1.5;min-height:4.5em}
+.crossValues{display:flex;align-items:baseline;gap:6px 1rem;justify-content:space-between;flex-wrap:wrap;border-top:1px solid #365262;border-bottom:1px solid #365262;padding:11px 0;margin-top:15px}
+#globalZ{font:1.09rem var(--mono);color:var(--gold);white-space:nowrap}
+#globalClass{font-weight:600;font-size:.96rem}
+#globalFlip{color:var(--gold)}
+.resultLink{font-size:.87rem;margin-top:7px}
+#globalHint{color:var(--sea)}
+#globalHint[data-valid=no]{color:var(--gold)}
+.global .footnote{color:var(--sub);font-size:.94rem;max-width:104ch;margin:16px 0 8px}
+.global .footnote b{color:var(--pale)}
+.global details p{max-width:92ch}
+.geometry{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:2.2rem;margin:36px 0 20px}
+.geometry figure{min-width:0}
+#neck{display:block;width:100%;max-width:690px;margin:auto}
+.geometry figcaption{font-size:.82rem;color:var(--sub);text-align:center}
+.geometry h2{font-size:clamp(1.7rem,3vw,2.05rem);margin:.45rem 0 12px}
+.geometry p+p{margin-top:12px}
+.geometry p.muted{font-size:.945rem}
+.geometry b{color:var(--text)}
+.localTitle{padding:34px 0 19px;border-top:1px solid var(--line);margin-top:30px;scroll-margin-top:4px}
+.localTitle .kicker{margin-bottom:9px}
+.localTitle p.muted{max-width:91ch}
+.research .links{flex-wrap:wrap;gap:.65rem 1.4rem}
+.archives{font-size:.91rem;display:flex;flex-wrap:wrap;gap:5px 1rem;margin-top:8px}
+#lab,#placement{scroll-margin-top:16px}
+@media(max-width:950px){
+ .global .lab{grid-template-columns:1fr 1.03fr}
+ #verdict p:last-child{min-height:6em}
+ .global .controls{padding:19px}
+ .global .stage{padding:18px 12px;justify-content:center;gap:13px}
+ .geometry{gap:1.45rem}
+}
+@media(max-width:810px){
+ .global .lab,.geometry{grid-template-columns:1fr}
+ #verdict p:last-child{min-height:4.5em}
+ .global .controls{border:0;border-top:1px solid #355668}
+ .global .stage{padding:17px 13px 15px;gap:7px}
+ .geometry{margin:26px 0 8px;gap:17px}
+ .geometry figure{order:2}
+ .localTitle{margin-top:24px;padding-top:26px}
+ .jump{gap:.4rem 1rem}
+}
+@media(max-width:540px){
+ .global .head p,.global .footnote,.localTitle p.muted{font-size:.93rem}
+ .global .controls{padding:17px}
+ .global .stage{padding:13px 9px}
+ .global .switch button{font-size:.81rem;padding:7px 10px}
+ .mapCaption{font-size:.8rem;max-width:36ch}
+ .global .controls .presets button{font-size:.83rem}
+ .jump{font-size:.86rem}
+ .geometry figcaption{font-size:.8rem}
+ #verdict h3{font-size:1.65rem}
+ #verdict p:last-child{min-height:6em}
+ .hero{gap:18px}
+}
+
 </style>
 </head>
 <body>
@@ -176,16 +256,16 @@ a svg{margin-left:.25em;vertical-align:-.1em}
   </svg>
   <span>Atlas Open Mathematics <span class="by">· Albert Tan Sin Hon</span></span>
  </div>
- <nav aria-label="Project"><a href="../">← Maths Arcade</a><a href="./Five_Spheres_v2.pdf">Read the paper<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a></nav>
+ <nav aria-label="Project"><a href="../">← Maths Arcade</a><a href="./Five_Spheres_v3.pdf">Read the paper<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a></nav>
 </header>
 <main>
 <noscript>Enable JavaScript to rotate the surface and play. The paper below contains the derivation.</noscript>
 <section class="hero" aria-labelledby="title">
  <div>
-  <p class="kicker">General relativity · Two experiments</p>
+  <p class="kicker">General relativity · Version 3.0</p>
   <h1 id="title">Five Spheres and the<br><em>Weight of Light</em></h1>
-  <p class="intro">Two light fronts meet at radius 10. Each has radius 9 one affine step before and after. What energy can we assign to the sphere where they meet?</p>
-  <p><a href="#placement">Jump to the two-reading experiment ↓</a></p>
+  <p class="intro">Two light fronts cross at radius 10. Each has radius 9 one affine step before and after. Could a flat neighbourhood and a trapped sphere give all five readings, even with the same geometry far away?</p>
+  <div class="jump"><a href="#global">Global test ↓</a><a href="#local">Energy surface ↓</a><a href="#placement">Two readings ↓</a></div>
  </div>
  <svg class="schematic" viewBox="0 0 450 206" role="img" aria-label="Two radial light rays cross at radius 10. Four other spheres of radius 9 sit one calibrated affine unit before and after the crossing.">
  <defs>
@@ -213,6 +293,146 @@ a svg{margin-left:.25em;vertical-align:-.1em}
  </g>
  </svg>
 </section>
+<section id="global" class="global" aria-labelledby="globalTitle">
+ <div class="head">
+  <h2 id="globalTitle">Which slopes survive?</h2>
+  <p class="muted">Require a regular centre and a complete spatial slice with one asymptotically flat end. Choose the matter, then move the point. Each pair gives the slopes of the two rays at the crossing. The five radii stay fixed.</p>
+ </div>
+ <div class="lab">
+  <figure class="stage">
+   <div class="switch" role="group" aria-label="Matter model">
+    <button id="scalar" aria-pressed="true">Scalar field</button>
+    <button id="dust" aria-pressed="false">Two dust streams</button>
+   </div>
+   <svg id="square" viewBox="0 0 430 388" tabindex="0" role="group" aria-label="Slope map. Drag or use the arrow keys to change the two slopes. Press Home to restore the trapped example." aria-describedby="mapLegend">
+    <defs>
+     <linearGradient id="openSquare" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#16485a"/><stop offset=".5" stop-color="#195361"/><stop offset="1" stop-color="#215060"/>
+     </linearGradient>
+     <pattern id="banned" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <rect width="12" height="12" fill="#253847"/><path d="M0 0V12" stroke="#a17f60" opacity=".5" stroke-width="2"/>
+     </pattern>
+     <pattern id="slopeGrid" width="40" height="40" x="55" y="30" patternUnits="userSpaceOnUse">
+      <path d="M0 40V0H40" stroke="#95c9cb" stroke-opacity=".26" stroke-width="1.3" fill="none"/>
+     </pattern>
+    </defs>
+    <rect id="openSet" x="55" y="30" width="320" height="320" fill="url(#openSquare)"/>
+    <g id="tinted">
+     <path d="M55 350V190H215V350Z" fill="#87533c" fill-opacity=".52"/>
+     <path d="M215 30H375V190H215Z" fill="#219582" fill-opacity=".38"/>
+    </g>
+    <rect x="55" y="30" width="320" height="320" fill="url(#slopeGrid)"/>
+    <g fill="none">
+     <path id="contours" stroke="#e6f7f2" stroke-width="1.3" stroke-opacity=".24"/>
+     <path d="M47 190H388 M215 357V18" stroke="#accfd7" stroke-width="1.35"/>
+     <path d="M381 185L388 190L381 195 M210 25L215 18L220 25" stroke="#accfd7" stroke-width="1.35"/>
+     <rect x="55" y="30" width="320" height="320" stroke="#ffd18b" stroke-dasharray="6 6" stroke-width="2"/>
+    </g>
+    <g fill="#d5e6eb" font-size="16" text-anchor="middle">
+     <text x="34" y="36">+1</text><text x="34" y="195">0</text><text x="34" y="355">−1</text>
+     <text x="55" y="375">−1</text><text x="215" y="375">0</text><text x="375" y="375">+1</text>
+     <text x="238" y="20" fill="#ffd18b" font-family="Georgia,serif" font-size="22" font-style="italic">y</text>
+     <text x="405" y="195" fill="#72edcd" font-family="Georgia,serif" font-size="22" font-style="italic">x</text>
+    </g>
+    <g fill="none" id="guide">
+     <path id="equalEnergy" stroke="#ffffff" stroke-opacity=".82" stroke-width="1.6"/>
+     <path id="cursorLines" stroke="#e2ffff" stroke-width="1.2" stroke-opacity=".77" stroke-dasharray="3 5"/>
+    </g>
+    <g text-anchor="middle" fill="#eefaf9" font-family="Georgia,serif" font-size="18" stroke="#143747" stroke-width="4" paint-order="stroke">
+     <text x="135" y="78">Untrapped</text><text x="295" y="78">Past trapped</text>
+     <text x="135" y="312">Future trapped</text><text x="295" y="312">Untrapped</text>
+    </g>
+    <g fill="#0b2333" stroke="#ffd18b" stroke-width="2.4">
+     <circle cx="55" cy="30" r="5.8"/><circle cx="375" cy="30" r="5.8"/><circle cx="55" cy="350" r="5.8"/>
+     <circle id="flatCorner" cx="375" cy="350" r="6.8" stroke="#72edcd" fill="#72edcd"/>
+    </g>
+    <g id="selectedPair" transform="translate(135 270)">
+     <circle r="15" stroke="#0a2330" fill="none" stroke-width="5"/>
+     <circle r="15" stroke="#fff" fill="none" stroke-width="2.4"/>
+     <circle id="mapDot" r="6.3" stroke="#071725" stroke-width="2" fill="#72edcd"/>
+    </g>
+   </svg>
+   <figcaption class="mapCaption" id="mapLegend"><strong>All interior points and the solid corner.</strong> The dashed edges are excluded.</figcaption>
+  </figure>
+  <div class="controls">
+   <div id="verdict" role="status" aria-atomic="true">
+    <p class="kicker" id="verdictLabel">Scalar field · Global test</p>
+    <h3 id="answer">Realisation exists</h3>
+    <p class="muted" id="explanation">Both slopes lie inside the square. The same five radii can occur around a future trapped sphere.</p>
+   </div>
+   <div class="crossValues"><span id="globalClass">Future trapped</span><span id="globalZ">z = 1.25</span></div>
+   <div class="control x">
+    <span class="row"><label for="gx">Ray A · slope x</label><output id="gxOut" for="gx">−0.50</output></span>
+    <input id="gx" type="range" value="-50" min="-100" max="100" step="1">
+    <span class="ticks" aria-hidden="true"><span>−1</span><span>0</span><span>+1</span></span>
+   </div>
+   <div class="control y">
+    <span class="row"><label for="gy">Ray B · slope y</label><output id="gyOut" for="gy">−0.50</output></span>
+    <input id="gy" type="range" value="-50" min="-100" max="100" step="1">
+    <span class="ticks" aria-hidden="true"><span>−1</span><span>0</span><span>+1</span></span>
+   </div>
+   <div class="presets" role="group" aria-label="Explore the boundary">
+    <button data-pair="100,-100">Flat patch</button>
+    <button data-pair="-50,-50" aria-pressed="true">Future trapped</button>
+    <button data-pair="-100,-100">Test z = 2</button>
+    <button id="globalFlip">Reverse slopes</button>
+   </div>
+  </div>
+ </div>
+ <p class="footnote">Both slopes measure how fast the radius changes towards the future. Towards the distant end, follow A (<i>u</i>) into the future or B (<i>v</i>) into the past. When visible, the white contour marks pairs of equal compactness <b>z = 1 + xy</b>. Try reversing the flat pair. The energy stays zero, yet the orientation changes the answer.</p>
+ <details>
+  <summary>Why does just one corner survive?</summary>
+  <p>With a real massless scalar field, every pair strictly inside the square works, together with <b>(+1, −1)</b>. Locally the full closed square is possible. Requiring a regular centre and a complete slice with one flat end at infinity changes the compactness range from [0, 2] to <b>[0, 2)</b>. For example, (−0.99, −0.99) gives 1.9801. We can approach 2 as closely as we wish.</p>
+  <p>The argument uses spherical symmetry, Einstein’s equations with zero cosmological constant, a globally hyperbolic spacetime and the dominant energy condition. A sphere whose radius decreases in every outward spacelike direction must have positive mass. The edges <i>x</i> = −1 and <i>y</i> = +1 would force such a sphere with non-positive mass. On the remaining two edges, focusing and non-negative mass force the opposite slope to its extremum. Only the flat corner remains.</p>
+ </details>
+ <details>
+  <summary>Why do two streams of radiation fail?</summary>
+  <p>Suppose only two non-interacting streams of non-negative radial null dust are present. Start at the two outer readings and follow their other light directions to the sphere where they meet. The field equations bound its radius below by 8 and its squared radius above by 64. Equality forces zero mass throughout the intervening region, in conflict with its outward orientation.</p>
+  <p>A scalar field contributes an extra term to the metric equation. The second bound no longer follows. Constructing the field and extending the initial data to the centre and the distant end gives the existence result in <a href="./Five_Spheres_v3.pdf">the paper</a>.</p>
+ </details>
+ <div class="geometry">
+  <figure>
+   <svg id="neck" viewBox="0 0 570 260" role="img" aria-label="Schematic sequence of spheres from a regular centre. Their radius grows, narrows to a neck, then grows again towards the asymptotically flat end.">
+    <defs>
+     <linearGradient id="bodyG" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#194059"/><stop offset=".34" stop-color="#235b68"/><stop offset=".8" stop-color="#0c293e"/><stop offset="1" stop-color="#112c44"/>
+     </linearGradient>
+     <linearGradient id="rimG">
+      <stop stop-color="#68edd0"/><stop offset=".49" stop-color="#67cce0"/><stop offset=".66" stop-color="#ffcc86"/><stop offset=".87" stop-color="#76dfd1"/><stop offset="1" stop-color="#7ec5f2"/>
+     </linearGradient>
+    </defs>
+    <g id="rings"></g>
+    <g stroke="#ccdae2" stroke-width="1.1" fill="none">
+     <path d="M22 125V57H44 M167 207V226 M457 85V43H496"/>
+     <path d="M366 141V196H381" stroke="#ffd18b"/>
+    </g>
+    <circle cx="22" cy="125" r="4" fill="#f6f7f0"/>
+    <g font-size="17" fill="#e4f1f1">
+     <text x="13" y="46">Centre</text><text x="167" y="247" text-anchor="middle">Larger spheres</text>
+     <text x="391" y="202" fill="#ffd18b">Neck</text><text x="480" y="31" text-anchor="middle">Distant end</text>
+    </g>
+   </svg>
+   <figcaption>One spatial slice, shown schematically. Each ring stands for a two-dimensional sphere.</figcaption>
+  </figure>
+  <div>
+   <p class="kicker">From the centre to infinity</p>
+   <h2>What the exterior conceals</h2>
+   <p class="muted">Choose any positive mass at infinity. A <b>flat neighbourhood</b> and a <b>future trapped sphere</b> can give the same five readings and identical Schwarzschild initial data sufficiently far out.</p>
+   <p class="muted">In every scalar example the radius must decrease somewhere on the way out. Take a spatial slice through such a sphere and follow it to infinity. The slice must narrow to a neck before it widens again.</p>
+  </div>
+ </div>
+ <details>
+  <summary>Two outward rays have at most nine more affine units each. Why?</summary>
+  <p><b>At most nine more affine units each.</b> This applies to the future ray beyond A at +1 and the past ray beyond B at −1. It requires only the null energy condition in the stated geometry. A complete spatial slice can coexist with incomplete light rays in both time directions.</p>
+  <p>Each outward arm has lost one radius unit in one affine step. By focusing, the rate at its outer reading is at most −1. After a further affine distance <i>a</i>, the radius must satisfy <span class="math">0 &lt; r(a) ≤ 9 − a</span>. Neither ray can reach the regular centre because both move towards the outer end. They cannot continue as far as <i>a</i> = 9.</p>
+ </details>
+</section>
+<div class="localTitle" id="local">
+ <p class="kicker">Local geometry · the same five readings</p>
+ <h2>How much energy is hidden?</h2>
+ <p class="muted">Rotate the surface or drag the marker. The full square is locally possible. The <a href="#global">global test</a> above follows your selection and checks whether the same slopes and five radii can occur with the chosen matter.</p>
+</div>
+
 <section class="lab" id="lab" aria-label="Interactive energy experiment">
  <figure class="stage">
   <div class="row topbar">
@@ -230,24 +450,25 @@ a svg{margin-left:.25em;vertical-align:-.1em}
  </figure>
  <div class="controls">
   <div class="result" aria-live="polite" aria-atomic="true">
-   <div class="row"><p class="kicker">Compactness</p><strong class="badge" id="status">Untrapped</strong></div>
-   <div class="value"><em>z</em> = 1 + <em>xy</em> = <span id="z">0.68</span></div>
-   <p id="meaning">One radius grows and the other shrinks.</p>
+   <div class="row"><p class="kicker">Compactness</p><strong class="badge" id="status">Future trapped</strong></div>
+   <div class="value"><em>z</em> = 1 + <em>xy</em> = <span id="z">1.25</span></div>
+   <p id="meaning">Both radii shrink towards the future.</p>
+   <p class="resultLink"><a id="globalHint" href="#global">Scalar field · Globally possible ↑</a></p>
   </div>
   <div class="control x">
-   <span class="row"><label for="x">Ray A · slope x</label><output for="x" id="vx">−0.40</output></span>
-   <input id="x" type="range" min="-100" max="100" value="-40" step="1" aria-label="Ray A slope x">
+   <span class="row"><label for="x">Ray A · slope x</label><output for="x" id="vx">−0.50</output></span>
+   <input id="x" type="range" min="-100" max="100" value="-50" step="1" aria-label="Ray A slope x">
    <span class="ticks" aria-hidden="true"><span>−1</span><span>0</span><span>+1</span></span>
   </div>
   <div class="control y">
-   <span class="row"><label for="y">Ray B · slope y</label><output for="y" id="vy">+0.80</output></span>
-   <input id="y" type="range" min="-100" max="100" value="80" step="1" aria-label="Ray B slope y">
+   <span class="row"><label for="y">Ray B · slope y</label><output for="y" id="vy">−0.50</output></span>
+   <input id="y" type="range" min="-100" max="100" value="-50" step="1" aria-label="Ray B slope y">
    <span class="ticks" aria-hidden="true"><span>−1</span><span>0</span><span>+1</span></span>
   </div>
   <div class="presets" aria-label="Sample settings">
    <button data-pair="100,-100">Flat patch</button>
-   <button data-pair="-100,-100">Future trapped</button>
-   <button data-pair="100,100">Past trapped</button>
+   <button data-pair="-50,-50">Future trapped</button>
+   <button data-pair="50,50">Past trapped</button>
    <button data-pair="0,-80">Marginal</button>
    <button id="flip" style="grid-column:span 2;color:var(--gold)">Reverse both slopes</button>
   </div>
@@ -256,23 +477,23 @@ a svg{margin-left:.25em;vertical-align:-.1em}
 <div class="explain">
  <div>
   <p class="formula">E = (c⁴R / 2G) (1 + xy)</p>
-  <p class="muted">At R = 10, GE/c⁴ in length units is <strong id="mass">3.4</strong>.</p>
+  <p class="muted">At R = 10, GE/c⁴ in length units is <strong id="mass">6.25</strong>.</p>
  </div>
- <p class="muted">In spherical symmetry under the radial null energy condition, these same readings allow the Misner–Sharp energy <i>E</i> to range from 0 to <i>c</i>⁴<i>R</i>/<i>G</i>. The height <i>z</i> = 2<i>GE</i>/(<i>c</i>⁴<i>R</i>) gives a dimensionless measure of that energy. Here <i>c</i> is the speed of light and <i>G</i> is Newton’s constant.</p>
+ <p class="muted">Locally, spherical symmetry and the radial null energy condition allow the Misner–Sharp energy <i>E</i> to range from 0 to <i>c</i>⁴<i>R</i>/<i>G</i>. The height <i>z</i> = 2<i>GE</i>/(<i>c</i>⁴<i>R</i>) gives a dimensionless measure of that energy. Here <i>c</i> is the speed of light and <i>G</i> is Newton’s constant.</p>
 </div>
 <section class="profiles" aria-labelledby="shape">
  <div class="head">
-  <p class="kicker">Behind the result</p>
+  <p class="kicker">Local profiles · Illustrations only</p>
   <h2 id="shape">The readings miss the slope</h2>
-  <p class="muted">The two middle dots represent the same sphere. Each dashed tangent gives the slope <i>dr/ds</i> at that sphere. Try <b>Future trapped</b>, then reverse both slopes. The classification changes. Why does the energy stay the same?</p>
+  <p class="muted">The two middle dots stand for the same sphere. Each dashed tangent gives the slope <i>dr/ds</i> there. These are local examples from version 2.0. The global test fixes the five radii and the two slopes only. Its scalar field solutions may follow different curves between the dots.</p>
  </div>
  <div class="plots">
   <figure class="plot x">
-   <figcaption class="row"><strong>Ray A · radius</strong><output for="x" id="dx">x = −0.40</output></figcaption>
+   <figcaption class="row"><strong>Ray A · radius</strong><output for="x" id="dx">x = −0.50</output></figcaption>
    <svg id="px" viewBox="0 0 420 206" role="img" aria-label="Radius along ray A"></svg>
   </figure>
   <figure class="plot y">
-   <figcaption class="row"><strong>Ray B · radius</strong><output for="y" id="dy">y = +0.80</output></figcaption>
+   <figcaption class="row"><strong>Ray B · radius</strong><output for="y" id="dy">y = −0.50</output></figcaption>
    <svg id="py" viewBox="0 0 420 206" role="img" aria-label="Radius along ray B"></svg>
   </figure>
  </div>
@@ -282,9 +503,9 @@ a svg{margin-left:.25em;vertical-align:-.1em}
   <p>At the crossing, choose the two future null tangents to have inner product −2 in signature (−,+,+,+). This calibration matters. Rescaling one tangent and inversely rescaling the other preserves the product <i>xy</i> if the affine intervals are also transformed consistently.</p>
  </details>
  <details>
-  <summary>Why are these bounds sharp?</summary>
+  <summary>Why are the local bounds sharp?</summary>
   <p>Assume spherical symmetry, Einstein gravity, positive radii and the radial null energy condition. Light focusing then makes each radius a concave function of affine length. The earlier average slope is +1 and the later one is −1. Hence each central slope lies between −1 and +1. Their product spans that same interval, so <i>z</i> spans [0, 2].</p>
-  <p>We must also show that the slopes can occur together. The paper constructs local spacetimes with two streams of radial radiation, called null dust. Any pair in this square can occur, including both endpoints of the energy range. No assumption about a regular centre or an entire universe is made.</p>
+  <p>We must also show that the slopes can occur together. <a href="./Five_Spheres_v2.pdf">Version 2.0</a> constructs local spacetimes with two streams of radial radiation, called null dust. Any pair in this square can occur, including both endpoints of the energy range. No assumption about a regular centre or an entire universe is made.</p>
   <p>Negative slopes on both future rays mean future trapped. Two positive slopes mean past trapped. If the signs differ the sphere is untrapped. A vanishing slope gives a marginal direction. Reversing both signs leaves the product <i>xy</i> unchanged. None of these local tests locates a global event horizon.</p>
  </details>
  <details>
@@ -296,7 +517,7 @@ a svg{margin-left:.25em;vertical-align:-.1em}
 </section>
 <section class="design" id="placement" aria-labelledby="placementTitle">
  <div class="head">
-  <p class="kicker">Second experiment · Measurement error</p>
+  <p class="kicker">Measurement error · Version 2.0</p>
   <h2 id="placementTitle">How far away should we look?</h2>
   <p class="muted">Start again with an exact radius of 4. Each light ray extends two affine units either side of the crossing. Take only two noisy readings, one later on A and one earlier on B. Can you place them to match the best guarantee available from continuous observation?</p>
  </div>
@@ -336,7 +557,7 @@ a svg{margin-left:.25em;vertical-align:-.1em}
   <p class="math">e(t) = ε/t + Kt/4.</p>
   <p>Give each estimate a margin of e(t), then intersect each interval with [−2, 2], the slope bound from positivity. Form all four endpoint products, take the midpoint of the least and greatest, and add 1. With D = min(4, 2e(t)), the plotted guarantee for this estimate is</p>
   <p class="math">max(2D, 4D − D²) / 2.</p>
-  <p>At t = min(2, 2√(ε/K)), or t = 2 if K = 0, the bound equals the smallest worst-case error possible even with continuous observations. The paper constructs pairs of different spacetimes that can give exactly the same noisy reports. Extra readings can help on particular reports. At other distances the graph gives an upper bound.</p>
+  <p>At t = min(2, 2√(ε/K)), or t = 2 if K = 0, the bound equals the smallest worst-case error possible even with continuous observations. Version 2.0 constructs pairs of different spacetimes that can give exactly the same noisy reports. Extra readings can help on particular reports. At other distances the graph gives an upper bound.</p>
  </details>
 </section>
 <section class="challenge" aria-labelledby="quiz">
@@ -356,14 +577,21 @@ a svg{margin-left:.25em;vertical-align:-.1em}
 </section>
 <section class="research">
  <div>
-  <p class="kicker">Working paper 2.0 · Awaiting independent review</p>
+  <p class="kicker">Working paper 3.0 · Independent verification invited</p>
   <h2>Five Spheres and the Weight of Light</h2>
-  <p class="muted">Sharp bounds on spherical energy from finite null data</p>
-  <p><a href="https://zenodo.org/records/25684170">DOI 10.5281/zenodo.25684170</a> · <a href="https://zenodo.org/records/25683499">Version 1.0</a></p>
+  <p class="muted">What remains when one requires a centre and an infinity</p>
+  <p><a href="https://zenodo.org/records/25685599">DOI 10.5281/zenodo.25685599</a></p>
+  <div class="archives">
+   <a href="https://zenodo.org/records/25684170">Version 2.0 on Zenodo</a>
+   <a href="./Five_Spheres_v2.pdf">Paper 2.0 (PDF)</a>
+   <a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross/v2">Version 2.0 code</a>
+   <a href="https://zenodo.org/records/25683499">Version 1.0 on Zenodo</a>
+   <a href="./Five_Spheres.pdf">Paper 1.0 (PDF)</a>
+  </div>
  </div>
  <div class="links">
-  <a href="./Five_Spheres_v2.pdf">Paper 2.0 (PDF)<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
-  <a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross/v2">Proof and code<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
+  <a href="./Five_Spheres_v3.pdf">Paper 3.0 (PDF)<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
+  <a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross/v3">Proof and code<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
  </div>
 </section>
 </main>
@@ -580,9 +808,134 @@ canvas.addEventListener('keydown',e=>{
 });
 new ResizeObserver(schedule).observe(canvas.parentElement);
 
+// The inputs use hundredths. Compare integers so every boundary point is exact.
+let matter='scalar';
+function permitted(a,b,model=matter){
+  return model==='scalar' && ((Math.abs(a)<100 && Math.abs(b)<100) || (a===100 && b===-100));
+}
+const square=$('square');
+function contour(product){
+  if(product===0)return 'M55 190H375M215 30V350';
+  const k=Math.abs(product);
+  if(k===1)return '';
+  let line='';
+  // Geometric sampling resolves both ends of a hyperbola near its asymptotes.
+  for(const sign of [-1,1])for(let i=0;i<=90;i++){
+    const x=sign*Math.pow(k,i/90),y=product/x;
+    line+=(i?'L':'M')+(215+160*x).toFixed(2)+' '+(190-160*y).toFixed(2);
+  }
+  return line;
+}
+$('contours').setAttribute('d',[-.75,-.5,-.25,.25,.5,.75].map(contour).join(''));
+function globalTest(a,b){
+  const scalar=matter==='scalar', valid=permitted(a,b), flat=a===100&&b===-100;
+  const word=scalar?'Scalar field':'Radial null dust';
+  const [kind]=classify(a,b);
+  const z=numeric((10000+a*b)/10000);
+  const message=!scalar
+    ? 'Two radial streams can fit all five readings locally. Farther out, the field equations rule out every pair of slopes.'
+    : flat
+    ? 'The only allowed corner. A flat neighbourhood of the crossing can coexist with matter farther out and a positive mass at infinity.'
+    : valid
+    ? 'Both slopes are inside the square. A smooth real massless scalar field can produce these readings with any positive mass at infinity.'
+    : a===-100&&b===100
+    ? 'Reversing the flat pair gives zero mass where the radius decreases outwards. The global mass bound requires positive mass there.'
+    : a===-100||b===100
+    ? 'This edge forces a sphere with decreasing outward radius and non-positive mass. Move both slopes strictly inside the square.'
+    : 'On this edge, focusing and non-negative mass force the pair (+1, −1). Try the flat patch or move inside the square.';
+  const heading=valid?'Realisation exists':'No global realisation';
+  $('verdict').dataset.valid=valid?'yes':'no';
+  $('verdictLabel').textContent=word+' · Global test';
+  $('answer').textContent=heading;
+  $('explanation').textContent=message;
+  $('globalClass').textContent=kind;
+  $('globalZ').textContent='z = '+z;
+  $('globalHint').textContent=word+' · '+(valid?'Globally possible':'Local only')+' ↑';
+  $('globalHint').dataset.valid=valid?'yes':'no';
+  for(const [key,val] of [['gx',a],['gy',b]]){
+    $(key).value=val;
+    $(key).style.setProperty('--pct',(val+100)/2+'%');
+    $(key).setAttribute('aria-valuetext',fmt(val));
+    $(key+'Out').value=fmt(val);
+  }
+  const sx=215+1.6*a,sy=190-1.6*b;
+  $('cursorLines').setAttribute('d','M55 '+sy+'H'+sx+'V350');
+  $('equalEnergy').setAttribute('d',contour(a*b/10000));
+  $('selectedPair').setAttribute('transform','translate('+sx+' '+sy+')');
+  $('mapDot').setAttribute('fill',valid?tintX:tintY);
+  square.setAttribute('aria-label','Slope map. x '+fmt(a)+', y '+fmt(b)+'. Compactness '+z+'. '+kind+'. '+word+'. '+heading+'. Use arrow keys to move or Home to reset.');
+}
+function modelChoice(name){
+  matter=name;
+  const scalar=matter==='scalar';
+  for(const id of ['scalar','dust'])$(id).setAttribute('aria-pressed',id===name);
+  $('openSet').setAttribute('fill',scalar?'url(#openSquare)':'url(#banned)');
+  $('tinted').style.display=scalar?'':'none';
+  $('flatCorner').setAttribute('fill',scalar?tintX:'#0b2333');
+  $('flatCorner').setAttribute('stroke',scalar?tintX:tintY);
+  $('mapLegend').innerHTML=scalar
+    ? '<strong>All interior points and the solid corner.</strong> The dashed edges are excluded.'
+    : '<strong>No point survives.</strong> Hatching covers the entire square.';
+  globalTest(+xInput.value,+yInput.value);
+}
+for(const id of ['scalar','dust'])$(id).onclick=()=>modelChoice(id);
+for(const id of ['gx','gy'])$(id).oninput=()=>setPair([$('gx').value,$('gy').value]);
+$('globalFlip').onclick=()=>setPair([-xInput.value,-yInput.value]);
+function selectAt(e){
+  const point=square.createSVGPoint();
+  point.x=e.clientX;point.y=e.clientY;
+  const {x,y}=point.matrixTransform(square.getScreenCTM().inverse());
+  // Snap directly to the mathematical boundary near the rim on touchscreens.
+  const slope=n=>Math.abs(n)>=(e.pointerType==='touch'?96:99)?100*Math.sign(n):Math.round(n);
+  setPair([slope((x-215)/1.6),slope((190-y)/1.6)]);
+}
+square.addEventListener('pointerdown',e=>{
+  if(!e.isPrimary||e.button!==0)return;
+  square.setPointerCapture(e.pointerId);
+  selectAt(e);
+});
+square.addEventListener('pointermove',e=>{
+  if(e.isPrimary&&square.hasPointerCapture(e.pointerId))selectAt(e);
+});
+square.addEventListener('keydown',e=>{
+  if(e.key==='Home'){e.preventDefault();setPair([-50,-50]);return;}
+  const d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,1],ArrowDown:[0,-1]}[e.key];
+  if(!d)return;
+  e.preventDefault();
+  const step=e.shiftKey?10:1;
+  setPair([+xInput.value+step*d[0],+yInput.value+step*d[1]]);
+});
+
+// A diagram of the ordering of sphere radii. It has no metric length scale.
+function drawNeck(){
+  const radiusAt=x=>x<=167 ? 82*Math.sin(Math.PI*(x-22)/290)
+        :x<=366 ? 49+33*Math.cos(Math.PI*(x-167)/199)
+        :16+72*((x-366)/158)**1.75;
+  const path=(fn,start=22,end=524)=>Array.from({length:202},(_,i)=>{
+    const x=start+i*(end-start)/201;
+    return (i?'L':'M')+fn(x,radiusAt(x)).map(v=>v.toFixed(2)).join(' ');
+  }).join('');
+  const edge=k=>path((x,r)=>[x,125+k*r]);
+  let html='<path fill="url(#bodyG)" d="'+edge(-1)+path((x,r)=>[x,125+r],524,22).replace('M','L')+'Z"/>';
+  for(let j=1;j<=9;j++){
+    const a=j*Math.PI/10;
+    html+='<path d="'+path((x,r)=>[x+.24*r*Math.sin(a),125+r*Math.cos(a)])+'" stroke="url(#rimG)" fill="none" opacity=".58" stroke-width="1.05"/>';
+  }
+  for(let x=32;x<=524;x+=12){
+    const r=radiusAt(x);
+    html+='<path d="M'+x+' '+(125-r)+'a'+(.24*r)+' '+r+' 0 0 1 0 '+(2*r)+'" fill="none" stroke="url(#rimG)" opacity=".7" stroke-width="1.1"/>';
+  }
+  html+='<path d="'+edge(-1)+edge(1)+'" fill="none" stroke="url(#rimG)" stroke-width="1.8"/>';
+  html+='<ellipse cx="524" cy="125" rx="21.12" ry="88" stroke="#82cddc" fill="#0b2033" stroke-width="1.9"/>';
+  html+='<ellipse cx="366" cy="125" rx="4" ry="16" stroke="#ffd18b" fill="none" stroke-width="2.3"/>';
+  $('rings').innerHTML=html;
+}
+drawNeck();
+
 function update(){
   const x=Number(xInput.value), y=Number(yInput.value);
   const [name,reason]=classify(x,y);
+  globalTest(x,y);
   $('status').textContent=name;
   $('meaning').textContent=reason;
   $('z').textContent=numeric((10000+x*y)/10000);
