@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#071725">
-<meta name="description" content="Explore how five fixed radii can admit a whole range of spherical energies. Rotate the surface, change the light-ray slopes and test your intuition.">
+<meta name="description" content="Explore how five fixed radii can admit a whole range of spherical energies. Rotate the energy surface and discover how two well-placed noisy readings can match continuous observation.">
 <link rel="canonical" href="https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/">
 <link rel="icon" href="../favicon.ico">
 <meta property="og:type" content="article">
@@ -146,6 +146,25 @@ a svg{margin-left:.25em;vertical-align:-.1em}
   .topbar{padding:12px 10px 0}.legend{padding:0 10px 15px;font-size:.7rem}
   .scale{font-size:.7rem}.scale i{width:48px}
 }
+
+.design{padding-bottom:36px}
+.design .head{max-width:88ch}
+.design .lab{grid-template-columns:1.35fr 1fr}
+.design .stage{padding:24px;justify-content:center}
+.design .stage svg{display:block;width:100%;max-width:580px;align-self:center}
+.design .legend{padding:12px 0 0;flex-wrap:wrap;gap:6px}
+.design .control{margin-top:14px}
+.design .control:first-child{margin:0}
+.design .controls{min-width:0}
+.design .row{flex-wrap:wrap;gap:6px}
+.design .compare{display:flex;gap:12px;margin-bottom:5px}
+.compare div{flex:1;font-size:.86rem;line-height:1.25}
+.compare b{display:block;font:1.65rem var(--mono);margin-top:5px}
+.design .actions{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 13px}
+.design .actions button:first-child{background:var(--sea);border-color:var(--sea);color:#071725;font-weight:700}
+#designHint{font-size:.91rem}
+@media(max-width:850px){.design .lab{grid-template-columns:1fr}.design .controls{border:0;border-top:1px solid #355668}.design .stage{padding:18px}}
+@media(max-width:480px){.design .stage{padding:15px}.compare b{font-size:1.3rem}.compare div{font-size:.79rem}.design .actions button{font-size:.8rem;padding:.52rem .56rem}}
 </style>
 </head>
 <body>
@@ -157,15 +176,16 @@ a svg{margin-left:.25em;vertical-align:-.1em}
   </svg>
   <span>Atlas Open Mathematics <span class="by">· Albert Tan Sin Hon</span></span>
  </div>
- <nav aria-label="Project"><a href="../">← Maths Arcade</a><a href="./Five_Spheres.pdf">Read the paper<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a></nav>
+ <nav aria-label="Project"><a href="../">← Maths Arcade</a><a href="./Five_Spheres_v2.pdf">Read the paper<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a></nav>
 </header>
 <main>
 <noscript>Enable JavaScript to rotate the surface and play. The paper below contains the derivation.</noscript>
 <section class="hero" aria-labelledby="title">
  <div>
-  <p class="kicker">General relativity · Interactive experiment</p>
+  <p class="kicker">General relativity · Two experiments</p>
   <h1 id="title">Five Spheres and the<br><em>Weight of Light</em></h1>
   <p class="intro">Two light fronts meet at radius 10. Each has radius 9 one affine step before and after. What energy can we assign to the sphere where they meet?</p>
+  <p><a href="#placement">Jump to the two-reading experiment ↓</a></p>
  </div>
  <svg class="schematic" viewBox="0 0 450 206" role="img" aria-label="Two radial light rays cross at radius 10. Four other spheres of radius 9 sit one calibrated affine unit before and after the crossing.">
  <defs>
@@ -274,6 +294,51 @@ a svg{margin-left:.25em;vertical-align:-.1em}
   <p>The function <i>J</i> is smooth at zero and convex since its second derivative for positive <i>w</i> is exp(1 − 1/<i>w</i>)/<i>w</i>³. These smooth, concave profiles are straight near the crossing. With the flat preset, the construction gives an ordinary flat spacetime near the crossing. The outer portions still need focusing. Zero mass at one sphere alone does not establish flatness.</p>
  </details>
 </section>
+<section class="design" id="placement" aria-labelledby="placementTitle">
+ <div class="head">
+  <p class="kicker">Second experiment · Measurement error</p>
+  <h2 id="placementTitle">How far away should we look?</h2>
+  <p class="muted">Start again with an exact radius of 4. Each light ray extends two affine units either side of the crossing. Take only two noisy readings, one later on A and one earlier on B. Can you place them to match the best guarantee available from continuous observation?</p>
+ </div>
+ <div class="lab">
+  <figure class="stage">
+   <figcaption class="compare">
+    <div class="y">Your error bound<b id="myRisk">1.561</b></div>
+    <div class="x">Continuous observation<b id="bestRisk">0.875</b></div>
+   </figcaption>
+   <svg id="designGraph" viewBox="0 0 430 236" role="img" aria-label="Worst-case error bound by distance"></svg>
+   <div class="legend"><span class="y">● Your distance</span><span class="x">◆ Optimal distance</span><span>Lower error is better</span></div>
+  </figure>
+  <div class="controls">
+   <div class="control y">
+    <div class="row"><label for="dt">Distance t</label><output id="dtOut" for="dt"></output></div>
+    <input type="range" id="dt" min="0.1" max="2" step="any" value="2">
+    <div class="ticks"><span>0.1</span><span>2</span></div>
+   </div>
+   <div class="control x">
+    <div class="row"><label for="de">Radius error limit ε</label><output id="deOut" for="de"></output></div>
+    <input type="range" id="de" min="0.015625" max="0.5" step="0.015625" value="0.0625">
+    <div class="ticks"><span>1/64</span><span>1/2</span></div>
+   </div>
+   <div class="control x">
+    <div class="row"><label for="dk">Focusing limit K</label><output id="dkOut" for="dk"></output></div>
+    <input type="range" id="dk" min="0" max="4" step="0.125" value="1">
+    <div class="ticks"><span>0</span><span>4</span></div>
+   </div>
+   <div class="actions"><button id="pickBest">Use best distance</button><button id="resetDesign">Reset experiment</button></div>
+   <p id="designHint" class="muted" role="status"></p>
+  </div>
+ </div>
+ <details>
+  <summary>Why do just two readings suffice?</summary>
+  <p>Here both rays obey 0 ≤ −r″ ≤ K. Each radius stays positive, and each reading differs from the true radius by at most ε. Moving too close magnifies the error when we divide by the distance. Moving too far lets more focusing intervene. We measure absolute error in compactness, the dimensionless energy used above.</p>
+  <p>On A, subtract 4 from the later reading, divide by t and add Kt/4. On B, subtract the earlier reading from 4, divide by t and subtract Kt/4. Each correction centres the possible focusing bias. The error of either slope estimate is bounded by</p>
+  <p class="math">e(t) = ε/t + Kt/4.</p>
+  <p>Give each estimate a margin of e(t), then intersect each interval with [−2, 2], the slope bound from positivity. Form all four endpoint products, take the midpoint of the least and greatest, and add 1. With D = min(4, 2e(t)), the plotted guarantee for this estimate is</p>
+  <p class="math">max(2D, 4D − D²) / 2.</p>
+  <p>At t = min(2, 2√(ε/K)), or t = 2 if K = 0, the bound equals the smallest worst-case error possible even with continuous observations. The paper constructs pairs of different spacetimes that can give exactly the same noisy reports. Extra readings can help on particular reports. At other distances the graph gives an upper bound.</p>
+ </details>
+</section>
 <section class="challenge" aria-labelledby="quiz">
  <div class="row"><p class="kicker" id="round">Challenge · 1 of 5</p><span id="score">Score 0 / 5</span></div>
  <div class="row">
@@ -291,14 +356,14 @@ a svg{margin-left:.25em;vertical-align:-.1em}
 </section>
 <section class="research">
  <div>
-  <p class="kicker">Working paper · Awaiting independent review</p>
+  <p class="kicker">Working paper 2.0 · Awaiting independent review</p>
   <h2>Five Spheres and the Weight of Light</h2>
   <p class="muted">Sharp bounds on spherical energy from finite null data</p>
-  <p><a href="https://zenodo.org/records/25683499">DOI 10.5281/zenodo.25683499</a></p>
+  <p><a href="https://zenodo.org/records/25684170">DOI 10.5281/zenodo.25684170</a> · <a href="https://zenodo.org/records/25683499">Version 1.0</a></p>
  </div>
  <div class="links">
-  <a href="./Five_Spheres.pdf">Paper (PDF)<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
-  <a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross">Proof and code<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
+  <a href="./Five_Spheres_v2.pdf">Paper 2.0 (PDF)<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
+  <a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross/v2">Proof and code<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
  </div>
 </section>
 </main>
@@ -589,6 +654,52 @@ $('inspect').onclick=()=>{
   xInput.focus({preventScroll:true});
 };
 ask();
+</script>
+
+<script>
+(() => {
+  const T=$('dt'), E=$('de'), K=$('dk');
+  const fmt=n=>String(+n.toFixed(6));
+  const best=()=>+K.value===0?2:Math.min(2,2*Math.sqrt(+E.value/+K.value));
+  function renderDesign(){
+    const t=+T.value, eps=+E.value, cap=+K.value, opt=best();
+    for(const input of [T,E,K]){
+      const v=+input.value;
+      input.style.setProperty('--pct',100*(v-input.min)/(input.max-input.min)+'%');
+      $(input.id+'Out').value=input===T?v.toFixed(3):fmt(v);
+    }
+    const bound=s=>{
+      const d=Math.min(4,2*eps/s+cap*s/2);
+      return Math.max(2*d,4*d-d*d)/2;
+    };
+    const current=bound(t), floor=bound(opt);
+    $('myRisk').textContent=current.toFixed(4);
+    $('bestRisk').textContent=floor.toFixed(4);
+    const matched=Math.abs(t-opt)<1e-9;
+    $('designHint').textContent='A at +'+t.toFixed(3)+' and B at −'+t.toFixed(3)+'. '+(matched?'Matched. The two readings attain the continuous guarantee. ':
+      (t<opt?'Move farther out to reduce the effect of noise. ':'Move closer to limit the effect of focusing. '))+
+      'Best distance ≈ '+opt.toFixed(3)+'.';
+    const svg=$('designGraph'), x=s=>38+182*s, y=v=>185-38*v;
+    let path='';
+    const samples=Array.from({length:381},(_,i)=>0.1+i/200).concat(t,opt).sort((a,b)=>a-b);
+    for(const a of samples)path+=(path?'L':'M')+x(a).toFixed(3)+' '+y(bound(a)).toFixed(3);
+    let grid='';
+    for(const r of [0,1,2,3,4])grid+='<path stroke="#3b5869" d="M38 '+y(r)+'H402"/><text x="22" y="'+(y(r)+5)+'">'+r+'</text>';
+    for(const s of [0,.5,1,1.5,2])grid+='<text x="'+x(s)+'" y="205">'+s+'</text>';
+    svg.setAttribute('aria-label','Error bound '+current.toFixed(4)+' at distance '+t.toFixed(3)+'. Minimum '+floor.toFixed(4)+' at distance '+opt.toFixed(3)+'.');
+    svg.innerHTML='<g fill="#cde0ea" font-size="15" text-anchor="middle"><text x="38" y="18" text-anchor="start">Absolute error in compactness</text>'+grid+
+      '<text x="220" y="231">Distance from the crossing</text></g>'+
+      '<path stroke="#72edcd" stroke-dasharray="5 5" d="M38 '+y(floor)+'H402"/>'+
+      '<path stroke="#f0f6f7" stroke-width="2.4" fill="none" d="'+path+'"/>'+
+      '<path stroke="#ffd18b" stroke-dasharray="4 4" d="M'+x(t)+' '+y(current)+'V185"/>'+
+      '<path fill="#72edcd" transform="translate('+x(opt)+' '+y(floor)+')" d="M0 -10L10 0L0 10L-10 0Z"/>'+
+      '<circle cx="'+x(t)+'" cy="'+y(current)+'" r="5" fill="#ffd18b" stroke="#071725" stroke-width="2"/>';
+  }
+  for(const input of [T,E,K])input.addEventListener('input',renderDesign);
+  $('pickBest').onclick=()=>{T.value=best();renderDesign()};
+  $('resetDesign').onclick=()=>{T.value=2;E.value=1/16;K.value=1;renderDesign()};
+  renderDesign();
+})();
 </script>
 </body>
 </html>
