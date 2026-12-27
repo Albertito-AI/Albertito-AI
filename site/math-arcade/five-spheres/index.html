@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071725">
+<meta name="description" content="Explore how five fixed radii can admit a whole range of spherical energies. Rotate the surface, change the light-ray slopes and test your intuition.">
+<link rel="canonical" href="https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/">
+<link rel="icon" href="../favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Five Spheres and the Weight of Light">
+<meta property="og:description" content="Can five areas distinguish a flat neighbourhood from a future trapped sphere? Rotate the energy surface and compare two possible spacetimes.">
+<title>Five Spheres and the Weight of Light · Maths Arcade</title>
+<style>
+:root{color-scheme:dark;--bg:#071725;--card:#0d2334;--line:#2a4354;--sea:#72edcd;--gold:#ffd18b;--text:#f0f6f7;--sub:#b7cad2;--serif:Georgia,'Times New Roman',serif;--mono:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:radial-gradient(ellipse at 80% 10%,#102d40,transparent 47%),var(--bg);font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+main,header,footer{width:min(1160px,92%);margin:auto}
+h1,h2,h3,p,figure{margin:0}
+button,a,input,canvas{outline-offset:5px;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--gold)}
+a{color:var(--sea);text-underline-offset:4px}
+a:hover{color:white}
+button{border:1px solid #456070;border-radius:.6rem;background:#102b3e;padding:.58rem .85rem;color:var(--text);font:inherit;font-size:.88rem;line-height:1.3;cursor:pointer;min-height:40px}
+button:hover{border-color:var(--sea);background:#183f4c}
+button:active{transform:translateY(1px)}
+button[aria-pressed=true],button.correct{background:var(--sea);color:var(--bg);border-color:var(--sea)}
+button.wrong{background:var(--gold);color:var(--bg);border-color:var(--gold)}
+button:disabled{cursor:default}
+header,footer,.row,.brand,nav,.presets,.turns,.legend,.choices{display:flex;align-items:center;gap:1rem}
+header,footer,.row{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:17px 0;font-size:.89rem}
+.brand{gap:10px;font-weight:600}
+.brand svg{width:34px;height:34px}
+.by{color:var(--sub);font-weight:400}
+nav a{text-decoration:none;font-weight:600}
+nav a:first-child{color:var(--sub)}
+.hero{display:grid;grid-template-columns:1.42fr 1fr;align-items:center;gap:2%;padding:37px 0 34px}
+.kicker{font-size:.73rem;font-weight:650;text-transform:uppercase;letter-spacing:.155em;color:var(--sea)}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.06}
+h1{font-size:clamp(2.8rem,4.6vw,4.15rem);letter-spacing:-.045em;margin:10px 0 15px}
+h1 em{color:var(--gold);font-weight:400}
+.intro{color:var(--sub);font-size:1.05rem;max-width:600px}
+.schematic{width:100%;height:auto;display:block}
+.lab{border:1px solid #355668;border-radius:20px;overflow:hidden;display:grid;grid-template-columns:1.45fr 1fr;background:var(--card)}
+.stage{display:flex;flex-direction:column;position:relative;background:radial-gradient(ellipse at 50% 44%,#144054 0%,#091e2f 66%,#091d2b);min-width:0}
+.topbar{padding:20px 24px 0}
+h2{font-size:clamp(1.6rem,3vw,2.35rem);letter-spacing:-.028em}
+.stage h2{font-size:1.65rem}
+.turns{gap:6px}
+.turns button{display:grid;place-items:center;min-width:40px;padding:0 .6rem;background:#0a2234cc;border-color:#3b5a6a}
+.turns svg{height:21px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.turns button:hover{border-color:var(--sea)}
+.canvasBox{position:relative;flex:1;min-height:325px}
+canvas{position:absolute;width:100%;height:100%;display:block;touch-action:pinch-zoom;cursor:grab}
+canvas:active{cursor:grabbing}
+.legend{padding:0 24px 19px;color:var(--sub);font-size:.8rem;justify-content:space-between}
+.scale{display:flex;align-items:center;gap:8px;white-space:nowrap;font: .8rem var(--mono)}
+.scale i{width:clamp(75px,9vw,130px);height:8px;border-radius:8px;background:linear-gradient(90deg,#5587ed,#53e3c3,#ffcf7d)}
+.controls{padding:25px 28px;border-left:1px solid #355668}
+.value{font-size:clamp(1.8rem,3.6vw,2.7rem);font-variant-numeric:tabular-nums;letter-spacing:-.04em;margin:6px 0;line-height:1.2}
+.value em{font-family:var(--serif)}
+.result{padding-bottom:17px;border-bottom:1px solid #34505f}
+.badge{display:inline-block;color:var(--sea);border:1px solid #39766f;background:#103a3e;border-radius:20px;padding:.3rem .7rem;font-size:.84rem;font-weight:600;white-space:nowrap}
+#meaning,.muted,details,.legend{color:var(--sub)}
+#meaning{font-size:.91rem}
+.control{display:block;margin-top:17px}
+.x{color:var(--sea);--tint:var(--sea)}
+.y{color:var(--gold);--tint:var(--gold)}
+.control label{font-weight:600;font-size:.96rem}
+.control output{font:600 1.03rem var(--mono)}
+.control input{appearance:none;width:100%;display:block;margin:2px 0 0;height:30px;cursor:pointer;background:transparent;accent-color:var(--tint)}
+.control input::-webkit-slider-runnable-track{height:5px;border-radius:4px;background:linear-gradient(90deg,var(--tint) var(--pct),#395468 var(--pct))}
+.control input::-moz-range-track{height:5px;border-radius:4px;background:linear-gradient(90deg,var(--tint) var(--pct),#395468 var(--pct))}
+.control input::-webkit-slider-thumb{appearance:none;background:var(--tint);width:20px;height:20px;border-radius:50%;border:3px solid #0b2636;box-shadow:0 0 0 1px var(--tint);margin-top:-7.5px}
+.control input::-moz-range-thumb{background:var(--tint);width:15px;height:15px;border-radius:50%;border:3px solid #0b2636;box-shadow:0 0 0 1px var(--tint)}
+.ticks{display:flex;justify-content:space-between;color:var(--sub);font:.77rem var(--mono);margin-top:-1px}
+.presets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:20px}
+.presets button{padding:.55rem .35rem}
+.explain{display:grid;grid-template-columns:1fr 1.5fr;gap:2.4rem;padding:28px 0;align-items:center;border-bottom:1px solid var(--line)}
+.formula{font:italic clamp(1.55rem,2.7vw,2.1rem) var(--serif);color:var(--gold);letter-spacing:-.025em}
+.explain p:last-child{font-size:.95rem}
+.profiles,.challenge,.research{padding:38px 0}
+.head{margin-bottom:20px}
+.head h2,.research h2{margin:.47rem 0 .8rem}
+.plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.plot{background:var(--card);border-radius:14px;padding:21px 22px 15px;border:1px solid var(--line)}
+.plot strong{font-size:1.03rem}
+.plot output{font:.95rem var(--mono)}
+.plot svg{display:block;width:100%;overflow:visible}
+details{border-bottom:1px solid var(--line);font-size:.95rem}
+summary{cursor:pointer;font-weight:600;padding:18px 0;color:var(--text)}
+details p{margin:0 0 16px;max-width:84ch}
+.math{font:1.2rem/1.55 var(--serif);color:var(--gold)}
+.challenge{padding:29px 32px;border-radius:17px;background:linear-gradient(110deg,#123947,#0a273a);border:1px solid #3a6570}
+.challenge h2{margin:7px 0}
+.challenge .row{flex-wrap:wrap;gap:.65rem}
+.quizpair{font:1.65rem/1.5 var(--mono);white-space:nowrap;display:flex;gap:1rem}
+.choices{gap:10px;flex-wrap:wrap;margin:18px 0}
+.choices button{flex:1;min-height:48px}
+.choices button:disabled:not(.correct,.wrong){opacity:.72}
+#score{color:var(--gold);font: .9rem var(--mono)}
+#feedback{color:#d3e4ea}
+#next{color:#061d28;font-weight:700;background:var(--gold);border-color:var(--gold)}
+#follow{display:flex;gap:.65rem;flex-wrap:wrap}
+#follow[hidden]{display:none}
+.research{display:flex;justify-content:space-between;align-items:center;gap:1.5rem}
+.research h2{font-size:1.75rem}
+.links{display:flex;gap:1.4rem;white-space:nowrap}
+footer{color:var(--sub);border-top:1px solid var(--line);font-size:.84rem;padding:18px 0 28px;flex-wrap:wrap}
+noscript{display:block;color:#071725;background:var(--gold);padding:1rem}
+@media(max-width:950px){
+  .by{display:none}.lab{grid-template-columns:1.2fr 1fr}.controls{padding:20px}
+  .value{font-size:2rem}.legend{padding:0 16px 18px;gap:7px}.badge{font-size:.77rem}
+  .topbar{padding:16px 16px 0}.plot{padding:17px 15px 11px}.explain{gap:1.4rem}
+}
+@media(max-width:760px){
+  .hero,.lab,.plots,.explain{grid-template-columns:1fr}.hero{padding:26px 0 22px;gap:12px}
+  h1{font-size:clamp(2.5rem,8.7vw,3.5rem)}.intro{font-size:1rem}
+  .schematic{max-width:420px;margin:auto}.lab{border-radius:14px}
+  .canvasBox{min-height:clamp(240px,65vw,365px)}
+  .controls{border:0;border-top:1px solid #355668}
+  .value{font-size:2.1rem}.explain{gap:10px;padding:22px 0}.formula{font-size:1.7rem}
+  .research{align-items:start;flex-direction:column;gap:1rem}.challenge{padding:22px 19px}
+  .choices{display:grid;grid-template-columns:1fr 1fr}.choices button{padding:.5rem}
+  .profiles,.research{padding:26px 0}.quizpair{font-size:clamp(.99rem,5vw,1.4rem);display:flex;flex-wrap:wrap;gap:.39rem}.head{margin-bottom:15px}
+  .plot{padding:14px 15px 8px}.plot output{font-size:.85rem}
+}
+@media(max-width:540px){
+  header{font-size:.78rem;padding:13px 0;gap:.4rem}.brand{gap:6px}.brand svg{width:27px;height:27px}
+  nav{gap:.8rem}nav a:last-child{display:none}
+  .legend{font-size:.74rem;gap:4px;flex-wrap:wrap}.scale{font-size:.74rem;gap:5px}.scale i{width:68px}
+  .stage h2{font-size:1.4rem}.topbar{gap:.4rem;padding:14px 14px 0}
+  .turns{gap:4px}.turns button{min-width:35px;min-height:37px;padding:0 .35rem}
+  .controls{padding:17px}.result .row{gap:6px;flex-wrap:wrap}.result{padding-bottom:13px}
+  .badge{font-size:.76rem;padding:.25rem .55rem}.kicker{font-size:.68rem}
+  .value{font-size:1.86rem}.control{margin-top:14px}.presets{margin-top:15px}
+  .links{gap:1rem}.plots{gap:12px}.plot{padding:13px 12px 8px}
+  .challenge{padding:20px 16px}.challenge .kicker{letter-spacing:.095em}
+  .plot strong{font-size:.93rem}.plot .row{gap:7px}.links{font-size:.93rem}
+}
+a svg{margin-left:.25em;vertical-align:-.1em}
+@media(max-width:380px){
+  h1{font-size:10.3vw}.hero .kicker{letter-spacing:.08em;font-size:.64rem}
+  .stage h2{font-size:1.17rem;white-space:nowrap}.turns button{font-size:.77rem;white-space:nowrap}
+  .topbar{padding:12px 10px 0}.legend{padding:0 10px 15px;font-size:.7rem}
+  .scale{font-size:.7rem}.scale i{width:48px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">
+  <svg viewBox="0 0 40 40" fill="none" stroke="#72edcd" stroke-width="1.5" aria-hidden="true">
+   <circle cx="20" cy="20" r="17"/><ellipse cx="20" cy="20" rx="7" ry="17" transform="rotate(38 20 20)"/>
+   <ellipse cx="20" cy="20" rx="7" ry="17" transform="rotate(-38 20 20)"/><circle cx="20" cy="20" r="3" fill="#ffd18b" stroke="none"/>
+  </svg>
+  <span>Atlas Open Mathematics <span class="by">· Albert Tan Sin Hon</span></span>
+ </div>
+ <nav aria-label="Project"><a href="../">← Maths Arcade</a><a href="./Five_Spheres.pdf">Read the paper<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a></nav>
+</header>
+<main>
+<noscript>Enable JavaScript to rotate the surface and play. The paper below contains the derivation.</noscript>
+<section class="hero" aria-labelledby="title">
+ <div>
+  <p class="kicker">General relativity · Interactive experiment</p>
+  <h1 id="title">Five Spheres and the<br><em>Weight of Light</em></h1>
+  <p class="intro">Two light fronts meet at radius 10. Each has radius 9 one affine step before and after. What energy can we assign to the sphere where they meet?</p>
+ </div>
+ <svg class="schematic" viewBox="0 0 450 206" role="img" aria-label="Two radial light rays cross at radius 10. Four other spheres of radius 9 sit one calibrated affine unit before and after the crossing.">
+ <defs>
+  <radialGradient id="glob" cx=".32" cy=".24" r=".81"><stop stop-color="#9ff4e1" stop-opacity=".34"/><stop offset=".72" stop-color="#11506b" stop-opacity=".52"/><stop offset="1" stop-color="#0b2636" stop-opacity=".93"/></radialGradient>
+  <g id="sphere" fill="none" stroke="currentColor" stroke-width="1">
+   <circle r="31" fill="#0b2636"/><circle r="31" fill="url(#glob)"/>
+   <g opacity=".52"><ellipse rx="14" ry="31"/><ellipse rx="25" ry="31"/><ellipse rx="31" ry="11"/>
+   <path d="M-26 -17 Q0 -31 26 -17 Q0 -7 -26 -17 M-26 17 Q0 31 26 17 Q0 7 -26 17"/></g>
+  </g>
+  <marker id="a" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#72edcd"/></marker>
+  <marker id="b" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#ffd18b"/></marker>
+ </defs>
+ <g stroke-width="1.6">
+  <path d="M25 30L425 168" stroke="#72edcd" marker-end="url(#a)"/>
+  <path d="M25 168L425 30" stroke="#ffd18b" marker-end="url(#b)"/>
+ </g>
+ <g color="#72edcd"><use href="#sphere" transform="translate(74 47) rotate(19) scale(.9)"/><use href="#sphere" transform="translate(376 151) rotate(19) scale(.9)"/></g>
+ <g color="#ffd18b"><use href="#sphere" transform="translate(74 151) rotate(-19) scale(.9)"/><use href="#sphere" transform="translate(376 47) rotate(-19) scale(.9)"/></g>
+ <use href="#sphere" color="#efffff" transform="translate(225 99)"/>
+ <g fill="#f8ffff" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="21" stroke="#0b273a" stroke-width="4" paint-order="stroke">
+  <text x="74" y="54">9</text><text x="74" y="158">9</text><text x="225" y="106">10</text><text x="376" y="54">9</text><text x="376" y="158">9</text>
+ </g>
+ <g fill="#c2d6de" text-anchor="middle" font-size="14" font-family="Arial,sans-serif">
+  <text x="74" y="201">Earlier · −1</text><text x="225" y="201">Crossing · 0</text><text x="376" y="201">Later · +1</text>
+ </g>
+ </svg>
+</section>
+<section class="lab" id="lab" aria-label="Interactive energy experiment">
+ <figure class="stage">
+  <div class="row topbar">
+   <h2>Energy surface</h2>
+   <div class="turns">
+    <button id="left" aria-label="Rotate left" title="Rotate left"><svg viewBox="0 0 24 24"><path d="M7 4 3 8l4 4M3 8h10a7 6 0 1 1 0 12H9"/></svg></button>
+    <button id="reset" title="Restore view">Reset view</button>
+    <button id="right" aria-label="Rotate right" title="Rotate right"><svg viewBox="0 0 24 24"><path d="m17 4 4 4-4 4m4-4H11a7 6 0 1 0 0 12h4"/></svg></button>
+   </div>
+  </div>
+  <div class="canvasBox">
+   <canvas id="surface" tabindex="0" role="img" aria-label="Saddle plot of z equals one plus x times y. Drag the mesh or use arrow keys to rotate. Drag the point or use the sliders to set each slope from minus one to plus one."></canvas>
+  </div>
+  <figcaption class="legend"><span>Drag the point or turn the mesh</span><span class="scale">z = 0 <i></i> 2</span></figcaption>
+ </figure>
+ <div class="controls">
+  <div class="result" aria-live="polite" aria-atomic="true">
+   <div class="row"><p class="kicker">Compactness</p><strong class="badge" id="status">Untrapped</strong></div>
+   <div class="value"><em>z</em> = 1 + <em>xy</em> = <span id="z">0.68</span></div>
+   <p id="meaning">One radius grows and the other shrinks.</p>
+  </div>
+  <div class="control x">
+   <span class="row"><label for="x">Ray A · slope x</label><output for="x" id="vx">−0.40</output></span>
+   <input id="x" type="range" min="-100" max="100" value="-40" step="1" aria-label="Ray A slope x">
+   <span class="ticks" aria-hidden="true"><span>−1</span><span>0</span><span>+1</span></span>
+  </div>
+  <div class="control y">
+   <span class="row"><label for="y">Ray B · slope y</label><output for="y" id="vy">+0.80</output></span>
+   <input id="y" type="range" min="-100" max="100" value="80" step="1" aria-label="Ray B slope y">
+   <span class="ticks" aria-hidden="true"><span>−1</span><span>0</span><span>+1</span></span>
+  </div>
+  <div class="presets" aria-label="Sample settings">
+   <button data-pair="100,-100">Flat patch</button>
+   <button data-pair="-100,-100">Future trapped</button>
+   <button data-pair="100,100">Past trapped</button>
+   <button data-pair="0,-80">Marginal</button>
+   <button id="flip" style="grid-column:span 2;color:var(--gold)">Reverse both slopes</button>
+  </div>
+ </div>
+</section>
+<div class="explain">
+ <div>
+  <p class="formula">E = (c⁴R / 2G) (1 + xy)</p>
+  <p class="muted">At R = 10, GE/c⁴ in length units is <strong id="mass">3.4</strong>.</p>
+ </div>
+ <p class="muted">In spherical symmetry under the radial null energy condition, these same readings allow the Misner–Sharp energy <i>E</i> to range from 0 to <i>c</i>⁴<i>R</i>/<i>G</i>. The height <i>z</i> = 2<i>GE</i>/(<i>c</i>⁴<i>R</i>) gives a dimensionless measure of that energy. Here <i>c</i> is the speed of light and <i>G</i> is Newton’s constant.</p>
+</div>
+<section class="profiles" aria-labelledby="shape">
+ <div class="head">
+  <p class="kicker">Behind the result</p>
+  <h2 id="shape">The readings miss the slope</h2>
+  <p class="muted">The two middle dots represent the same sphere. Each dashed tangent gives the slope <i>dr/ds</i> at that sphere. Try <b>Future trapped</b>, then reverse both slopes. The classification changes. Why does the energy stay the same?</p>
+ </div>
+ <div class="plots">
+  <figure class="plot x">
+   <figcaption class="row"><strong>Ray A · radius</strong><output for="x" id="dx">x = −0.40</output></figcaption>
+   <svg id="px" viewBox="0 0 420 206" role="img" aria-label="Radius along ray A"></svg>
+  </figure>
+  <figure class="plot y">
+   <figcaption class="row"><strong>Ray B · radius</strong><output for="y" id="dy">y = +0.80</output></figcaption>
+   <svg id="py" viewBox="0 0 420 206" role="img" aria-label="Radius along ray B"></svg>
+  </figure>
+ </div>
+ <details>
+  <summary>What does a step measure?</summary>
+  <p>A sphere of area <i>A</i> has areal radius √(<i>A</i>/4π). A step measures one unit of affine length <i>s</i> along a radial light ray. Each of the four affine intervals here equals 1. Dividing by the speed of light <i>c</i> gives calibrated affine time. Proper time along a light ray is zero.</p>
+  <p>At the crossing, choose the two future null tangents to have inner product −2 in signature (−,+,+,+). This calibration matters. Rescaling one tangent and inversely rescaling the other preserves the product <i>xy</i> if the affine intervals are also transformed consistently.</p>
+ </details>
+ <details>
+  <summary>Why are these bounds sharp?</summary>
+  <p>Assume spherical symmetry, Einstein gravity, positive radii and the radial null energy condition. Light focusing then makes each radius a concave function of affine length. The earlier average slope is +1 and the later one is −1. Hence each central slope lies between −1 and +1. Their product spans that same interval, so <i>z</i> spans [0, 2].</p>
+  <p>We must also show that the slopes can occur together. The paper constructs local spacetimes with two streams of radial radiation, called null dust. Any pair in this square can occur, including both endpoints of the energy range. No assumption about a regular centre or an entire universe is made.</p>
+  <p>Negative slopes on both future rays mean future trapped. Two positive slopes mean past trapped. If the signs differ the sphere is untrapped. A vanishing slope gives a marginal direction. Reversing both signs leaves the product <i>xy</i> unchanged. None of these local tests locates a global event horizon.</p>
+ </details>
+ <details>
+  <summary>How are the curves drawn?</summary>
+  <p>For either slope <i>d</i> and −1 ≤ <i>s</i> ≤ 1, set <i>w</i> = (8|<i>s</i>| − 1)/7. Use <i>J</i>(<i>w</i>) = 0 for <i>w</i> ≤ 0 and <i>J</i>(<i>w</i>) = <i>w</i> exp(1 − 1/<i>w</i>) otherwise.</p>
+  <p class="math">r(s) = 10 + ds − (1 + d sgn(s)) J(w)</p>
+  <p>The function <i>J</i> is smooth at zero and convex since its second derivative for positive <i>w</i> is exp(1 − 1/<i>w</i>)/<i>w</i>³. These smooth, concave profiles are straight near the crossing. With the flat preset, the construction gives an ordinary flat spacetime near the crossing. The outer portions still need focusing. Zero mass at one sphere alone does not establish flatness.</p>
+ </details>
+</section>
+<section class="challenge" aria-labelledby="quiz">
+ <div class="row"><p class="kicker" id="round">Challenge · 1 of 5</p><span id="score">Score 0 / 5</span></div>
+ <div class="row">
+  <h2 id="quiz">Read the crossing</h2>
+  <div class="quizpair"><span class="x" id="qx"></span> <span class="y" id="qy"></span></div>
+ </div>
+ <p class="muted">Classify the sphere using the two slopes in this challenge.</p>
+ <div class="choices">
+  <button>Untrapped</button><button>Future trapped</button><button>Past trapped</button><button>Marginal</button>
+ </div>
+ <div class="row">
+  <p id="feedback" role="status">Look at the signs of both slopes.</p>
+  <div id="follow" hidden><button id="inspect">Try in lab ↑</button><button id="next">Next round</button></div>
+ </div>
+</section>
+<section class="research">
+ <div>
+  <p class="kicker">Working paper · Awaiting independent review</p>
+  <h2>Five Spheres and the Weight of Light</h2>
+  <p class="muted">Sharp bounds on spherical energy from finite null data</p>
+ </div>
+ <div class="links">
+  <a href="./Five_Spheres.pdf">Paper (PDF)<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
+  <a href="https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross">Proof and code<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
+ </div>
+</section>
+</main>
+<footer><span>Atlas Open Mathematics · Albert Tan Sin Hon · Research prototype with OpenAI Codex assistance</span><a href="../">Back to Maths Arcade</a></footer>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const xInput = $('x'), yInput = $('y');
+const presets = [...document.querySelectorAll('[data-pair]')];
+const fmt = n => (n < 0 ? '−' : n > 0 ? '+' : '') + (Math.abs(n)/100).toFixed(2);
+const numeric = n => n.toFixed(4).replace(/0{1,2}$/, '');
+const tintX = '#72edcd', tintY = '#ffd18b';
+function classify(x,y){
+  if (!x && !y) return ['Doubly marginal','Both rates vanish at this sphere.'];
+  if (!x || !y) return ['Marginal','One rate vanishes at this sphere.'];
+  if (x*y < 0) return ['Untrapped','One radius grows and the other shrinks.'];
+  if (x < 0) return ['Future trapped','Both radii shrink towards the future.'];
+  return ['Past trapped','Both radii grow towards the future.'];
+}
+// The correction and all its derivatives vanish in the first eighth of each arm.
+function radius(s,d){
+  const w=(8*Math.abs(s)-1)/7;
+  return 10+d*s-(1+d*Math.sign(s))*(w<=0 ? 0 : w*Math.exp(1-1/w));
+}
+function profile(id,d,tint){
+  const svg=$('p'+id), X=s=>222+174*s, Y=r=>158-88*(r-9);
+  const coords=(s,r)=>X(s).toFixed(2)+','+Y(r).toFixed(2);
+  let path='';
+  for(let i=-120;i<=120;i++){
+    const s=i/120;
+    path+=(i===-120?'M':'L')+coords(s,radius(s,d));
+  }
+  svg.setAttribute('aria-label','Central slope '+id+' equals '+(d.toFixed(2))+
+    '. Radius 9 at minus one, 10 at zero, 9 at one.');
+  svg.innerHTML=`
+    <defs><linearGradient id="shade${id}" x2="0" y2="1">
+    <stop stop-color="${tint}" stop-opacity=".19"/><stop offset="1" stop-color="${tint}" stop-opacity=".02"/>
+    </linearGradient></defs>
+    <g stroke="#365060" stroke-width="1">
+    ${[9,9.5,10,10.5].map(r=>`<path d="M48 ${Y(r)}H396"/>`).join('')}
+    ${[-1,0,1].map(s=>`<path d="M${X(s)} 26V158"/>`).join('')}
+    </g>
+    <g fill="#bcd1d9" font-family="Arial,sans-serif" font-size="15">
+    ${[9,9.5,10,10.5].map(r=>`<text x="39" y="${Y(r)+5}" text-anchor="end">${r}</text>`).join('')}
+    <g text-anchor="middle"><text x="48" y="181">−1</text><text x="222" y="181">0</text><text x="396" y="181">+1</text>
+    <text x="222" y="202">Affine length s</text></g></g>
+    <path d="${path}Z" fill="url(#shade${id})"/>
+    <path d="${path}" stroke="${tint}" stroke-width="2.9" fill="none"/>
+    <path d="M${coords(-.45,10-.45*d)}L${coords(.45,10+.45*d)}" stroke="#0b2132" stroke-width="3.9" stroke-dasharray="6 5"/>
+    <path d="M${coords(-.45,10-.45*d)}L${coords(.45,10+.45*d)}" stroke="#f1f8ff" stroke-width="1.7" stroke-dasharray="6 5"/>
+    ${[-1,0,1].map(s=>`<circle cx="${X(s)}" cy="${Y(s?9:10)}" r="5.4" fill="#0b2132" stroke="#f7fcff" stroke-width="2.4"/>`).join('')}`;
+}
+
+// Orthographic projection. Fill the quadrilaterals back to front in the viewing
+// direction on the base plane. The axes cross on the surface itself at z=1.
+const canvas=$('surface'), ctx=canvas.getContext('2d');
+const defaultAngle=-.45;
+let angle=defaultAngle, frame=0, marker=null;
+function schedule(){
+  if(!frame) frame=requestAnimationFrame(()=>{frame=0; draw();});
+}
+function colour(z){
+  const stops=[[85,135,237],[83,227,195],[255,207,125]];
+  const i=z<1?0:1, f=z-i;
+  return 'rgb('+stops[i].map((v,j)=>Math.round(v+(stops[i+1][j]-v)*f)).join(',')+')';
+}
+function draw(){
+  const w=canvas.clientWidth,h=canvas.clientHeight;
+  if(!w||!h) return;
+  const ratio=Math.min(window.devicePixelRatio||1,2);
+  canvas.width=Math.round(w*ratio);
+  canvas.height=Math.round(h*ratio);
+  ctx.scale(ratio,ratio);
+  const c=Math.cos(angle),s=Math.sin(angle), n=34;
+  const hor=(x,y)=>x*c-y*s, depth=(x,y)=>x*s+y*c;
+  const rise=.54, tilt=.97;
+  const vert=(x,y,z)=>tilt*depth(x,y)-rise*(z-1);
+  const corners=[[-1,-1],[1,-1],[1,1],[-1,1]];
+  const end=Math.abs(c)+Math.abs(s);
+  const top=Math.min(...corners.map(([x,y])=>vert(x,y,1+x*y)),-.72);
+  const bottom=tilt*end+rise;
+  const sy=(h-55)/(bottom-top), sx=Math.min((w-86)/(2*end),1.86*sy);
+  const project=(x,y,z=1+x*y)=>[w/2+9+sx*hor(x,y),24+sy*(vert(x,y,z)-top)];
+  function line(points,stroke,width=1,dash=[]){
+    ctx.beginPath();
+    for(const [x,y] of points) ctx.lineTo(x,y);
+    ctx.strokeStyle=stroke;
+    ctx.lineWidth=width;
+    ctx.setLineDash(dash);
+    ctx.stroke();
+    ctx.setLineDash([]);
+  }
+  function text(label,x,y,tint='#c9dce5',bold=false){
+    ctx.font=(bold?'bold ':'')+(w<410?12:14)+'px Arial,sans-serif';
+    ctx.textAlign='center';ctx.textBaseline='middle';
+    ctx.lineWidth=4;ctx.strokeStyle='#0a2234';ctx.strokeText(label,x,y);
+    ctx.fillStyle=tint;ctx.fillText(label,x,y);
+  }
+  const grid='#3e687b82';
+  for(let j=-4;j<=4;j++){
+    line([project(-1,j/4,0),project(1,j/4,0)],grid);
+    line([project(j/4,-1,0),project(j/4,1,0)],grid);
+  }
+  const left=corners.reduce((a,b)=>hor(...a)<hor(...b)?a:b);
+  for(const [x,y] of corners) line([project(x,y,0),project(x,y)],'#9bc1d688',1,[4,5]);
+  for(const z of [0,1,2]){
+    const [tx,ty]=project(...left,z);
+    line([[tx-10,ty],[tx,ty]],'#7ea4b8');
+    text(z===2?'z  2':String(z),tx-24,ty);
+  }
+  line([project(...left,0),project(...left,2)],'#7ea4b8');
+  const cells=[];
+  for(let i=0;i<n;i++)for(let j=0;j<n;j++){
+    const x=2*i/n-1,y=2*j/n-1,d=2/n;
+    cells.push({i,j,x,y,d,order:depth(x,y)});
+  }
+  cells.sort((a,b)=>a.order-b.order);
+  ctx.lineJoin='round';
+  for(const {i,j,x,y,d} of cells){
+    const p=[project(x,y),project(x+d,y),project(x+d,y+d),project(x,y+d)];
+    const fill=colour(1+(x+d/2)*(y+d/2));
+    ctx.beginPath();
+    for(const [a,b] of p)ctx.lineTo(a,b);
+    ctx.closePath();ctx.fillStyle=fill;ctx.fill();
+    ctx.strokeStyle=fill;ctx.lineWidth=1;ctx.stroke();
+  }
+  // Along each diagonal the graph is a parabola. The projection is one to
+  // one since tilt/rise > sqrt(2), the largest directional derivative here.
+  for(const sign of [-1,1]){
+    for(let j=-11;j<=11;j++){
+      const offset=j/6;
+      const start=Math.max(-1,-1+offset), finish=Math.min(1,1+offset);
+      const points=[];
+      for(let i=0;i<=48;i++){
+        const t=start+(finish-start)*i/48;
+        points.push(project(t,sign*(t-offset)));
+      }
+      line(points,'#0c314f88',w<410?.8:1.1);
+    }
+  }
+  for(let i=0;i<4;i++){
+    const a=corners[i],b=corners[(i+1)%4];
+    line([project(...a),project(...b)],'#cef7f586',1.1);
+  }
+  for(const [dx,dy,id,tint] of [[1,0,'x',tintX],[0,1,'y',tintY]]){
+    line([project(-dx,-dy),project(dx,dy)],'#0a2539dd',2.4);
+    line([project(-dx,-dy),project(dx,dy)],tint,1.2,[5,4]);
+    for(const sign of [-1,1]){
+      const a=project(sign*dx,sign*dy), b=project(1.13*sign*dx,1.13*sign*dy);
+      line([a,b],tint,1.3);
+      text(id+(sign>0?'=1':'=−1'),b[0],b[1],tint,true);
+    }
+  }
+  const x=xInput.value/100, y=yInput.value/100;
+  const [px,py]=project(x,y);
+  // Given a point on the screen, fix its horizontal coordinate. Intersect
+  // that line with the slope square, then invert the vertical projection.
+  marker={px,py,pairAt:(mx,my)=>{
+    const u=Math.max(-end,Math.min(end,(mx-w/2-9)/sx));
+    let lo=-end,hi=end;
+    for(const [a,b] of [[c*u,s],[-s*u,c]]){
+      if(Math.abs(b)<1e-10)continue;
+      const m=(-1-a)/b,k=(1-a)/b;
+      lo=Math.max(lo,Math.min(m,k));
+      hi=Math.min(hi,Math.max(m,k));
+    }
+    for(let j=0;j<24;j++){
+      const v=(lo+hi)/2;
+      if(project(c*u+s*v,-s*u+c*v)[1]<my)lo=v;
+      else hi=v;
+    }
+    const v=(lo+hi)/2;
+    return [Math.round(100*(c*u+s*v)),Math.round(100*(-s*u+c*v))];
+  }};
+  line([project(x,y,0),[px,py]],'#082338e6',2.5,[5,5]);
+  line([project(x,y,0),[px,py]],'#fff',1.1,[5,5]);
+  ctx.save();ctx.translate(px,py);
+  ctx.shadowColor='#061729';ctx.shadowBlur=8;
+  for(const [r,col] of [[10,'#fff'],[7.7,'#082233'],[4.8,'#ffcf7d']]){
+    ctx.beginPath();ctx.arc(0,0,r,0,2*Math.PI);ctx.fillStyle=col;ctx.fill();
+    ctx.shadowBlur=0;
+  }
+  ctx.restore();
+}
+let drag;
+canvas.addEventListener('pointerdown',e=>{
+  if(!e.isPrimary||!marker)return;
+  const rect=canvas.getBoundingClientRect();
+  const offX=e.clientX-rect.left-marker.px, offY=e.clientY-rect.top-marker.py;
+  canvas.setPointerCapture(e.pointerId);
+  drag={pointer:e.pointerId,start:e.clientX,origin:angle,offX,offY,
+        slide:Math.hypot(offX,offY)<22};
+});
+canvas.addEventListener('pointermove',e=>{
+  if(drag&&drag.pointer===e.pointerId){
+    if(drag.slide){
+      const rect=canvas.getBoundingClientRect();
+      setPair(marker.pairAt(e.clientX-rect.left-drag.offX,e.clientY-rect.top-drag.offY));
+    }else{
+      angle=drag.origin+(e.clientX-drag.start)*2*Math.PI/canvas.clientWidth;
+      schedule();
+    }
+  }
+});
+canvas.addEventListener('lostpointercapture',()=>{drag=null;});
+$('left').onclick=()=>{angle-=Math.PI/8;schedule();};
+$('right').onclick=()=>{angle+=Math.PI/8;schedule();};
+$('reset').onclick=()=>{angle=defaultAngle;schedule();};
+canvas.addEventListener('keydown',e=>{
+  if(['ArrowLeft','ArrowRight','Home'].includes(e.key)){
+    e.preventDefault();
+    $(e.key==='Home'?'reset':e.key==='ArrowLeft'?'left':'right').click();
+  }
+});
+new ResizeObserver(schedule).observe(canvas.parentElement);
+
+function update(){
+  const x=Number(xInput.value), y=Number(yInput.value);
+  const [name,reason]=classify(x,y);
+  $('status').textContent=name;
+  $('meaning').textContent=reason;
+  $('z').textContent=numeric((10000+x*y)/10000);
+  $('mass').textContent=numeric((10000+x*y)/2000);
+  for(const [id,d,tint] of [['x',x,tintX],['y',y,tintY]]){
+    $(id).style.setProperty('--pct',(d+100)/2+'%');
+    $(id).setAttribute('aria-valuetext',fmt(d));
+    $('v'+id).value=fmt(d);
+    $('d'+id).value=id+' = '+fmt(d);
+    profile(id,d/100,tint);
+  }
+  presets.forEach(btn=>btn.setAttribute('aria-pressed',btn.dataset.pair===[x,y].join(',')));
+  schedule();
+}
+function setPair([x,y]){
+  xInput.value=x;
+  yInput.value=y;
+  update();
+}
+$('flip').onclick=()=>setPair([-xInput.value,-yInput.value]);
+for(const slider of [xInput,yInput])slider.addEventListener('input',update);
+for(const btn of presets)btn.onclick=()=>setPair(btn.dataset.pair.split(','));
+update();
+
+// A separate quiz lets readers predict the classification before testing it.
+const cases=[[-40,-80],[0,-70],[65,-35],[80,40],[-100,100],[20,70],[-75,0],[-80,-50],[90,-10],[60,60]];
+const choices=[...document.querySelectorAll('.choices button')];
+let step=0,score=0,deck=[];
+function ask(){
+  if(step===0){
+    deck=cases.slice();
+    for(let j=deck.length-1;j>0;j--){
+      const k=Math.floor(Math.random()*(j+1));
+      [deck[j],deck[k]]=[deck[k],deck[j]];
+    }
+  }
+  const [x,y]=deck[step];
+  $('round').textContent='Challenge · '+(step+1)+' of 5';
+  $('score').textContent='Score '+score+' / 5';
+  $('qx').textContent='x = '+fmt(x);
+  $('qy').textContent='y = '+fmt(y);
+  $('feedback').textContent='Look at the signs of both slopes.';
+  $('follow').hidden=true;
+  for(const btn of choices){btn.disabled=false;btn.className='';}
+}
+for(const btn of choices)btn.onclick=()=>{
+  const [x,y]=deck[step], [answer,reason]=classify(x,y);
+  const ok=btn.textContent===answer;
+  if(ok)score++;
+  for(const other of choices){
+    other.disabled=true;
+    if(other.textContent===answer)other.className='correct';
+  }
+  if(!ok)btn.className='wrong';
+  $('feedback').textContent=(ok?'Correct. ':answer+'. ')+reason+' z = '+numeric(1+x*y/10000)+'.';
+  $('score').textContent='Score '+score+' / 5';
+  $('next').textContent=step===4?'Play again':'Next round';
+  $('follow').hidden=false;
+  $('next').focus({preventScroll:true});
+};
+$('next').onclick=()=>{
+  if(++step===5){step=0;score=0;}
+  ask();
+  choices[0].focus({preventScroll:true});
+};
+$('inspect').onclick=()=>{
+  setPair(deck[step]);
+  $('lab').scrollIntoView();
+  xInput.focus({preventScroll:true});
+};
+ask();
+</script>
+</body>
+</html>
