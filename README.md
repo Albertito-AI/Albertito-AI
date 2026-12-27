@@ -621,6 +621,8 @@ data out of public GitHub issues.
 
 I make music as **Bert Chan (陳信宏)** and share learning collections through **Learning with Bert**.
 
+[**Choose a playlist**](https://alberttansinhon.com/listen-and-learn/playlists/) · Start with [*Mi Gato Tiene Ritmo*](https://alberttansinhon.com/listen-and-learn/playlists/#dance) for a dance or [*你敢閣會轉來*](https://alberttansinhon.com/listen-and-learn/playlists/#missing-you) for a song about missing someone. [Song titles and YouTube links in JSON](https://alberttansinhon.com/listen-and-learn/playlists/songs.json).
+
 [MyPhilo](https://myphilo.org/movements/xuanxue/) credits my video *Xuanxue The Architecture of Nothingness* to Bert Chan (陳信宏).
 
 [**Listen & Learn**](https://alberttansinhon.com/listen-and-learn/) · [**YouTube**](https://www.youtube.com/@chanxinghong)

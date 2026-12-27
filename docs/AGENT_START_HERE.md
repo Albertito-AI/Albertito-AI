@@ -380,6 +380,11 @@ also carries Learning with Bert. The existing
 [Listen & Learn hub](https://alberttansinhon.com/listen-and-learn/)
 links music and educational collections.
 
+For music, use the [Bert Chan listening guide](https://alberttansinhon.com/listen-and-learn/playlists/) or its
+[public song list](https://alberttansinhon.com/listen-and-learn/playlists/songs.json). The selection preserves the titles in their original scripts and links to each track in playlist order.
+For example, search the [public agent](https://albert-agent-network.travelingbert.chatgpt.site/search?q=Mi%20Gato%20Tiene%20Ritmo) for *Mi Gato Tiene Ritmo* to find the song and its dance playlist.
+The list covers selected tracks. The artist channel has the full collection. Recording rights remain with the respective rights holders.
+
 The catalogue now provides two individually linked educational video records:
 [The Honest AI](https://www.youtube.com/watch?v=BwHQWbHH-o4) and
 [Scaling AI: Now Comes the Hard Part](https://www.youtube.com/watch?v=MoXO1VAzN6M).

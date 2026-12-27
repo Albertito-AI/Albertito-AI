@@ -1,0 +1,71 @@
+name: Notify search engines of the Bert Chan listening guide
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/bert-chan-discovery.yml']
+
+# This release sends only public URLs to IndexNow. No checkout or credentials.
+permissions: {}
+jobs:
+  submit:
+    if: github.repository == 'Albertito-AI/Albertito-AI' && github.event.before == '24af1b71cd4f23e51c63715b9a4fccbcecf08728' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [artist, agent]
+    steps:
+      - name: Check public ownership and changed pages before notifying IndexNow
+        env:
+          SOURCE: ${{ matrix.source }}
+        run: |
+          python3 -ISB - <<'PY'
+          import json, os, urllib.request
+          targets = {
+              "artist": ("alberttansinhon.com", "8244236dbe83400f8514827d5ad213e6",
+                         ["/listen-and-learn/playlists/", "/listen-and-learn/playlists/songs.json",
+                          "/listen-and-learn/", "/listen-and-learn/channel/", "/for-agents/", "/llms.txt"]),
+              "agent": ("albert-agent-network.travelingbert.chatgpt.site", "de5bc05014378dd6ccfbda6642e36b3b",
+                        ["/", "/llms.txt", "/.well-known/agent-card.json"]),
+          }
+
+          class DirectOnly(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+
+          http = urllib.request.build_opener(DirectOnly)
+          def read(url):
+              with http.open(url, timeout=15) as page:
+                  if page.status != 200 or page.url != url:
+                      raise ValueError(url)
+                  return page.read(2500000).decode("utf-8")
+
+          host, key, paths = targets[os.environ["SOURCE"]]
+          root = "https://" + host
+          proof = root + "/" + key + ".txt"
+          if read(proof).strip() != key:
+              raise ValueError("Ownership proof did not match")
+          urls = []
+          for path in paths:
+              body = read(root + path)
+              marker = "Bert Chan playlists" if path.endswith("agent-card.json") else "listen-and-learn/playlists/"
+              if marker not in body:
+                  raise ValueError("Missing release marker on " + path)
+              if path.endswith("songs.json"):
+                  songs = json.loads(body)
+                  if songs["track_count"] != 55 or songs["artist"]["handle"] != "@chanxinghong":
+                      raise ValueError("Unexpected song selection")
+              urls.append(root + path)
+              print("Verified", urls[-1], flush=True)
+          payload = dict(host=host, key=key, keyLocation=proof, urlList=urls)
+          request = urllib.request.Request("https://api.indexnow.org/indexnow",
+              data=json.dumps(payload).encode(), headers={"Content-Type": "application/json; charset=utf-8"})
+          with http.open(request, timeout=25) as reply:
+              if reply.status not in (200, 202):
+                  raise ValueError(reply.status)
+              result = f"IndexNow HTTP {reply.status} for {len(urls)} URLs on {host}"
+              print(result, flush=True)
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+                  print(result, file=summary)
+          PY
