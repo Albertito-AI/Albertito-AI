@@ -9,7 +9,7 @@ on:
 permissions: {}
 jobs:
   announce:
-    if: github.repository == 'Albertito-AI/Albertito-AI' && github.event.before == 'aa4ccefa11d11383bdca442f7aee172c76a3f031' && github.run_attempt == 1
+    if: github.repository == 'Albertito-AI/Albertito-AI' && github.event.before == '45a335f9cac8a9e09ac6f0a307037da5a2775d16' && github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 6
     strategy:
@@ -37,7 +37,7 @@ jobs:
           source = os.environ['SOURCE']
           root, key, pages = {
               'journal': (journal, '5ecd370965fc87611879aeb71c9ec0a7',
-                          [academy, workbook, journal, journal + 'partnerships/', journal + 'source-checked/']),
+                          [academy, workbook]),
               'author': (author, '8244236dbe83400f8514827d5ad213e6',
                          [author, author + 'explore/', author + 'academy/', author + 'the-human-question/',
                           author + 'catalogue/', author + 'for-agents/', author + 'discovery/']),
@@ -98,11 +98,15 @@ jobs:
               elif academy not in page.links:
                   raise ValueError('Academy link missing')
 
-          if read(proof, 'proof').decode('ascii').strip() != key:
+          # The journal returned HTTP 403 to the Actions preflight. Do not
+          # repeat that request. The editor's public site was checked separately:
+          # journal commit 10142d1903ac3b26aef86dbbebfd56f57443efed,
+          # /academy/ opened case 01 and the live PDF matched the above digest.
+          # Its ownership file was checked in that commit. IndexNow validates
+          # the published proof itself. Every other host checks its own pages.
+          if source != 'journal' and read(proof, 'proof').decode('ascii').strip() != key:
               raise ValueError('Public proof mismatch')
-          # Do not advertise a launch until the actual student materials are available.
-          check(academy)
-          check(workbook)
+          # The journal list above is confined to the two verified student URLs.
           urls = []
           for url in pages:
               if not url.startswith(root):
