@@ -1,0 +1,80 @@
+name: Notify search engines of Five Spheres V, version 5.1
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/five-spheres-discovery.yml']
+
+# This release sends only public URLs to IndexNow. No checkout or credentials.
+permissions: {}
+jobs:
+  submit:
+    if: github.repository == 'Albertito-AI/Albertito-AI' && github.event.before == '650dea8ec79d0c4a0a5bd709ea516597bc09b446' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [author, agent, arcade, research]
+    steps:
+      - name: Check public ownership and changed pages before notifying IndexNow
+        env:
+          SOURCE: ${{ matrix.source }}
+        run: |
+          python3 -ISB - <<'PY'
+          import hashlib, json, os, urllib.request
+          targets = {
+              "author": ("alberttansinhon.com", "8244236dbe83400f8514827d5ad213e6", "/",
+                         ["", "math-arcade/", "catalogue/", "discovery/", "explore/", "for-agents/",
+                          "catalogue.json", "catalogue/feed.json", "catalogue/feed.xml", "llms.txt"]),
+              "agent": ("albert-agent-network.travelingbert.chatgpt.site", "de5bc05014378dd6ccfbda6642e36b3b",
+                        "/", ["", "llms.txt"]),
+              "arcade": ("atlas-arcade-matches.travelingbert.chatgpt.site", "8e0930635c7fb13cd9023b70dd7db589",
+                         "/", ["", "llms.txt"]),
+              "research": ("albertito-ai.github.io", "e91a01a659084fc8855aa6b973624151", "/Albertito-AI/",
+                           ["math-arcade/five-spheres/dark-sector/", "math-arcade/five-spheres/dark-sector/Five_Spheres_v5_1.pdf",
+                            "math-arcade/", "math-arcade/five-spheres/", "lab/", "maths-arcade-research/", "llms.txt"]),
+          }
+
+          class DirectOnly(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+
+          http = urllib.request.build_opener(DirectOnly)
+          def read(url):
+              with http.open(url, timeout=15) as page:
+                  if page.status != 200 or page.url != url:
+                      raise ValueError(url)
+                  return page.read(2500000)
+
+          host, key, scope, paths = targets[os.environ["SOURCE"]]
+          root = "https://" + host + scope
+          proof = root + key + ".txt"
+          if read(proof).decode("ascii").strip() != key:
+              raise ValueError("Ownership proof did not match")
+          urls = []
+          for path in paths:
+              try:
+                  data = read(root + path)
+                  if path.endswith(".pdf"):
+                      if hashlib.sha256(data).hexdigest() != "605b1f1247c51397b8d4c01067ff704fd630e9232566537558c5601bd06c334f":
+                          raise ValueError("Paper checksum differs")
+                  elif b"dark-sector/" not in data and b"10.5281/zenodo.25700755" not in data:
+                      raise ValueError("Release link absent")
+              except (OSError, ValueError) as error:
+                  print("Skipped", root + path, type(error).__name__, flush=True)
+                  continue
+              urls.append(root + path)
+              print("Verified", urls[-1], flush=True)
+          if not urls:
+              raise ValueError("No verified release pages")
+          payload = dict(host=host, key=key, keyLocation=proof, urlList=urls)
+          request = urllib.request.Request("https://api.indexnow.org/indexnow",
+              data=json.dumps(payload).encode(), headers={"Content-Type": "application/json; charset=utf-8"})
+          with http.open(request, timeout=25) as reply:
+              if reply.status not in (200, 202):
+                  raise ValueError(reply.status)
+              result = f"IndexNow HTTP {reply.status} for {len(urls)} URLs on {host}"
+              print(result, flush=True)
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+                  print(result, file=summary)
+          PY
