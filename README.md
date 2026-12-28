@@ -88,7 +88,7 @@ limitations, contribution routes and reuse terms.
 
 ## Investigate mathematics and make it teachable
 
-**[What can one more measurement tell us?](site/math-arcade/applied-physics/)** Five ATLAS Applied Physics working papers on wireless energy, resonance, travelling clocks, delayed light and electrical diagnostics. [Explore the fifteen contributions](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/) or [run the calculations](site/math-arcade/applied-physics/ATLAS_Research_Edition_1.zip).
+**[What can one more measurement tell us?](site/math-arcade/applied-physics/)** Five ATLAS Applied Physics working papers on wireless energy, resonance, travelling clocks, delayed light and electrical diagnostics. [Explore the fifteen contributions](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/) or [run the calculations](site/math-arcade/applied-physics/ATLAS_Research_Edition_1.zip). [Zenodo edition 1.0 · 10.5281/zenodo.25723371](https://doi.org/10.5281/zenodo.25723371).
 
 **Can two expanding universes agree on five distances while only one accelerates today?** [Try the Five Spheres experiment](https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/dark-sector/), add a sixth observation and [check the working paper, version 5.1](https://doi.org/10.5281/zenodo.25700755). [Proofs and code](https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross/v5).
 
