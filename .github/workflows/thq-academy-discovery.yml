@@ -1,0 +1,140 @@
+name: Announce the THQ Editorial Academy student edition to IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/thq-academy-discovery.yml']
+
+# One release only. All four ownership proofs are already public.
+# No checkout, credentials, external actions, scheduled runs or POST retries.
+permissions: {}
+jobs:
+  announce:
+    if: github.repository == 'Albertito-AI/Albertito-AI' && github.event.before == 'aa4ccefa11d11383bdca442f7aee172c76a3f031' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [journal, author, agent, research]
+    steps:
+      - name: Verify this release and submit only confirmed URLs
+        env:
+          SOURCE: ${{ matrix.source }}
+        run: |
+          python3 -ISB - <<'PY'
+          import hashlib, json, os, re, time
+          from html.parser import HTMLParser
+          from urllib.parse import urljoin, urlsplit
+          from urllib.request import HTTPRedirectHandler, Request, build_opener
+
+          journal = 'https://thehumanquestionjournal.com/'
+          academy = journal + 'academy/'
+          workbook = journal + 'resources/THQ_Academy_Student_Workbook.pdf'
+          digest = '3beb92483b027d23149e384e57a0a68c0255b14d6f407dbe397d321fe36786af'
+          author = 'https://alberttansinhon.com/'
+          research = 'https://albertito-ai.github.io/Albertito-AI/'
+          agent = 'https://albert-agent-network.travelingbert.chatgpt.site/'
+          source = os.environ['SOURCE']
+          root, key, pages = {
+              'journal': (journal, '5ecd370965fc87611879aeb71c9ec0a7',
+                          [academy, workbook, journal, journal + 'partnerships/', journal + 'source-checked/']),
+              'author': (author, '8244236dbe83400f8514827d5ad213e6',
+                         [author, author + 'explore/', author + 'academy/', author + 'the-human-question/',
+                          author + 'catalogue/', author + 'for-agents/', author + 'discovery/']),
+              'agent': (agent, 'de5bc05014378dd6ccfbda6642e36b3b', [agent]),
+              'research': (research, 'e91a01a659084fc8855aa6b973624151',
+                           [research + 'lab/']),
+          }[source]
+          proof = root + key + '.txt'
+          host = urlsplit(root).hostname
+
+          class DirectOnly(HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+
+          class Page(HTMLParser):
+              def __init__(self, url):
+                  super().__init__()
+                  self.base, self.links = url, set()
+
+              def handle_starttag(self, tag, pairs):
+                  attrs = dict(pairs)
+                  if tag == 'meta' and (attrs.get('name') or '').lower() in ('robots', 'googlebot', 'bingbot'):
+                      reject_hidden(attrs.get('content') or '')
+                  if tag == 'base' and attrs.get('href'):
+                      self.base = urljoin(self.base, attrs['href'])
+                  if tag == 'a' and attrs.get('href'):
+                      target = urlsplit(urljoin(self.base, attrs['href']))
+                      self.links.add(target._replace(query='', fragment='').geturl())
+
+          def reject_hidden(value):
+              if re.search(r'\b(?:noindex|none)\b', value, re.I):
+                  raise ValueError('Non-indexable resource')
+
+          http = build_opener(DirectOnly)
+          def read(url, kind):
+              with http.open(Request(url, headers={'Cache-Control': 'no-cache'}), timeout=15) as response:
+                  if response.status != 200 or response.url != url:
+                      raise ValueError('No direct 200 response')
+                  if kind != 'proof':
+                      for header in response.headers.get_all('X-Robots-Tag', []):
+                          reject_hidden(header)
+                  if kind == 'html' and response.headers.get_content_type() != 'text/html':
+                      raise ValueError('Expected HTML')
+                  return response.read(2500000)
+
+          def check(url):
+              if url == workbook:
+                  if hashlib.sha256(read(url, 'pdf')).hexdigest() != digest:
+                      raise ValueError('Student workbook differs')
+                  return
+              html = read(url, 'html').decode('utf-8')
+              page = Page(url)
+              page.feed(html)
+              page.close()
+              if url == academy:
+                  if 'Editorial Academy' not in html or workbook not in page.links:
+                      raise ValueError('Student edition missing')
+              elif academy not in page.links:
+                  raise ValueError('Academy link missing')
+
+          if read(proof, 'proof').decode('ascii').strip() != key:
+              raise ValueError('Public proof mismatch')
+          # Do not advertise a launch until the actual student materials are available.
+          check(academy)
+          check(workbook)
+          urls = []
+          for url in pages:
+              if not url.startswith(root):
+                  raise ValueError('Outside ownership scope')
+              # The Lab may be deploying from this same push. Only retry reads.
+              attempts = 10 if source == 'research' else 1
+              for attempt in range(attempts):
+                  try:
+                      if url not in (academy, workbook):
+                          check(url)
+                  except (OSError, ValueError) as error:
+                      if attempt + 1 < attempts:
+                          time.sleep(12)
+                          continue
+                      print('Skipped', url, type(error).__name__, flush=True)
+                  else:
+                      urls.append(url)
+                      print('Verified', url, flush=True)
+                  break
+          if not urls:
+              raise ValueError('No eligible release pages for ' + host)
+
+          payload = dict(host=host, key=key, keyLocation=proof, urlList=urls)
+          request = Request('https://api.indexnow.org/indexnow',
+                            data=json.dumps(payload).encode('utf-8'),
+                            headers={'Content-Type': 'application/json; charset=utf-8'})
+          with http.open(request, timeout=25) as reply:
+              if reply.status not in (200, 202):
+                  raise ValueError('Unexpected response ' + str(reply.status))
+              result = f'IndexNow HTTP {reply.status} for {len(urls)} URL(s) on {host}'
+              print(result, flush=True)
+              print(f'::notice title=IndexNow::{result}', flush=True)
+              with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+                  print(result, '', *('- ' + url for url in urls), sep='\n', file=summary)
+          PY
