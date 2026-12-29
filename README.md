@@ -88,6 +88,12 @@ limitations, contribution routes and reuse terms.
 
 ## Investigate mathematics and make it teachable
 
+**[ATLAS Nic · The product of two unseen powers](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/#atlas-nic)** · 29 December 2026
+
+Can a charging station prove that one of two deliveries reached 130 milliwatts when it cannot say whether the first reached 100? I show exactly how far two current readings can take us. The **sharp power interval** gives every compatible pair. The **completeness theorem** proves that every universally recoverable function of the pair factors through its product. The **odd returns theorem** extends the question to incomplete networks of measurements. A **four-reading residual identity** explains how a discrepancy can disappear to first order.
+
+[Paper](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/ATLAS_Nic.pdf) · [Interactive laboratory](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/ATLAS_Nic_Lab.html) · [Results by section](site/math-arcade/applied-physics/ATLAS_Nic_Contributions.csv) · [Code and figures](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/ATLAS_Nic_Research.zip) · [Zenodo DOI 10.5281/zenodo.25741563](https://doi.org/10.5281/zenodo.25741563)
+
 **[What can one more measurement tell us?](site/math-arcade/applied-physics/)** Five ATLAS Applied Physics working papers on wireless energy, resonance, travelling clocks, delayed light and electrical diagnostics. [Fifteen contributions](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/) · [Calculations and code](site/math-arcade/applied-physics/ATLAS_Research_Edition_1.zip). [Zenodo edition 1.0 · 10.5281/zenodo.25723371](https://doi.org/10.5281/zenodo.25723371).
 
 **Can two expanding universes agree on five distances while only one accelerates today?** [Try the Five Spheres experiment](https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/dark-sector/), add a sixth observation and [check the working paper, version 5.1](https://doi.org/10.5281/zenodo.25700755). [Proofs and code](https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross/v5).

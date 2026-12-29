@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/ATLAS_Nic_Lab.html">
+<title>What the transmitter knows | ATLAS Nic</title>
+<meta name="author" content="Albert Tan Sin Hon">
+<meta name="description" content="An interactive proof of the exact range of received powers consistent with two input readings on a passive reciprocal link.">
+<style>
+:root{--ink:#112e3d;--dim:#465e69;--sea:#00665c;--cyan:#6ddac3;--gold:#ab4d1e;--mint:#e5f4ee;--pale:#f9eee6;--line:#c5d4d2;--navy:#123545;--clay:#b64e21;--sky:#506988;--paper:#fffefa}
+*{box-sizing:border-box}html{font:16px/1.5 "Segoe UI",Arial,sans-serif;color:var(--ink);background:#eff3f0;font-variant-numeric:tabular-nums}body,h1,h2,h3,figure,p{margin:0}main,.wrap{width:min(1060px,94%);margin:auto}
+header{background:var(--ink);border-top:5px solid var(--cyan);color:#fffefa;padding:20px 0 30px}
+.top,footer,.row,.controls,.preset,.legend,.scale,.result{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.top{font-size:.88rem;color:#deeceb;border-bottom:1px solid #45606a;padding-bottom:14px}
+.kicker{font-weight:700;font-size:.76rem;letter-spacing:.135em;text-transform:uppercase;color:var(--sea)}.top b{color:var(--cyan);font-size:1rem;letter-spacing:.07em}
+h1,h2,.serif,.math{font-family:Georgia,'Times New Roman',serif;font-weight:400}h1{font-size:clamp(2.15rem,5.2vw,3.6rem);letter-spacing:-.039em;line-height:1.03;margin:26px 0 13px}header p{font:clamp(1.06rem,2.1vw,1.32rem)/1.37 Georgia,serif;color:#e4efea;max-width:850px}h2{margin:.28em 0 .46em;line-height:1.1;font-size:clamp(1.74rem,3.25vw,2.27rem);letter-spacing:-.028em}h3{font-size:1.04rem;margin-bottom:7px;line-height:1.3}
+section{margin:22px 0;padding:clamp(20px,3vw,34px);border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+p+p{margin-top:10px}p{max-width:84ch}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3.4vw,38px);align-items:start}.two>*{min-width:0}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:.94rem;margin:13px 0}th,td{border-bottom:1px solid var(--line);padding:10px 3px}th{color:var(--dim);font-weight:600;font-size:.84rem}td:first-child,th:first-child{text-align:left}td:last-child{color:var(--sea);font-weight:bold}
+.note,.caption,figcaption,footer,.legend{font-size:.875rem;color:var(--dim);line-height:1.45}.math{font-size:clamp(1.04rem,2vw,1.3rem);margin:12px 0;line-height:1.45}.focus{background:var(--mint);border-left:4px solid var(--sea);padding:16px 17px;margin:16px 0 0}.focus .math{font-size:clamp(1.12rem,2.5vw,1.54rem);margin:0 0 5px}
+strong{font-weight:700}.label{font-size:.78rem;letter-spacing:.03em;font-weight:700;color:var(--dim)}.accent{color:var(--sea)}.accentB{color:var(--gold)}
+small{font-size:.84rem}.sub{padding-top:20px;border-top:1px solid var(--line);margin-top:24px}
+.controls{padding:12px 0 7px}.preset{gap:6px;justify-content:flex-start}.preset button{cursor:pointer;min-height:38px;color:var(--sea);border:1px solid #96b7ac;padding:7px 11px;background:var(--paper);font:600 .88rem/1.22 "Segoe UI",Arial,sans-serif;border-radius:6px}button[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:white}.preset button:hover{box-shadow:0 0 0 2px var(--cyan)}
+:focus-visible{outline:3px solid #ba571a;outline-offset:4px}
+input[type=range]{accent-color:var(--sea);width:100%;display:block;cursor:pointer;margin:0;min-height:32px}output{font-weight:bold;color:var(--sea)}.scale{font-size:.8rem;color:var(--dim)}label{font-weight:600}.readline{font-size:.93rem;margin-top:11px}
+.legend{justify-content:flex-start;gap:6px 15px;margin:14px 0}.legend i{display:inline-block;width:11px;height:11px;vertical-align:baseline;margin-right:5px}
+.strip{display:flex;height:22px;background:#e2eae6;border-radius:3px;overflow:hidden;margin:5px 0 9px}.strip i{display:block}.load{background:var(--sea)}.primary{background:var(--sky)}.secondary{background:var(--clay)}.power{padding:8px 0}.power .row{font-size:.92rem}.power b{font-weight:700;font-size:1.15rem;color:var(--sea)}
+.losses{color:var(--dim);font-size:.84rem;display:flex;gap:5px 16px;flex-wrap:wrap}.big{font-size:1.26rem;font-weight:600;color:var(--sea)}
+svg{width:100%;height:auto;display:block;font-family:"Segoe UI",Arial,sans-serif}.plot{border:1px solid var(--line);border-radius:8px;padding:16px;background:#f8fbf8}.plot h3{margin-bottom:3px}.plot figcaption{margin-top:9px}.proof{font:1.07rem/1.46 Georgia,serif}.proof h3{font:700 1.04rem/1.3 "Segoe UI",Arial,sans-serif}.proof .math{text-align:center;background:#eff4f1;padding:10px 7px;border-radius:5px;color:var(--ink)}.proof h3:not(:first-child){margin-top:22px}
+.measure{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin:14px 0 11px}.measure .row{font-size:.97rem}.measure .preset{margin-top:5px}
+.result{margin-top:9px;background:var(--mint);padding:10px 13px;border-radius:5px;color:var(--sea);font-size:.9rem}.result.shared{color:#873911;background:var(--pale)}
+#pointText{font-size:.95rem;font-weight:600;color:var(--sea)}.bounds{font-size:.94rem;margin-top:13px}
+footer{padding:0 0 25px}footer b{color:var(--ink)}.gtitle{fill:var(--dim);font-weight:600}
+sup,sub{font-size:.7em;line-height:0}noscript{display:block;background:#fbefd0;padding:16px}
+@media(max-width:845px){.two{grid-template-columns:1fr;gap:18px}.plot{max-width:630px;width:100%;margin:auto}.measure{grid-template-columns:1fr 1fr}section{margin:14px 0}.sub{margin-top:20px}.top{font-size:.8rem}header{padding-bottom:24px}}
+@media(max-width:540px){html{font-size:15px}main,.wrap{width:94%}section{padding:17px 14px}.top{gap:3px 9px}.top span{font-size:.8rem}header{padding-top:14px}h1{margin-top:18px}.measure{grid-template-columns:1fr;gap:6px}.preset button{font-size:.84rem;padding:7px 9px;min-height:39px}.plot{padding:11px 8px}.proof .math{font-size:1.06rem}.legend{gap:6px 10px;font-size:.79rem}.losses{gap:3px 9px}.focus{padding:12px}.caption{font-size:.8rem}table{font-size:.88rem}th{font-size:.77rem}.power b{font-size:1.08rem}.controls{align-items:stretch;flex-direction:column}.controls .preset{gap:5px}footer{font-size:.8rem}.row{gap:3px 8px}}
+@media print{@page{size:A4;margin:13mm}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}html{font-size:13px;background:white}main,.wrap{width:100%}header{padding:6px 15px 15px}h1{font-size:30pt;margin:12px 0 6px}.top{padding-bottom:6px}header p{font-size:13pt}section{margin:12px 0 0;padding:13px 14px;border-radius:0}section:not(:first-of-type){break-before:page}.two{grid-template-columns:1fr;gap:17px}.proof{font-size:13pt}.sub{margin-top:16px;padding-top:12px}.controls{padding:6px 0 2px;flex-direction:row}.preset,.scale,input[type=range]{display:none}.plot{max-width:100%;padding:9px}.plot svg{max-height:225px}.power{padding:4px 0}.strip{height:15px;margin:4px 0}.legend{margin:8px 0}.measure{grid-template-columns:1fr 1fr}.focus{margin-top:6px;padding:10px}.plot figcaption{margin-top:4px}table{margin:7px 0}th,td{padding:6px 3px}footer{margin-top:10px}.result{padding:6px 10px} .two{grid-template-columns:1fr 1fr;gap:17px} .proof{font-size:11pt;line-height:1.33} section:first-of-type .sub, section:last-of-type .two{margin-top:23px} section:first-of-type .two:first-child{grid-template-columns:1.09fr 1fr}.plot svg{max-height:220px} .proof h3{font-size:12pt} section:last-of-type .two:first-of-type{margin-bottom:20px} .math{font-size:11.2pt} .top,.caption,figcaption,th,td,.legend,.note,footer,.losses,.label{font-size:9.5pt} header{padding:14px 16px 22px} h2{font-size:22pt} .sub{padding-top:21px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="top"><b>ATLAS Nic</b><span>Applied Physics &nbsp; / &nbsp; Albert Tan Sin Hon</span></div>
+<h1>What the transmitter knows</h1>
+<p>A charger keeps two current readings. The receiver keeps none. How much power reached the load? The log gives an exact answer to a question about both deliveries together.</p>
+</div></header>
+<main>
+<noscript>The figures use JavaScript to calculate the changing values. The analytical proof and comparison table are available below.</noscript>
+<section aria-labelledby="record">
+<div class="two">
+<div>
+<div class="kicker">01 &nbsp; / &nbsp; The observation</div>
+<h2 id="record">One log, many circuits</h2>
+<p>The same transmitter drives both loads at one volt at a fixed frequency. The currents are in phase with the voltage. All magnitudes are root mean square values.</p>
+<table aria-label="The two fixed entries in the transmitter log">
+<thead><tr><th>Load</th><th>Input impedance</th><th>Current</th><th>Input power</th></tr></thead>
+<tbody><tr><td>2 Ω</td><td>4 Ω</td><td>0.25 A</td><td>250 mW</td></tr><tr><td>10 Ω</td><td>2 Ω</td><td>0.50 A</td><td>500 mW</td></tr></tbody>
+</table>
+<div class="focus"><div class="math">P(2) × P(10) = 5/256 W²</div>
+<p>The two useful powers have a fixed geometric mean of <strong>139.75 mW</strong> to two decimal places. Each power can vary.</p></div>
+</div>
+<div>
+<div class="kicker">02 &nbsp; / &nbsp; One compatible circuit</div>
+<h2>Where the watts go</h2>
+<div class="row"><label for="s">Secondary winding, <i>s</i></label><output class="big" id="sv" for="s">1.00 Ω</output></div>
+<input id="s" type="range" min="0" max="6" step="0.01" value="1">
+<div class="scale"><span>0 Ω</span><span>3 Ω</span><span>6 Ω</span></div>
+<div class="controls"><div class="preset" role="group" aria-label="Alternative circuits">
+<button type="button" data-s="0">0 Ω</button><button type="button" data-s="1">A · 1 Ω</button><button type="button" data-s="3">B · 3 Ω</button><button type="button" data-s="6">6 Ω</button></div></div>
+<div class="readline">Primary winding &nbsp;<strong id="rv"></strong> &nbsp; · &nbsp; <i>q</i> = <strong id="qv"></strong></div>
+<p class="note">Each setting represents a different link. The two winding resistances and the magnetic coupling vary together so that both log entries stay fixed. The squared mutual reactance is <i>q</i> = (ωM)².</p>
+</div>
+</div>
+<div class="two sub">
+<div><h3>How each delivery divides</h3>
+<div class="legend"><span><i class="load"></i>Useful power</span><span><i class="primary"></i>Primary loss</span><span><i class="secondary"></i>Secondary loss</span></div>
+<div id="power2" class="power">
+<div class="row"><strong>2 Ω &nbsp; · &nbsp; 250 mW in</strong><b id="p2"></b></div>
+<div class="strip" aria-hidden="true"><i class="load"></i><i class="primary"></i><i class="secondary"></i></div>
+<div class="losses"><span id="u2"></span><span id="v2"></span></div></div>
+<div id="power10" class="power">
+<div class="row"><strong>10 Ω &nbsp; · &nbsp; 500 mW in</strong><b id="p10"></b></div>
+<div class="strip" aria-hidden="true"><i class="load"></i><i class="primary"></i><i class="secondary"></i></div>
+<div class="losses"><span id="u10"></span><span id="v10"></span></div></div>
+<p class="note">The bars share a 500 mW scale. Grey marks unused space. The displayed powers are rounded separately.</p>
+<div class="focus"><h3>The same log can conceal a reversal</h3>
+<p>At 2 Ω, A delivers 114.58 mW and B delivers 81.25 mW. At 10 Ω, B leads with 240.38 mW against A’s 170.45 mW. Either circuit fits the transmitter’s account exactly.</p></div>
+</div>
+<figure class="plot">
+<h3>All possible pairs of useful powers</h3>
+<svg id="curve" role="img" viewBox="0 0 442 264" aria-label="A decreasing curve from 62.50 and 312.50 to 156.25 and 125.00 milliwatts."></svg>
+<div id="pointText" aria-live="polite"></div>
+<figcaption>Each point on the curve is possible. Every point outside it is excluded for a fixed linear passive reciprocal link with a finite impedance matrix and these exact readings.</figcaption>
+</figure>
+</div>
+</section>
+<section aria-labelledby="proof">
+<div class="kicker">03 &nbsp; / &nbsp; Proof</div>
+<h2 id="proof">Why the curve stops at both ends</h2>
+<div class="two proof">
+<div>
+<h3>Reciprocity fixes the product</h3>
+<p>At each load <i>r</i> I write the currents into the two ports as a column i<sub>r</sub> = (I<sub>r</sub>, J<sub>r</sub>)<sup>T</sup> and the terminal voltages as v<sub>r</sub> = (V, −rJ<sub>r</sub>)<sup>T</sup>. The minus sign follows from directing both currents into the link. In the sinusoidal steady state these complex numbers record magnitude and phase.</p>
+<p>For both loads, v<sub>r</sub> = Z i<sub>r</sub> with the same matrix Z. By reciprocity Z<sup>T</sup> = Z, so v<sub>a</sub><sup>T</sup> i<sub>b</sub> = v<sub>b</sub><sup>T</sup> i<sub>a</sub> using the ordinary transpose. Expanding gives</p>
+<div class="math">V(I<sub>a</sub> − I<sub>b</sub>) = (b − a)J<sub>a</sub>J<sub>b</sub>.</div>
+<p>As useful power is P(r) = r|J<sub>r</sub>|², the squared magnitude of this identity yields</p>
+<div class="math">P(a)P(b) = ab V² |I<sub>a</sub> − I<sub>b</sub>|² / (b − a)².</div>
+<p>Here <i>a</i> = 2, <i>b</i> = 10, V = 1 and |I<sub>a</sub> − I<sub>b</sub>| = 1/4 in the respective units of ohms, volts and amperes. The product is 20/(16 × 64) = 5/256 in squared watts. In general, subtracting current magnitudes would discard their relative phase.</p>
+</div>
+<div>
+<h3>Passivity limits the individual powers</h3>
+<p>The Hermitian part H = (Z + Z<sup>†</sup>)/2 is positive semidefinite, since a passive link cannot produce net power. The dagger means conjugate transpose. With <i>x</i> = P(2) and <i>y</i> = P(10) in watts, the diagonal entries of the matrix of losses (i<sub>r</sub><sup>†</sup> H i<sub>t</sub>) for the two settings are 1/4 − x and 1/2 − y.</p>
+<p>Its off-diagonal entry is (3/4 − 12 J<sub>2</sub><sup>*</sup>J<sub>10</sub>)/2, where the star denotes complex conjugation. Its magnitude is at least 3/16 because |J<sub>2</sub>J<sub>10</sub>| = 1/32. A non-negative determinant therefore requires</p>
+<div class="math">(1/4 − x)(1/2 − y) ≥ 9/256.</div>
+<p>Substituting y = 5/(256x) and multiplying through by 2x gives (x − 1/16)(5/32 − x) ≥ 0. Thus the exact candidate interval for <i>x</i> is</p>
+<div class="math">1/16 ≤ x ≤ 5/32.</div>
+<p>Non-negative losses alone would give a wider interval. The same link must be passive for every combination of the two current states.</p>
+</div>
+</div>
+<div class="sub proof">
+<h3>Every point can occur</h3>
+<p>Two series loops at resonance attain the whole interval. In ohms, their winding resistances are <i>s</i> and R = (6 − s)/4, where 0 ≤ s ≤ 6. With q = (2 + s)(10 + s)/4 in squared ohms, the input impedance z(r) = R + q/(r + s) gives 4 Ω and 2 Ω at the two loads throughout. At one volt the useful power in watts is r q / [(r + s)² z(r)²]. Hence</p>
+<div class="math">P(2) = (10 + s)/[32(2 + s)] &nbsp; and &nbsp; P(10) = 5(2 + s)/[8(10 + s)].</div>
+<p>The first power decreases continuously from 5/32 to 1/16 as <i>s</i> rises. The second increases from 1/8 to 5/16. The endpoints allow a winding with zero resistance. In this two-loop family, strictly positive winding resistances give the open interval.</p>
+</div>
+</section>
+<section aria-labelledby="third">
+<div class="kicker">04 &nbsp; / &nbsp; A third reading</div>
+<h2 id="third">Which load separates A from B?</h2>
+<p>For this comparison the equipment record narrows the possibilities to A and B. The two original readings remain exact. Only the third input impedance reading carries a bounded error.</p>
+<div class="measure">
+<div><div class="row"><label for="c">Third load, c</label><output id="cv" for="c"></output></div>
+<input id="c" type="range" min="2" max="10" step=".01" value="4">
+<div class="preset" role="group" aria-label="Third load presets"><button type="button" data-c="4">4 Ω</button><button type="button" data-c="6">6 Ω</button></div>
+</div>
+<div><div class="row"><label for="err">Error bound, e</label><output id="ev" for="err"></output></div>
+<input id="err" type="range" min="0" max=".1" step=".001" value=".08">
+<div class="preset" role="group" aria-label="Error presets"><button type="button" data-err="0">Exact</button><button type="button" data-err=".08">±0.08 Ω</button></div>
+</div>
+</div>
+<div class="two">
+<figure class="plot">
+<h3>Separation of the predicted readings</h3>
+<svg id="spread" viewBox="0 0 442 246" role="img" aria-label="The difference between the two predicted impedances versus load."></svg>
+<figcaption>The green curve is the difference W(c). Where it rises above the broken line at 2e, the two possible reading intervals are disjoint.</figcaption>
+</figure>
+<figure class="plot">
+<h3>What the meter could display</h3>
+<svg id="bands" viewBox="0 0 442 188" role="img" aria-label="The intervals for readings from A and B."></svg>
+<div id="status" class="result" role="status"></div>
+<figcaption>Each line extends from the lowest to the highest possible reading for its circuit. Both intervals include their endpoints.</figcaption>
+</figure>
+</div>
+<div class="two sub">
+<div>
+<h3>Two settings at ±0.08 Ω</h3>
+<table aria-label="Fixed comparison at plus or minus 0.08 ohms">
+<thead><tr><th>Load</th><th>z<sub>A</sub> (Ω)</th><th>z<sub>B</sub> (Ω)</th><th>W (Ω)</th><th>Intervals</th></tr></thead>
+<tbody>
+<tr><td>4 Ω</td><td>2.9000</td><td>3.0714</td><td>0.1714</td><td>Disjoint</td></tr>
+<tr><td>6 Ω</td><td>2.4286</td><td>2.5556</td><td>0.1270</td><td style="color:var(--gold)">Overlap</td></tr>
+</tbody></table>
+<p>Moving from 6 Ω to 4 Ω increases the separation by exactly 35%. The gain measures how readily a meter can distinguish these two particular circuits.</p>
+</div>
+<div>
+<h3>The exact decision boundary</h3>
+<p>With all impedances in ohms, subtracting the two predictions gives</p>
+<div class="math">W(c) = (c − 2)(10 − c) / [2(c + 1)(c + 3)].</div>
+<p>Its maximum lies at (17 + √2145)/16 ≈ 3.957 Ω. The two intervals are disjoint precisely when W(c) &gt; 2e. At equality they share one reading. Even a small positive error can leave nearby members of the continuous family indistinguishable.</p>
+</div>
+</div>
+</section>
+<footer><b>Albert Tan Sin Hon &nbsp; / &nbsp; ATLAS Nic</b><span>Observational Identity &nbsp; · &nbsp; Calculated examples</span></footer>
+</main>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const f = (v, digits=2) => v.toFixed(digits);
+const set = (id, value) => {el(id).textContent=value};
+const colours={ink:'#112e3d',dim:'#465e69',sea:'#00665c',gold:'#ab4d1e',grid:'#cfdbd6',paper:'#f8fbf8'};
+function svgText(x,y,str,anchor='middle',fill=colours.dim,size=14,bold=false){
+ return '<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" fill="'+fill+'" font-size="'+size+'" font-weight="'+(bold?700:400)+'">'+str+'</text>';
+}
+function line(x1,y1,x2,y2,stroke=colours.grid,width=1,dash=false){
+ return '<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+stroke+'" stroke-width="'+width+'"'+(dash?' stroke-dasharray="5 4"':'')+'/>';
+}
+function dot(x,y,r,fill=colours.ink){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+colours.paper+'" stroke-width="2"/>'}
+function path(points,stroke=colours.sea,width=3){
+ return '<polyline points="'+points.map(p=>p.map(x=>f(x,3)).join(',')).join(' ')+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" fill="none"/>';
+}
+function preset(id,v){
+ document.querySelectorAll('[data-'+id+']').forEach(btn=>btn.setAttribute('aria-pressed',String(+btn.dataset[id]===v)));
+}
+const z=(s,r)=>(6-s)/4+(2+s)*(10+s)/(4*(r+s));
+const spread=c=>(c-2)*(10-c)/(2*(c+1)*(c+3));
+const watts=(s,r)=>r*(2+s)*(10+s)/(4*(r+s)**2*z(s,r)**2);
+function renderFamily(){
+ const s=+el('s').value,R=(6-s)/4,q=(s+2)*(s+10)/4;
+ preset('s',s);
+ set('sv',f(s)+' Ω');set('rv',f(R,4)+' Ω');set('qv',f(q,4)+' Ω²');
+ for(const r of [2,10]){
+   const p=watts(s,r)*1000,u=1000*R/z(s,r)**2,v=p*s/r;
+   set('p'+r,f(p)+' mW useful');set('u'+r,'Primary '+f(u)+' mW');set('v'+r,'Secondary '+f(v)+' mW');
+   el('power'+r).querySelectorAll('.strip i').forEach((b,j)=>b.style.width=[p,u,v][j]/5+'%');
+ }
+ const px=watts(s,2)*1000,py=watts(s,10)*1000;
+ set('pointText','P(2) = '+f(px)+' mW   ·   P(10) = '+f(py)+' mW');
+ const x=t=>53+(t-62.5)/93.75*357,y=t=>216-(t-125)/187.5*177;
+ let g=svgText(8,17,'Power at 10 Ω (mW)','start',colours.dim,14,true);
+ for(const v of [125,175,225,275,312.5])g+=line(53,y(v),410,y(v))+svgText(44,y(v)+5,v,'end');
+ for(const v of [62.5,85,110,135,156.25])g+=line(x(v),39,x(v),216)+svgText(x(v),236,v);
+ g+=svgText(230,259,'Power at 2 Ω (mW)','middle',colours.dim,14,true);
+ g+=path(Array.from({length:201},(_,i)=>{const t=62.5+93.75*i/200;return [x(t),y(5e6/(256*t))]}));
+ for(const v of [0,1,3,6]){
+   const X=x(watts(v,2)*1000),Y=y(watts(v,10)*1000);
+   g+=dot(X,Y,5,colours.sea);
+   g+=svgText(v===0?X-2:X+13,Y-(v===6?-4:14),v===1?'A':v===3?'B':'s = '+v+' Ω',v===0?'end':'start',colours.sea,15,true);
+ }
+ g+=line(53,y(py),x(px),y(py),colours.ink,1.4,true)+line(x(px),216,x(px),y(py),colours.ink,1.4,true)+dot(x(px),y(py),7,colours.gold);
+ el('curve').innerHTML=g;
+ el('curve').setAttribute('aria-label','For a secondary resistance of '+f(s)+' ohms, the useful powers are '+f(px)+' and '+f(py)+' milliwatts. They lie on a decreasing curve with fixed product.');
+}
+function renderTest(){
+ const c=+el('c').value,e=+el('err').value,w=spread(c),A=z(1,c),B=z(3,c);
+ const C=Math.round(c*100),E=Math.round(e*1000);
+ // Integer comparison for every available setting, including a shared endpoint.
+ const test=1000*(C-200)*(1000-C)-4*E*(C+100)*(C+300);
+ const mag=Math.abs(w-2*e);
+ const kind=test>0?'Disjoint':test===0?'One shared reading':'Overlap';
+ preset('c',c);preset('err',e);set('cv',f(c)+' Ω');set('ev','±'+f(e,3)+' Ω');
+ const x=v=>49+(v-2)/8*373,y=v=>198-v/.2*161;
+ let g=svgText(8,17,'Difference in impedance (Ω)','start',colours.dim,14,true);
+ for(let j=0;j<=4;j++){const v=j/20;g+=line(49,y(v),422,y(v))+svgText(40,y(v)+5,f(v),'end')}
+ for(let r=2;r<=10;r++)g+=svgText(x(r),218,r);
+ g+=svgText(234,241,'Third load (Ω)','middle',colours.dim,14,true);
+ g+=path(Array.from({length:321},(_,j)=>[x(2+j/40),y(spread(2+j/40))]));
+ g+=line(49,y(2*e),422,y(2*e),colours.gold,2,true);
+ g+=line(x(c),198,x(c),y(w),colours.ink,1.5,true)+dot(x(c),y(w),6);
+ el('spread').innerHTML=g;el('spread').setAttribute('aria-label','Third load '+f(c)+' ohms. Predicted separation '+f(w,5)+' ohms. Twice the error bound '+f(2*e,3)+' ohms.');
+ const mid=(A+B)/2,span=Math.max(.12,w+2*e+.06);
+ const xx=v=>220+(v-mid)*387/span;
+ g='';
+ for(const [label,v,h,col] of [['A',A,48,colours.sea],['B',B,113,colours.gold]]){
+  g+=svgText(9,h-18,label+'    '+f(v,4)+' Ω','start',col,15,true)+svgText(429,h-18,'['+f(v-e,4)+', '+f(v+e,4)+'] Ω','end',col,14);
+  g+=line(26,h,414,h)+line(xx(v-e),h,xx(v+e),h,col,6)+dot(xx(v),h,6,col);
+  for(const value of [v-e,v+e])g+=line(xx(value),h-8,xx(value),h+8,col,2);
+ }
+ g+=line(xx(A+e),59,xx(A+e),101,colours.dim,1,true)+line(xx(B-e),59,xx(B-e),101,colours.dim,1,true);
+ for(const v of [mid-.4*span,mid,mid+.4*span])g+=line(xx(v),134,xx(v),140,colours.dim)+svgText(xx(v),156,f(v,3));
+ g+=line(26,134,414,134,colours.dim)+svgText(220,182,'Input impedance (Ω)','middle',colours.dim,14,true);
+ el('bands').innerHTML=g;
+ el('bands').setAttribute('aria-label','Circuit A from '+f(A-e,5)+' to '+f(A+e,5)+' ohms. Circuit B from '+f(B-e,5)+' to '+f(B+e,5)+' ohms. '+kind+'.');
+ el('status').className='result'+(test>0?'':' shared');
+ const detail=test===0?'W = 2e':(test>0?'Gap ':'Shared width ')+(mag<.00005?'&lt;0.00005':f(mag,4))+' Ω';
+ el('status').innerHTML='<strong>'+kind+'</strong><span>'+detail+'</span>';
+}
+for(const variable of ['s','c','err']){
+ const redraw=variable==='s'?renderFamily:renderTest;
+ el(variable).addEventListener('input',redraw);
+ document.querySelectorAll('[data-'+variable+']').forEach(btn=>btn.addEventListener('click',()=>{el(variable).value=btn.dataset[variable];redraw()}));
+}
+renderFamily();renderTest();
+</script>
+</body></html>
