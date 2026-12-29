@@ -88,6 +88,12 @@ limitations, contribution routes and reuse terms.
 
 ## Investigate mathematics and make it teachable
 
+**[ATLAS Nic II · When one reading can be wrong](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/#atlas-nic-ii)** · 29 December 2026
+
+One report can be wrong by any amount. The ratio of two gains still has a sharp error bound, even when neither individual log gain has a finite one. In a two-hub array with six peripheral receivers, seven extra comparisons attain the best accuracy. Keeping the original three pairs costs an eighth.
+
+[Paper](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/ATLAS_Nic_II.pdf) · [Interactive laboratory](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/ATLAS_Nic_II_Lab.html) · [Nine results](site/math-arcade/applied-physics/ATLAS_Nic_II_Contributions.csv) · [Calculations and code](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/ATLAS_Nic_II_Research.zip) · [Zenodo DOI 10.5281/zenodo.25753908](https://doi.org/10.5281/zenodo.25753908)
+
 **[ATLAS Nic · The product of two unseen powers](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/#atlas-nic)** · 29 December 2026
 
 Can a charging station prove that one of two deliveries reached 130 milliwatts when it cannot say whether the first reached 100? I show exactly how far two current readings can take us. The **sharp power interval** gives every compatible pair. The **completeness theorem** proves that every universally recoverable function of the pair factors through its product. The **odd returns theorem** extends the question to incomplete networks of measurements. A **four-reading residual identity** explains how a discrepancy can disappear to first order.

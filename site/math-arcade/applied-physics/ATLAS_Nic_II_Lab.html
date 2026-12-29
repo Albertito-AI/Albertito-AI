@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When one reading can be wrong | ATLAS Nic II</title>
+<meta name="author" content="Albert Tan Sin Hon">
+<meta name="description" content="The exact cost of one unreliable pairwise measurement. A laboratory on odd closed walks, instrument gains and the geometry of two competing explanations.">
+<style>
+:root{--ink:#102f40;--muted:#47606b;--sea:#00645d;--teal:#00776a;--line:#c7d7d4;--mint:#e5f4ee;--rust:#a73f1c;--pale:#fbede6;--blue:#305698;--paper:#fffefa;--cream:#f1f5f2}
+*{box-sizing:border-box}
+html{font:16px/1.48 "Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--cream);font-variant-numeric:tabular-nums}
+body,h1,h2,h3,figure,p,fieldset{margin:0}
+main,.wrap{max-width:1100px;width:94%;margin:auto}
+header{background:var(--ink);color:white;border-top:5px solid #72dcc7;padding:17px 0 26px}
+.top,.line,.legend,footer,.spread{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.top{font-size:.87rem;color:#deeceb;border-bottom:1px solid #496573;padding-bottom:13px}
+.top b{color:#88e9d6;letter-spacing:.09em;font-size:.98rem}
+h1,h2,.figure,.math{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+h1{font-size:clamp(2.1rem,5.3vw,3.55rem);line-height:1.04;letter-spacing:-.038em;margin:22px 0 11px}
+header p{color:#e8f2f2;max-width:78ch;font:clamp(1.11rem,2vw,1.28rem)/1.4 Georgia,serif}
+h2{font-size:clamp(1.65rem,3.3vw,2.2rem);line-height:1.13;letter-spacing:-.025em;margin:.24em 0 .36em}
+h3{line-height:1.26;font-size:1.05rem;margin-bottom:7px}
+section{padding:clamp(18px,2.6vw,30px);margin:20px 0;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+p+p{margin-top:8px}p{max-width:85ch}
+.kicker{font-size:.75rem;letter-spacing:.135em;text-transform:uppercase;font-weight:700;color:var(--sea)}
+.note,.legend,figcaption,footer,small{font-size:.88rem;line-height:1.42;color:var(--muted)}
+strong{font-weight:700}
+em{font-family:Georgia,serif}
+.panel{display:grid;grid-template-columns:1.03fr 1fr;gap:clamp(20px,3vw,32px);align-items:start}
+.panel>*{min-width:0}
+.rule{margin-top:23px;padding-top:22px;border-top:1px solid var(--line)}
+button,select{font:inherit;color:var(--ink);background:white;border:1px solid #95acaf;border-radius:7px;padding:8px 10px;min-height:42px;cursor:pointer}
+button{font-size:.9rem;font-weight:600}
+button:hover,select:hover{border-color:var(--sea);background:var(--mint)}
+button[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:white}
+button:disabled{cursor:default;background:var(--cream);color:var(--muted);border-color:var(--line)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #be5c25;outline-offset:3px}
+button:active{box-shadow:inset 0 0 0 2px #79d9c6}
+fieldset{padding:0;border:0;min-width:0}
+legend{font-size:.92rem;font-weight:700;margin-bottom:8px;padding:0}
+.presets{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin:17px 0 20px}
+.presets button{line-height:1.25;display:flex;flex-direction:column;align-items:start;text-align:left;gap:3px;padding:9px 11px}
+.presets b{font-size:.76rem;color:var(--sea);font-weight:700;letter-spacing:.02em}
+.presets [aria-pressed=true] b{color:#bcf5e7}
+.stage{border-radius:10px;background:#f3f7f4;border:1px solid #d0dfdb;padding:12px 14px}
+.stage select{max-width:100%;font-size:.9rem;padding:6px 8px}
+.stage label{font-size:.9rem;font-weight:700}
+#graph{display:block;width:100%;max-width:475px;margin:4px auto 0}
+#graph text{font:600 17px "Segoe UI",Arial,sans-serif;dominant-baseline:central;text-anchor:middle;fill:var(--ink)}
+#graph .white{fill:white}
+.legend{justify-content:flex-start;gap:5px 18px;border-top:1px solid var(--line);padding-top:9px}
+.legend span{display:flex;align-items:center;gap:6px}
+.swatch{display:inline-block;width:20px;border-top:2px solid #8399a3}
+.swatch.extra{border-top:4px solid var(--blue)}
+.swatch.absent{border-top:3px dashed var(--rust)}
+.swatch.walk{border-top:5px solid var(--teal)}
+figcaption{margin:10px 0 0}
+.readout{background:var(--mint);border-radius:10px;border-left:4px solid var(--sea);padding:15px 17px}
+.readout.open{background:var(--pale);border-left-color:var(--rust)}
+.readout.open .figure,.rust{color:var(--rust)}
+.figure{font-size:clamp(2.05rem,4vw,2.9rem);line-height:1.12;color:var(--sea);letter-spacing:-.035em;margin:4px 0 6px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;border-top:1px solid #b8d2ca;padding-top:12px;margin-top:12px}
+.stats b{display:block;font-size:1.16rem;overflow-wrap:anywhere}
+.stats span,.line label{font-weight:600;font-size:.88rem}
+.stats span{display:block;color:var(--muted)}
+.presets+div{margin-top:6px}
+.controls{margin:14px 0}
+output{font-weight:700;color:var(--sea)}
+input[type=range]{width:100%;margin:1px 0 0;padding:0;cursor:pointer;accent-color:var(--teal);height:29px;display:block}
+#switches{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}
+#switches button{padding:6px 1px;letter-spacing:.02em}
+#switches button[aria-pressed=true]{background:var(--blue);border-color:var(--blue)}
+#switches button[aria-pressed=true]::before{content:"✓ ";font-size:.75rem}
+#edgeList{margin-top:8px}
+#witness{display:grid;grid-template-columns:1.03fr 1fr;gap:clamp(18px,3vw,32px);align-items:start}
+#witness>*{min-width:0}
+#walk{font:600 clamp(1.06rem,2vw,1.24rem)/1.5 "Segoe UI",Arial,sans-serif;color:var(--sea);padding:9px 0}
+#walk b{display:inline-block;white-space:nowrap}
+#walk b:not(:last-child)::after{content:" → ";color:#6e8c89;font-weight:400}
+#witnessName{font-weight:600;color:var(--rust)}
+.wide{margin:0 0 13px}
+.math{font-size:1.24rem;margin:10px 0;line-height:1.42}
+table{width:100%;border-collapse:collapse;font-size:.92rem;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:8px 5px;text-align:right}
+th{text-align:right;color:var(--muted);font-weight:600;font-size:.83rem}
+th:first-child,td:first-child{text-align:left}
+td:last-child{font-weight:bold;color:var(--sea)}
+tr.current{background:var(--mint)}
+tr.current td:first-child::after{content:" •";color:var(--sea)}
+.pairs{background:#f1f6f5;border:1px solid #ccdbd7;border-radius:10px;padding:16px}
+.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}
+.paths div{padding:10px 2px;text-align:center;background:white;border-bottom:3px solid var(--sea);border-radius:6px}
+.paths div:last-child{border-color:var(--rust)}
+.paths b{font-size:1.1rem;display:block;margin-top:4px}
+.paths small{font-weight:600}
+.spread{border-top:1px solid var(--line);padding-top:10px}
+.spread strong{font-size:1.05rem;color:var(--sea)}
+footer{padding:4px 0 26px}
+@media(max-width:950px){.presets{grid-template-columns:repeat(3,1fr)}#switches{grid-template-columns:repeat(6,1fr)}.stage{padding:10px}.stats b{font-size:1.07rem}}
+@media(max-width:800px){.panel,#witness{grid-template-columns:1fr}.stage{max-width:530px;margin:auto}#switches{grid-template-columns:repeat(8,1fr)}.presets{margin-bottom:13px}.stage .line{justify-content:space-between}.stage+.note{max-width:530px;margin:auto}.wide{margin-bottom:10px}.line{gap:6px}.stats{gap:8px}.rule{margin-top:17px;padding-top:17px}}
+@media(max-width:510px){.presets{grid-template-columns:repeat(2,1fr);gap:5px}.presets button{padding:7px 9px;gap:2px}.presets button b{font-size:.73rem}#switches{grid-template-columns:repeat(4,1fr)}.stage{padding:9px}.stage label,.stage select{font-size:.85rem}.legend{font-size:.79rem;gap:6px 11px}.readout{padding:13px}.stats b{font-size:.99rem}.pairs{padding:11px}.paths{gap:5px}.paths b{font-size:1.02rem}.paths small{font-size:.8rem}main,.wrap{width:94%}section{margin:13px 0;padding:15px}.top{font-size:.82rem}.top b{font-size:.89rem}h1{margin:18px 0 10px}th,td{padding:7px 3px}#graph text{font-size:20px}.stage .line{gap:5px}.stage select{max-width:100%}}
+@media print{@page{size:A4;margin:13mm}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body,html{background:white;font-size:10pt}main,.wrap{width:100%}section{margin:8px 0;padding:12px}header{padding:10px 15px}.panel,#witness{grid-template-columns:1fr 1fr;gap:15px}.presets{grid-template-columns:repeat(6,1fr);margin:8px 0}.presets button{padding:4px;font-size:8pt}.controls{margin:6px 0}#switches,input[type=range],#another{display:none}.rule{padding-top:12px;margin-top:12px}h1{font-size:25pt;margin:9px 0 5px}h2{font-size:18pt}.top{padding-bottom:5px}.stage{padding:8px}#graph{max-height:225px}.stats b{font-size:11pt}.readout{padding:10px}section:nth-of-type(2){break-before:page}.pairs{padding:11px}.math{font-size:12pt}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="top"><b>ATLAS Nic II</b><span>Albert Tan Sin Hon &nbsp; / &nbsp; 29 December 2026</span></div>
+<h1>When one reading can be wrong</h1>
+<p>Two hubs share six receivers. A single reading may be wrong by any amount. What is the smallest error that even the best estimate must sometimes incur?</p>
+</div></header>
+<main>
+<noscript><p>The interactive calculations use JavaScript. The table below gives the exact design bounds.</p></noscript>
+<section aria-labelledby="title1">
+<div class="kicker">01 &nbsp; / &nbsp; The measurement network</div>
+<h2 id="title1">Eight gains, twelve initial readings</h2>
+<p>Each line records the product of two positive gains. On a natural log scale, the product becomes a sum. Every ordinary reading differs from that sum by at most δ. One unknown reading may lie anywhere.</p>
+<div class="presets" id="presets" role="group" aria-label="Network designs"></div>
+<div class="panel">
+<figure>
+<div class="stage">
+<div class="line"><label for="target">Gain of interest</label><select id="target"><option value="-1">Worst of eight</option></select></div>
+<svg id="graph" viewBox="0 0 440 344" role="img" aria-labelledby="graphTitle graphDesc"></svg>
+<div class="legend"><span><i class="swatch"></i>Initial reading</span><span><i class="swatch extra"></i>Extra reading</span><span><i class="swatch absent"></i>Excluded</span><span id="routeKey"><i class="swatch walk"></i>Odd return</span></div>
+</div>
+<figcaption id="graphFoot"></figcaption>
+</figure>
+<div>
+<div class="readout" id="result" role="status" aria-live="polite" aria-atomic="true">
+<div class="line"><b id="measure">Worst individual log error</b><small id="count"></small></div>
+<div class="figure" id="radius"></div>
+<div id="meaning"></div>
+<div class="stats">
+<div><span>All eight, this design</span><b id="worst"></b></div>
+<div><span>Best at this budget</span><b id="best"></b></div>
+</div></div>
+<div class="controls">
+<div class="line"><label for="delta">Ordinary log error bound δ</label><output id="deltaValue" for="delta">0.010</output></div>
+<input type="range" min="1" max="100" value="10" step="1" id="delta">
+</div>
+<fieldset><legend>Extra readings <span id="extraCount"></span></legend><div id="switches"></div></fieldset>
+<p id="edgeList" class="note"></p>
+<p class="note" id="verdict"></p>
+</div>
+</div>
+<div id="witness" class="rule">
+<div>
+<div class="line"><h3 id="witnessTitle">Two possible explanations</h3><button type="button" id="another">Another example</button></div>
+<div id="witnessName"></div>
+<div id="walk"></div>
+<p id="why" class="note"></p>
+</div>
+<div>
+<h3>Why two lines disappear</h3>
+<p>One explanation assigns the bad reading to the first dashed line. A second explanation assigns it to the other. The remaining lines constrain both explanations. The picture compares two possible accounts of a <strong>single</strong> fault.</p>
+<p class="note" id="examined"></p>
+</div>
+</div>
+</section>
+<section aria-labelledby="title2">
+<div class="kicker">02 &nbsp; / &nbsp; The cost of certainty</div>
+<h2 id="title2">The seventh link depends on the first three</h2>
+<div class="panel">
+<div>
+<p>At three extra readings, the only successful pattern pairs the six receivers. There are fifteen ways to do it. A fourth reading between the hubs shortens the longest necessary return from seven steps to five.</p>
+<p>Seven extras suffice for three steps if the receivers form two triangles and the hubs share a reading. At least one original pair must then be broken. Keeping all three pairs costs an eighth reading.</p>
+</div>
+<div>
+<table aria-label="Best worst-case individual radius by number of extra readings">
+<thead><tr><th>Extra readings</th><th>Steps</th><th>Best radius</th></tr></thead>
+<tbody id="budget"><tr><td>0 to 2</td><td>∞</td><td>Unbounded</td></tr><tr><td>3</td><td>7</td><td>3.5δ</td></tr><tr><td>4 to 6</td><td>5</td><td>2.5δ</td></tr><tr><td>7 to 16</td><td>3</td><td>1.5δ</td></tr></tbody>
+</table>
+<p id="budgetNote" class="note"></p>
+</div></div>
+<div class="rule panel">
+<div>
+<h3>The alternating sum</h3>
+<p>For an odd return from a vertex, alternately adding and subtracting the true log sums cancels every intermediate term. The starting log gain appears twice. An ordinary error can contribute δ each time an edge occurs.</p>
+<p class="math">Radius = ½ × δ × worst shortest odd return</p>
+<p class="note">The length counts steps, including repeats. For each pair of exclusions the shortest return is calculated first. The largest such length sets the sharp error bound. A vertex with no odd return has unbounded error.</p>
+</div>
+<div>
+<h3>What unbounded means</h3>
+<p>A component without an odd cycle splits into two groups. Adding any number to all the log gains in one group and subtracting it from those in the other preserves every surviving sum. A lone vertex is free to move too.</p>
+<p>In the initial network this shift leaves the two hubs’ log difference unchanged. Their ratio survives the loss of an absolute scale.</p>
+</div></div>
+</section>
+<section aria-labelledby="title3">
+<div class="kicker">03 &nbsp; / &nbsp; The surviving relationship</div>
+<h2 id="title3">Three routes to one ratio</h2>
+<div class="panel">
+<div>
+<p>Write <em>g</em> for a gain, <em>x</em> for its natural logarithm and <em>y</em> for a reported log product. The difference along a path from A to B through receiver <em>k</em> cancels that receiver’s log gain.</p>
+<p class="math">y<sub>Ak</sub> − y<sub>Bk</sub> ≈ x<sub>A</sub> − x<sub>B</sub> = log(g<sub>A</sub>/g<sub>B</sub>)</p>
+<p>At least two of three paths with no shared edges are intact. Their estimates lie within 2δ of the truth. The median always lies in that interval, wherever the third reading falls.</p>
+<p class="note">The exact radius is 2δ, even with all sixteen extras. Zero reports fit both assignments (x<sub>A</sub>, x<sub>B</sub>) = (δ, −δ) and (−δ, δ) when all receiver log gains vanish. No estimate separates them.</p>
+</div>
+<div class="pairs">
+<h3>Three log differences</h3>
+<p class="note">The true log ratio is 0.120. The two intact paths sit at opposite limits of the ordinary error interval.</p>
+<div class="paths">
+<div><small>A → 1 → B</small><b id="lo"></b></div>
+<div><small>A → 2 → B</small><b id="hi"></b></div>
+<div><small>A → 3 → B</small><b id="bad"></b></div>
+</div>
+<div class="line"><label for="shift">Third path, one arbitrary report</label><output id="shiftValue" for="shift"></output></div>
+<input type="range" min="-180" max="420" step="1" id="shift" value="340">
+<div class="line"><label for="delta2">Shared error bound δ</label><output id="deltaValue2" for="delta2"></output></div>
+<input type="range" min="1" max="100" value="10" step="1" id="delta2">
+<div role="status" aria-live="polite" aria-atomic="true">
+<div class="spread"><span>Median</span><strong id="median"></strong></div>
+<div class="line"><span>Absolute log error</span><b id="medianError"></b></div>
+<p id="ratio" class="note"></p>
+</div>
+</div>
+</div>
+</section>
+<footer><b>Albert Tan Sin Hon &nbsp; / &nbsp; ATLAS Nic II</b><span>Observational Identity &nbsp; · &nbsp; Mathematical laboratory</span></footer>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const vertices = [...'AB123456'], hubs = ['A','B'], receivers = [...'123456'];
+const base = hubs.flatMap(h => receivers.map(i => h+i));
+const extras = ['AB',...receivers.flatMap((a,i) => receivers.slice(i+1).map(b => a+b))];
+const layouts = [
+  ['Two hubs', ''],
+  ['Three pairs', '12 34 56'],
+  ['Pairs and AB', 'AB 12 34 56'],
+  ['Keep all pairs', 'AB 12 13 23 34 45 56'],
+  ['Two triangles', 'AB 12 13 23 45 46 56'],
+  ['Triangles and 34', 'AB 12 13 23 34 45 46 56']
+].map(([title,keys]) => ({title, links: keys ? keys.split(' ') : []}));
+const positions = [[39,172],[401,172],[92,71],[220,29],[348,71],[348,273],[220,315],[92,273]];
+const id = c => vertices.indexOf(c);
+const edge = (u,v) => vertices[Math.min(u,v)] + vertices[Math.max(u,v)];
+let active = new Set(layouts[1].links), choice = 0, results, delta=0.01;
+const bound = steps => Number.isFinite(steps) ? (steps/2).toFixed(1)+'δ' : 'Unbounded';
+const optimum = n => n < 3 ? Infinity : n === 3 ? 7 : n < 7 ? 5 : 3;
+const fmt = n => n.toFixed(3).replace('-','−');
+function paths(start, adjacency) {
+  // An even visit and an odd visit to the same vertex are distinct states.
+  const end = start + 8, previous = new Int8Array(16).fill(-1);
+  const queue = [start];
+  previous[start] = start;
+  for (let head=0; head<queue.length; ++head) {
+    const state = queue[head], sign = state<8 ? 8 : 0;
+    if (state===end) break;
+    for (const v of adjacency[state % 8]) {
+      const next = sign+v;
+      if (previous[next] < 0) {
+        previous[next] = state;
+        queue.push(next);
+      }
+    }
+  }
+  if (previous[end] < 0) {
+    return {n: Infinity, path:[], sides: [0,8].map(s => vertices.filter((_,v) => previous[s+v]>=0))};
+  }
+  const path=[start];
+  for (let u=previous[end]; u!==start; u=previous[u]) path.push(u % 8);
+  path.push(start);
+  path.reverse();
+  return {n:path.length-1, path};
+}
+function solve(links) {
+  const edges = base.concat(links), idx = edges.map(e => [...e].map(id));
+  const result = vertices.map(()=>({longest:0, witnesses:[]}));
+  // Deleting one more reading can never shorten the shortest odd return.
+  // Every smaller exclusion set extends to a pair in this network.
+  for (let a=0; a<edges.length; ++a) {
+    for (let b=a+1; b<edges.length; ++b) {
+      const adj = vertices.map(()=>[]);
+      for(let k=0; k<edges.length; ++k) {
+        if(k===a || k===b) continue;
+        const [u,v]=idx[k];
+        adj[u].push(v);
+        adj[v].push(u);
+      }
+      for(let v=0; v<8; ++v) {
+        const w = paths(v,adj), current = result[v];
+        if(w.n < current.longest) continue;
+        if(w.n > current.longest) {
+          current.longest=w.n;
+          current.witnesses=[];
+        }
+        current.witnesses.push({...w, v, missing:[edges[a],edges[b]]});
+      }
+    }
+  }
+  return {byVertex:result, worst:Math.max(...result.map(x=>x.longest)), count:edges.length*(edges.length-1)/2};
+}
+function draw(w) {
+  const removed = new Set(w.missing), route = new Set(w.path.slice(1).map((v,k)=>edge(w.path[k],v)));
+  const details = w.path.length ? 'Shortest odd return '+w.path.map(v=>vertices[v]).join(' to ')+'.' : 'No odd return from '+vertices[w.v]+'.';
+  let svg='<title id="graphTitle">The network for gain '+vertices[w.v]+'</title><desc id="graphDesc">Hubs A and B each have a reading to all six receivers. Extra readings '+([...active].join(', ') || 'none')+'. Two possible fault locations '+w.missing.join(' and ')+'. '+details+'</desc>';
+  function line(e,colour,width,dashes='',alpha=1) {
+    const [x,y]=positions[id(e[0])], [u,v]=positions[id(e[1])];
+    svg+='<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+colour+'" stroke-opacity="'+alpha+'" stroke-width="'+width+'" stroke-linecap="round" '+(dashes?'stroke-dasharray="'+dashes+'"':'')+'/>';
+  }
+  for (const e of base) if (!removed.has(e)) line(e,'#8399a3',2.2);
+  for (const e of active) if (!removed.has(e)) line(e,'#305698',3.8);
+  for (const e of route) line(e,'#f3f7f4',10);
+  for (const e of route) line(e,'#00776a',6);
+  for (const e of removed) {line(e,'#f3f7f4',7);line(e,'#a73f1c',3.5,'7 8')}
+  for (const [i,[x,y]] of positions.entries()) {
+    const focus = w.v === i, hub = i<2, r = hub ? 20 : 17;
+    const key = vertices[i];
+    const ink = focus ? '#00645d' : hub ? '#102f40' : '#fffefa';
+    svg+='<g transform="translate('+x+' '+y+')">';
+    if (focus) svg+='<circle r="'+(r+5)+'" fill="#f3f7f4" stroke="#00776a" stroke-width="2"/>';
+    svg+='<circle r="'+r+'" fill="'+ink+'" stroke="'+(focus?'#00645d':'#102f40')+'" stroke-width="2"/>';
+    svg+='<text y="0.4" class="'+(focus||hub?'white':'')+'">'+key+'</text></g>';
+  }
+  $('graph').innerHTML=svg;
+  $('routeKey').style.display=route.size?'':'none';
+}
+function readout() {
+  let i = Number($('target').value);
+  let n = i<0 ? results.worst : results.byVertex[i].longest;
+  const candidates = results.byVertex.flatMap((v,k)=>(i<0 || k===i) && v.longest===n ? v.witnesses : []);
+  choice %= candidates.length;
+  const w=candidates[choice], gain=vertices[w.v];
+  const b=active.size, best = optimum(b);
+  const radius=delta*n/2;
+  $('result').classList.toggle('open',!Number.isFinite(n));
+  $('measure').textContent=i<0?'Worst individual log error':'Log error for gain '+gain;
+  $('count').textContent=(12+b)+' readings';
+  $('radius').textContent=bound(n);
+  $('meaning').textContent=isFinite(n) ? 'A log radius of '+radius.toFixed(4)+' gives a multiplicative factor of '+Math.exp(radius).toFixed(4)+' in either direction.' : 'No finite factor covers every possible value of gain '+gain+' consistent with the model.';
+  $('worst').textContent=bound(results.worst);
+  $('best').textContent=bound(best);
+  $('examined').textContent='This design admits '+results.count+' pairs of excluded readings. The calculation checks every pair at each of the eight vertices.';
+  $('witnessTitle').textContent='A worst case for '+gain;
+  $('witnessName').textContent='Excluded readings '+w.missing[0]+' and '+w.missing[1];
+  $('another').disabled=candidates.length===1;
+  $('another').textContent=candidates.length===1?'Only example':'Another example';
+  $('walk').innerHTML=w.path.length ? w.path.map(j=>'<b>'+vertices[j]+'</b>').join(' ') : 'No odd return';
+  $('why').textContent=w.path.length ?
+    'The shortest odd walk back to '+gain+' takes '+n+' steps. The alternating sum of the true log products gives twice its log gain. The error radius is '+n+'δ / 2 = '+bound(n)+'.' :
+    w.sides[1].length ? 'The surviving component splits into {'+w.sides[0].join(', ')+'} and {'+w.sides[1].join(', ')+'}. Opposite shifts preserve all its surviving sums.' :
+    'Gain '+gain+' is isolated. Its value no longer occurs in any reading trusted by both explanations.';
+  $('graphFoot').textContent='The ring marks '+gain+'. '+(w.path.length?'Green lines trace the return. An outward step and the same step back count twice.':'The dashed lines mark the two competing fault locations.');
+  $('verdict').textContent=best===Infinity?'At least three extras are necessary to bound every gain.':
+    results.worst===best?'This layout attains the smallest possible worst individual error at its budget.':
+    'Another layout with the same number of readings achieves '+bound(best)+' for the worst individual error.';
+  const row=b<3?0:b===3?1:b<7?2:3;
+  [...$('budget').rows].forEach((r,k)=>r.classList.toggle('current',k===row));
+  $('budgetNote').textContent='The highlighted band includes the current '+b+' extra '+(b===1?'reading':'readings')+'. The exact design bounds refer to the worst of all eight gains.';
+  draw(w);
+}
+function update() {
+  results=solve(extras.filter(e=>active.has(e)));
+  choice=0;
+  [...$('presets').children].forEach((b,k)=>{
+    const layout=layouts[k].links;
+    b.setAttribute('aria-pressed',layout.length===active.size && layout.every(e=>active.has(e)));
+  });
+  [...$('switches').children].forEach((b,k)=>b.setAttribute('aria-pressed',active.has(extras[k])));
+  $('extraCount').textContent='('+active.size+' of 16)';
+  $('edgeList').textContent=active.size?'Included extras · '+extras.filter(e=>active.has(e)).join(', '):'Only the twelve initial readings are present.';
+  readout();
+}
+function ratio() {
+  // Calculations in thousandths avoid negative zero at the median.
+  const b=Number($('shift').value), d=Number($('delta').value);
+  const a=120-2*d, c=120+2*d, middle=[a,b,c].sort((u,v)=>u-v)[1];
+  for (const [key,v] of Object.entries({lo:a,hi:c,bad:b,shiftValue:b,median:middle,medianError:Math.abs(middle-120)})) {
+    $(key).textContent=fmt(v/1000);
+  }
+  $('ratio').textContent='The maximum absolute log error is '+fmt(2*d/1000)+'. The estimated gain ratio is '+Math.exp(middle/1000).toFixed(4)+' and the true ratio is '+Math.exp(.12).toFixed(4)+'.';
+  $('shift').setAttribute('aria-valuetext',fmt(b/1000)+' log units');
+}
+function updateDelta(event) {
+  delta=Number(event.target.value)/1000;
+  for(const k of ['delta','delta2']) {
+    $(k).value=event.target.value;
+    $(k).setAttribute('aria-valuetext',fmt(delta)+' log units');
+  }
+  $('deltaValue').textContent=$('deltaValue2').textContent=fmt(delta);
+  readout();ratio();
+}
+for (const [v,label] of vertices.entries()) $('target').add(new Option((v<2?'Hub ':'Receiver ')+label,v));
+for (const layout of layouts) {
+  const btn=document.createElement('button');
+  btn.type='button';
+  btn.innerHTML='<b>'+layout.links.length+' extra readings</b>'+layout.title;
+  btn.addEventListener('click',()=>{active=new Set(layout.links);update()});
+  $('presets').append(btn);
+}
+for (const e of extras) {
+  const btn=document.createElement('button');
+  btn.type='button';btn.textContent=e;
+  btn.setAttribute('aria-label','Reading '+e[0]+' and '+e[1]);
+  btn.addEventListener('click',()=>{if(active.has(e))active.delete(e);else active.add(e);update()});
+  $('switches').append(btn);
+}
+$('target').addEventListener('change',()=>{choice=0;readout()});
+$('another').addEventListener('click',()=>{choice++;readout()});
+$('shift').addEventListener('input',ratio);
+for(const k of ['delta','delta2'])$(k).addEventListener('input',updateDelta);
+update();
+updateDelta({target:$('delta')});
+</script>
+</body>
+</html>
