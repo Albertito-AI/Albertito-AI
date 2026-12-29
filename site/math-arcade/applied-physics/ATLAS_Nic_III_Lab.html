@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the instrument itself changes | ATLAS Nic III</title>
+<link rel="canonical" href="https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/ATLAS_Nic_III_Lab.html">
+<meta name="author" content="Albert Tan Sin Hon">
+<meta name="description" content="Which readings reveal a change in a source when the receivers drift? An interactive model with three experiments and exact intervals.">
+<style>
+:root{--ink:#102e42;--soft:#48616d;--sea:#006b60;--line:#cfdfdf;--early:#ac411d;--late:#1e52a1;--mint:#e5f5ee;--fog:#f1f5f5}
+*{box-sizing:border-box}html{font:16px/1.5 system-ui,sans-serif;color:var(--ink);background:var(--fog)}
+body{margin:0}header{background:#0e2c40;color:white;border-bottom:5px solid #52cbb1}main,.inner{width:min(1100px,94%);margin:auto}.inner{padding:30px 0 27px}
+h1,h2,h3,p{margin:0 0 .65rem}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.14;letter-spacing:-.02em}h1{font-size:clamp(2.05rem,5vw,3.55rem);margin:.55rem 0 .7rem}h2{font-size:clamp(1.65rem,3vw,2.25rem)}h3{font-size:1.06rem}header p{max-width:74ch;color:#def1f4}.stripe{font-size:.85rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#8ae2cf}
+a{color:var(--sea);text-underline-offset:.18em}nav{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem}nav a{color:white;text-decoration:none;background:#244459;padding:.5rem .8rem;border-radius:6px;font-size:.94rem}nav a:hover{background:#13655c}
+section{background:white;margin:1.3rem auto;border:1px solid var(--line);border-radius:16px;padding:clamp(.95rem,3vw,2rem);box-shadow:0 2px 5px #193e4510}section>p{max-width:86ch}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,3vw,2.3rem);align-items:start;margin-top:1.3rem}.grid>*{min-width:0}
+.panel{background:#f3f8f8;border-radius:12px;padding:1.15rem}.k{font-size:.85rem;letter-spacing:.06em;color:var(--sea);font-weight:750;text-transform:uppercase;margin-bottom:.55rem}.sub,small{color:var(--soft);font-size:.91rem}
+fieldset{padding:0;border:0;margin:0;min-width:0}legend{font-weight:700;padding:0;margin-bottom:.45rem}button,input,select{font:inherit;accent-color:var(--sea)}button{color:var(--ink);border-radius:7px;background:white;border:1px solid #a6bebf;font-size:.93rem;min-height:43px;padding:.52rem .72rem;cursor:pointer;font-weight:600}button:hover{background:var(--mint)}button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #dd861e;outline-offset:3px}
+.set{display:flex;gap:.38rem;flex-wrap:wrap;margin-bottom:.85rem}.fig{display:block;width:100%;max-width:400px;max-height:305px;margin:auto}.legend{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;font-size:.9rem;margin:.35rem auto .85rem}.R,.B{font-weight:650}.R{color:var(--early)}.B{color:var(--late)}
+.legend span:before{content:"";display:inline-block;width:24px;border-top:3px solid currentColor;margin:0 7px 4px 0}.legend .B:before{border-top-style:dashed}
+input[type=range]{display:block;width:100%;height:28px;margin:1px 0 .8rem}.range{display:flex;justify-content:space-between;gap:10px;font-size:.975rem;font-weight:600}
+output,.num,.value{font-variant-numeric:tabular-nums}.value{font:600 clamp(1.4rem,3.4vw,2.15rem)/1.18 Georgia,serif;color:var(--sea);margin:.32rem 0 .7rem;overflow-wrap:anywhere}
+.note{margin-top:.8rem;background:var(--mint);padding:.85rem 1rem;border-left:4px solid var(--sea);border-radius:0 6px 6px 0}.note p:last-child,.panel p:last-child{margin:0}
+.keys{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin:0 0 1rem}.keys button{padding:.38rem .1rem;display:flex;flex-direction:column;align-items:center;font-weight:700;letter-spacing:.03em}.keys small{font-size:.82rem;font-weight:600;letter-spacing:0}.keys .R{background:#fff3e9;border-color:#dea891}.keys .B{background:#edf4ff;border-color:#a2bbdf}
+.keys .R small,.keys .B small{color:inherit}.keys button:hover{border:1px solid currentColor}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;padding:.85rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:.85rem 0}.metrics span{font-size:.9rem;color:var(--soft)}.metrics b{display:block;font-size:1.22rem}.chart{width:100%;display:block;margin:.8rem auto}summary{font-weight:650;color:var(--sea);cursor:pointer;margin:.65rem 0}details{margin-top:.8rem}table{border-collapse:collapse;width:100%;font-size:.93rem}th,td{text-align:left;border-bottom:1px solid var(--line);padding:.4rem .2rem}.rule{border-top:1px solid var(--line);margin:.8rem 0;padding-top:.7rem}footer{padding:1rem .3rem 2.2rem;color:var(--soft);font-size:.95rem}
+@media(max-width:730px){.grid{grid-template-columns:1fr}.inner{padding-top:22px}.panel{padding:.85rem}.fig{max-height:245px}.keys{grid-template-columns:repeat(5,1fr)}.keys small{font-size:.79rem}}
+@media(max-width:365px){.keys{grid-template-columns:repeat(3,1fr)}.legend{gap:.5rem}.set{gap:.35rem}button{padding:.43rem .48rem}.metrics{grid-template-columns:1fr}}
+</style>
+</head><body>
+<header><div class="inner"><div class="stripe">ATLAS Nic III &nbsp; / &nbsp; Applied physics</div>
+<h1>When the instrument itself changes</h1>
+<p>The source looks brighter. Every receiver might have become more sensitive. Which explanation survives the readings?</p>
+<nav aria-label="Experiments"><a href="#ring">Six readings</a><a href="#array">Five receivers</a><a href="#record">One disputed record</a></nav>
+</div></header>
+<main>
+<section id="ring"><div class="k">01 &nbsp; / &nbsp; The dates on the readings</div>
+<h2>What changed on the ring?</h2>
+<p>Six neighbouring pairs each report once. Every early value is 1. Every late value is the same multiple of 1. Each receiver contributes its gain to the pairs on either side. Each reading is reliable in this experiment.</p>
+<div class="grid"><div>
+<fieldset><legend>Order around the ring</legend><div class="set" id="rings"></div></fieldset>
+<svg id="ringPic" class="fig" role="img" viewBox="0 0 360 275"></svg>
+<div class="legend"><span class="R">R · Early</span><span class="B">B · Late</span></div>
+<div id="rPattern" class="sub" style="text-align:center"></div>
+</div><div class="panel">
+<label class="range" for="signal">Apparent log change <output id="sig"></output></label><input id="signal" type="range" min="-120" max="120" value="50" step="1">
+<label class="range" for="noise">Reading tolerance δ <output id="dOut"></output></label><input id="noise" type="range" min="1" max="25" step="1" value="10">
+<label class="range" for="drift">Gain drift limit ρ <output id="rOut"></output></label><input id="drift" type="range" min="1" max="25" value="5" step="1">
+<p class="sub">Natural logs turn products into sums. A log change of 0.05 means a factor of about 1.0513. Both tolerance settings apply to the next experiment too.</p>
+<div class="rule" aria-live="polite"><b>Possible change in source strength</b><div id="ringValue" class="value"></div><div id="ringExplain"></div></div>
+<svg class="chart" id="ringChart" viewBox="0 0 420 92" role="img"></svg>
+<div class="note" id="ringNote"></div>
+</div></div><details><summary>The cancellation behind the result</summary><p>The calculation takes the signed sum of the six log readings, alternating plus and minus. Each initial gain cancels. The number of late reports on the plus side less the number on the minus side is q. A drift enters only at a receiver with different dates on either side. There are h such receivers. The exact log radius is (6δ + hρ) / |q|. A zero q loses the source change entirely.</p></details>
+</section>
+<section id="array"><div class="k">02 &nbsp; / &nbsp; The observation schedule</div><h2>What does a tenth reading buy?</h2>
+<p>Five receivers give ten possible pairs. Each pair may appear on one date or be absent. The buttons change a pair from early to late to absent and back. The guarantee covers every admissible record under the selected schedule.</p>
+<div class="grid"><div>
+<fieldset><legend>Starting design</legend><div class="set" id="presets"></div></fieldset>
+<svg class="fig" id="arrayPic" viewBox="0 0 360 275" role="img"></svg><div class="legend"><span class="R">Early</span><span class="B">Late</span></div>
+<div id="keys" class="keys"></div>
+<label><input type="checkbox" id="fault" checked> One report may be wrong by any amount</label>
+</div><div class="panel">
+<div class="k" id="aCount"></div><p><b>Worst error in the log change</b></p>
+<div id="radius" class="value" aria-live="polite"></div>
+<div id="guarantee"></div>
+<div class="metrics"><div><span>Best possible radius</span><b id="floor"></b></div><div><span>Reports to break all alternating walks</span><b id="tau"></b></div></div>
+<p id="worst"></p><p id="counts" class="sub"></p>
+<div class="note" id="designNote"></div>
+<p class="sub rule" id="tolerances"></p><a href="#ring">Change the tolerances</a>
+</div></div>
+<details><summary>Why two reports can disappear in this calculation</summary><p>One explanation may assign the bad reading to pair 02 and a second explanation to pair 24. Only the remaining reports need to agree with both. The design calculation examines every such disagreement. It removes all signed arrows associated with each disputed pair. The calculation for an observed record below allows only one exclusion in each explanation.</p><p>Each receiver has two dates and two signs. In the resulting directed graph each cycle that preserves some source change gives a bound. The smallest ratio of cost to retained change is sharp. The worst surviving graph determines the guarantee.</p></details>
+</section>
+<section id="record"><div class="k">03 &nbsp; / &nbsp; A single record</div><h2>Which reading failed?</h2>
+<p>The early pair 01 is absent. The four other early log readings are zero. On the second date the five reports disagree. This example has its own fixed bounds of δ = 0.010 and ρ = 0.005. One report may be false.</p>
+<div class="grid"><div><h3>Late readings</h3><div id="recordControls"></div><button id="restore">Restore the paper’s example</button></div>
+<div class="panel"><b>Possible log changes</b><div id="rUnion" class="value" aria-live="polite"></div><svg class="chart" id="recChart" viewBox="0 0 420 92" role="img"></svg>
+<p id="recVerdict"></p><table><thead><tr><th>Report excluded</th><th>Log interval</th></tr></thead><tbody id="options"></tbody></table>
+<div class="note" id="caseNote"></div></div></div>
+<details><summary>What the gaps mean</summary><p>Each permitted fault location gives an interval or no feasible answer. Overlapping intervals join. Separate intervals leave a gap of impossible changes. The middle of the outermost limits minimises the worst absolute error and can itself lie in a gap.</p></details>
+</section>
+<footer><b>Albert Tan Sin Hon</b> · ATLAS Nic III · Edition 1.0 · 29 December 2026<br>
+<a href="https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/ATLAS_Nic_III.pdf">Full paper</a> · <a href="https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/#atlas-nic-iii">Research files</a> · <a href="https://zenodo.org/records/25753908">Nic II</a><br>Original text and diagrams © 2026 Albert Tan Sin Hon, CC BY 4.0. Software under the MIT licence.</footer></main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), put=(id,s)=>{$(id).textContent=s}, fmt=(x,d=3)=>Number.isFinite(x)?(Math.abs(x)<1e-8?0:x).toFixed(d).replace('-','−'):'Unbounded';
+const pct=x=>fmt(100*Math.expm1(x),2)+'%',bounds=(a,b)=>'['+fmt(a)+', '+fmt(b)+']';
+const colours=['#c7d4da','#ac411d','#1e52a1'], ink='#102e42';
+function buttons(id,labels,action){labels.forEach((v,i)=>{let b=document.createElement('button');b.textContent=v;b.onclick=()=>action(i);$(id).append(b)})}
+function selected(id,k){[...$(id).children].forEach((el,i)=>el.setAttribute('aria-pressed',i===k))}
+function txt(x,y,s,size,c=ink){return '<text x="'+x+'" y="'+y+'" text-anchor="middle" fill="'+c+'" font-size="'+size+'" font-weight="600">'+s+'</text>'}
+function picture(id,n,edges,labels){
+ let pts=Array.from({length:n},(_,i)=>[180+113*Math.sin(i*2*Math.PI/n),137-113*Math.cos(i*2*Math.PI/n)]);
+ let v='',notes=[];
+ for(const [i,j,t] of edges){
+  let [x,y]=pts[i],[u,w]=pts[j];notes.push(i+''+j+' '+['absent','early','late'][t]);
+  v+='<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+w+'" stroke="'+colours[t]+'" stroke-width="'+(t?4:1.5)+'" stroke-dasharray="'+['3 6','none','10 6'][t]+'"/>';
+  if(labels)v+=txt(180+1.25*((x+u)/2-180),142+1.25*((y+w)/2-137),['','R','B'][t],17,colours[t]);
+ }
+ pts.forEach(([x,y],i)=>{v+='<circle cx="'+x+'" cy="'+y+'" r="17" fill="'+ink+'"/>'+txt(x,y+6,i,17,'white')});
+ $(id).setAttribute('aria-label',notes.join(', '));$(id).innerHTML=v
+}
+function plot(id,sets){
+ const a=Math.min(-.01,...sets.map(x=>x[0])),b=Math.max(.01,...sets.map(x=>x[1])),x=t=>39+(t-a)*342/(b-a);
+ let v='<path d="M39 46 H381 M'+x(0)+' 22 V65" stroke="#577481" stroke-width="1.5"/>'+txt(x(0),16,'0',16);
+ for(let [l,r] of sets)v+='<path d="M'+x(l)+' 46 H'+x(r)+'" stroke="#00776a" stroke-width="12" stroke-linecap="round"/>';
+ $(id).setAttribute('aria-label',sets.length?'Log change '+sets.map(p=>bounds(...p)).join(' or '):'No feasible interval');
+ $(id).innerHTML=v+txt(39,83,fmt(a),16)+txt(381,83,fmt(b),16)
+}
+const rings=['BRBRBR','BBBRRR','BRBRRB','BBRRRR'];let current=0;
+function ring(k=current){
+ current=k;selected('rings',k);
+ let seq=rings[k],q=0,h=0,edges=[];
+ [...seq].forEach((v,i)=>{if(v==='B')q+=i%2?-1:1;if(seq[(i+1)%6]!==v)h++;edges.push([i,(i+1)%6,v==='B'?2:1])});
+ let d=+$('noise').value,r=+$('drift').value,s=+$('signal').value/1000;
+ put('sig',fmt(s));put('dOut',fmt(d/1000));put('rOut',fmt(r/1000));picture('ringPic',6,edges,true);
+ put('rPattern',seq+' clockwise from receiver 0   ·   q = '+q+'   ·   h = '+h);
+ let z=(6*d+h*r)/1000/Math.abs(q);
+ put('ringValue',q?pct(s-z)+' to '+pct(s+z):'Any positive ratio');
+ put('ringExplain','Each late report is '+fmt(Math.exp(s),4)+' times the early value. '+(q?'Log interval '+bounds(s-z,s+z)+'.':'The late terms cancel in the alternating sum.'));
+ $('ringChart').style.display=q?'block':'none';
+ if(q)plot('ringChart',[[s-z,s+z]]);
+ put('ringNote',!q?'Every source change can be absorbed in the unknown initial gains.':s-z>1e-10?'Every explanation gives a brighter source.':s+z< -1e-10?'Every explanation gives a dimmer source.':'An unchanged source fits these readings. The interval contains zero.')
+}
+// Compile all simple directed cycles once per schedule. One integer unit = 0.001 in natural logs.
+const pairs=[];for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)pairs.push(''+i+j);
+const ten=pairs.map(p=>[1,4].includes(+p[1]-p[0])?1:2),nine=[0,...ten.slice(1)],eight=nine.map((v,i)=>i===1?0:v);
+function compile(cols){
+ let adj=Array.from({length:20},()=>[]),arcs=[],loc=(i,t,s)=>4*i+2*t+(s>0?1:0);
+ cols.forEach((col,k)=>{if(!col)return;
+  let [i,j]=pairs[k].split('').map(Number),t=col-1;
+  for(let s of [-1,1])for(let [a,b] of [[i,j],[j,i]])adj[loc(a,t,-s)].push([loc(b,t,s),k,s,s*t])
+ });
+ for(let v=0;v<20;v++)adj[v].push([v^2,-1,0,0]);
+ const path=[];
+ function walk(root,v,seen,mask,h,l,c){
+  for(let [u,k,s,z] of adj[v]){
+   if(u<root||(u!==root&&(seen&(1<<u))))continue;
+   let m=mask|(k<0?0:1<<k),H=h+(k<0),L=l+(k>=0),C=c+z;
+   if(k>=0)path.push([k,s]);
+   if(u===root)arcs.push({mask:m,h:H,l:L,c:C,path:path.slice()});
+   else walk(root,u,seen|(1<<u),m,H,L,C);
+   if(k>=0)path.pop()
+  }
+ }
+ for(let v=0;v<20;v++)walk(v,v,1<<v,0,0,0,0);
+ return arcs
+}
+function tau(cols){
+ let cost=Array(32).fill(0);
+ for(let m=1;m<=31;m++){
+  let best=20;
+  for(let v=0;v<5;v++)if(m>>v&1){
+   let r=0,b=0;
+   for(let k=0;k<10;k++)if(cols[k]&&pairs[k].includes(String(v))&&(m>>pairs[k][0]&1)&&(m>>pairs[k][1]&1)){if(cols[k]===1)r++;else b++}
+   best=Math.min(best,Math.min(r,b)+cost[m^(1<<v)])
+  }cost[m]=best
+ }return cost[31]
+}
+function price(cols,arcs,delta,rho,fail){
+ let kept=cols.map((v,i)=>v?i:-1).filter(i=>i>=0),cases=[];
+ if(!fail||kept.length<2)cases.push(fail?kept:[]);
+ else for(let i of kept)for(let j of kept)if(i<j)cases.push([i,j]);
+ let worst=-1,group=[],full=0,miss=0;
+ for(let pair of cases){
+  const mask=pair.reduce((z,k)=>z|(1<<k),0);let best=Infinity;
+  for(let a of arcs)if(a.c>0&&!(mask&a.mask))best=Math.min(best,(a.h*rho+a.l*delta)/a.c);
+  if(best===2*(delta+rho))full++;if(!isFinite(best))miss++;
+  if(best>worst){worst=best;group=pair}
+ }
+ return {worst,group,full,miss,count:cases.length}
+}
+const designs=[ten,nine,eight];let cols,arcs;
+function setDesign(i){
+ if(i>=0)cols=designs[i].slice();
+ selected('presets',designs.findIndex(a=>a.join('')===cols.join('')));
+ picture('arrayPic',5,cols.map((c,i)=>[+pairs[i][0],+pairs[i][1],c]),false);
+ [...$('keys').children].forEach((b,k)=>{
+  let v=cols[k],date=['Absent','Early','Late'][v];b.className=['','R','B'][v];
+  b.innerHTML=pairs[k]+'<small>'+date+'</small>';
+  b.setAttribute('aria-label','Pair '+pairs[k]+', '+date+'. Change to '+['early','late','absent'][v])
+ });arcs=compile(cols);design()
+}
+function design(){
+ let d=+$('noise').value,r=+$('drift').value,f=$('fault').checked;
+ let {worst,group,full,miss,count}=price(cols,arcs,d,r,f),rad=worst/1000,fl=2*(d+r)/1000;
+ put('radius',fmt(rad,4));put('floor',fmt(fl));put('tau',tau(cols));put('aCount',cols.filter(x=>x).length+' reports   /   '+(f?'One possible fault':'All trusted'));
+ put('guarantee',isFinite(rad)?'The estimated source ratio can be guaranteed within a factor of '+fmt(Math.exp(rad),4)+'.':'No finite uniform bound on the log change survives.');
+ put('worst',group.length?'A worst case sets aside '+group.map(i=>pairs[i]).join(' and ')+'.':'This calculation uses the intact schedule.');
+ put('counts',count+' case'+(count===1?'':'s')+' examined. '+full+' attain the lower bound. '+miss+' give an unbounded interval at the zero record.');
+ put('designNote',rad===fl?'This arrangement reaches the best accuracy the bounds permit.':!isFinite(rad)?'Two different source histories can fit a common record however far apart their log changes are.':'The change has a finite error bound. The date arrangement costs an extra '+fmt(rad-fl,4)+' in worst log error.');
+ put('tolerances','Current limits   δ = '+fmt(d/1000)+'   ·   ρ = '+fmt(r/1000))
+}
+const fixed=compile(nine),late=[1,2,5,6,8],defaults=[0,50,50,50,120];
+function infer(y){
+ let feasible=[];
+ for(let i=0;i<10;i++)if(nine[i]){
+  let lo=-Infinity,hi=Infinity;
+  for(let a of fixed){
+   if(a.mask&(1<<i))continue;
+   let v=a.l*10+a.h*5;
+   for(let [k,s] of a.path)v+=s*y[k];
+   if(a.c===0&&v<0){lo=Infinity;hi=-Infinity;break}
+   if(a.c>0)hi=Math.min(hi,v/a.c);
+   if(a.c<0)lo=Math.max(lo,v/a.c);
+   if(hi<lo)break
+  }
+  if(lo<=hi)feasible.push([lo/1000,hi/1000,i])
+ }return feasible
+}
+function record(){
+ let y=Array(10).fill(0);
+ late.forEach(i=>{y[i]=+$('y'+i).value;put('out'+i,fmt(y[i]/1000))});
+ let options=infer(y),union=[];
+ $('options').innerHTML=options.map(([l,h,i])=>'<tr><td>'+pairs[i]+'</td><td>'+bounds(l,h)+'</td></tr>').join('')||'<tr><td colspan="2">No compatible exclusion</td></tr>';
+ for(let [l,h] of options.sort((a,b)=>a[0]-b[0])){
+  let prev=union.at(-1);if(prev&&l<=prev[1])prev[1]=Math.max(prev[1],h);else union.push([l,h])
+ }
+ put('rUnion',union.map(p=>bounds(...p)).join(' ∪ ')||'No explanation');
+ $('recChart').style.display=union.length?'block':'none';
+ if(!union.length){put('recVerdict','No single exclusion reconciles the record with both tolerances.');put('caseNote','The assumptions and this record are inconsistent.');return}
+ plot('recChart',union);let l=union[0][0],h=union.at(-1)[1],mid=(l+h)/2;
+ put('recVerdict',l>0?'Every possible history shows an increase.':h<0?'Every possible history shows a decrease.':union.some(([a,b])=>a<=0&&b>=0)?'An unchanged source is possible.':'Both directions are possible, but zero is excluded.');
+ put('caseNote','Minimax estimate '+fmt(mid,4)+'. Worst log error for this record '+fmt((h-l)/2,4)+'. '+(union.length>1?'The gap between intervals contains impossible changes.':'Overlapping intervals are combined.'))
+}
+function resetRecord(){late.forEach((i,k)=>{$('y'+i).value=defaults[k]});record()}
+for(let i of late){
+ let k='y'+i;
+ $('recordControls').insertAdjacentHTML('beforeend','<label for="'+k+'" class="range">Pair '+pairs[i]+'<output id="out'+i+'"></output></label><input type="range" min="-100" max="180" step="1" id="'+k+'">');
+ $(k).oninput=record
+}
+$('restore').onclick=resetRecord;
+buttons('presets',['Ten pairs','Nine pairs','Eight pairs'],setDesign);
+buttons('keys',pairs,i=>{cols[i]=(cols[i]+1)%3;setDesign(-1)});
+buttons('rings',['Alternating','Grouped','Mixed','Balanced signs'],ring);
+$('fault').onchange=design;for(let id of ['noise','drift','signal'])$(id).oninput=()=>{ring();design()};
+ring();setDesign(0);resetRecord();
+</script></body></html>

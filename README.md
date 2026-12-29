@@ -88,6 +88,12 @@ limitations, contribution routes and reuse terms.
 
 ## Investigate mathematics and make it teachable
 
+**[ATLAS Nic III · When the instrument itself changes](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/#atlas-nic-iii)** · 29 December 2026
+
+Did the source grow brighter, or did the instrument grow more sensitive? At two dates, every receiver may drift and one report may be false. With common positive bounds on log error and drift and no repeated pair, nine reports first give a finite guarantee. Ten attain the smallest possible error. The only optimal arrangement at ten is a pentagon on one date and its diagonals on the other, up to names and unused receivers.
+
+[Paper](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/ATLAS_Nic_III.pdf) · [Interactive laboratory](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/ATLAS_Nic_III_Lab.html) · [Ten results](site/math-arcade/applied-physics/ATLAS_Nic_III_Contributions.csv) · [Calculations and code](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/ATLAS_Nic_III_Research.zip) · [Zenodo DOI 10.5281/zenodo.25755042](https://doi.org/10.5281/zenodo.25755042)
+
 **[ATLAS Nic II · When one reading can be wrong](https://albertito-ai.github.io/Albertito-AI/math-arcade/applied-physics/#atlas-nic-ii)** · 29 December 2026
 
 One report can be wrong by any amount. The ratio of two gains still has a sharp error bound, even when neither individual log gain has a finite one. In a two-hub array with six peripheral receivers, seven extra comparisons attain the best accuracy. Keeping the original three pairs costs an eighth.
