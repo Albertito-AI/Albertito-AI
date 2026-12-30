@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build the IBOL teaching companion from its reviewed, edition-specific data."""
 from pathlib import Path
+import base64
 import csv
 import hashlib
 import html
@@ -184,7 +185,16 @@ Published 6 November 2026 by University of Groningen Press. DOI: {DOI}. The book
                      'Anton-OFL.txt', 'Fraunces-OFL.txt'):
             info = zipfile.ZipInfo('IBOL_Classroom_Kit/print/' + name, (2026,11,7,0,0,0))
             info.compress_type = zipfile.ZIP_DEFLATED
-            z.writestr(info, (SITE.parent / 'print' / name).read_bytes())
+            shared = SITE.parent / 'print'
+            payload = (shared / name).read_bytes()
+            if name == 'identity.css':
+                # CSS variables are used from different directories. Embed these
+                # two small textures so the portable kit needs no site root.
+                for texture in ('paper.svg', 'spark.svg'):
+                    hosted = f'/Albertito-AI/print/{texture}'.encode()
+                    inline = b'data:image/svg+xml;base64,' + base64.b64encode((shared / texture).read_bytes())
+                    payload = payload.replace(hosted, inline)
+            z.writestr(info, payload)
         for p in sorted((ROOT/'scripts/ibol').iterdir()):
             if not p.is_file() or p.name not in {'catalog.py', 'cli.py', 'fetch_book.py', 'mcp_server.py', 'requirements.txt'}:
                 continue
