@@ -37,6 +37,22 @@ The demo uses this example input. To try a variation, save just the JSON object 
 }
 ```
 
+## Repeated questions and batch searches
+
+From a trusted checkout, use the local Python interface to ask several questions at once.
+
+```python
+from runpy import run_path
+
+assistant = run_path("atlas_assist/assist.py")
+questions = ["research library", "catalogue metadata", "source records"]
+results = assistant["search_many"](questions, limit=3)
+```
+
+The result list follows question order. Each batch reads and hashes each configured source once. Files are read in sequence, so editing several files during a batch can mix their revisions. Use separate calls to `search` to recheck the files before each question. Each batch takes 1 to 128 questions of up to 400 characters, a limit of 1 to 8 results per question and at most 4 MiB of compact JSON output.
+
+The first query scans the collection. A different query over unchanged sources can build an in-memory index. A multi-question batch can build it immediately. The index retains numeric positions, counts and keyed term digests. It stores no original questions, words or excerpts between calls. No index is written to disk. If the collection exceeds 32 documents, 524,288 characters, 4,096 passages, 8,192 distinct terms or 24,576 term and passage pairs, ranking falls back to a scan. A one-off command may see no benefit. Measure complete sessions, including the first read and index build.
+
 ## Connect an assistant
 
 For a client that accepts an `mcpServers` configuration, replace the script path with the absolute path in the checkout. Use a separate entry for each project. Review the code and client permissions first.
@@ -109,14 +125,17 @@ python3 -ISB atlas_assist/audit.py ../policykit ../atlas-footnote-organiser
 python3 -ISB atlas_assist/audit.py --all .. --json
 ```
 
-The [review snapshot](reviewed.json) covers the public assistant files and the selected sources on 14 December 2026. It includes proposed versions that may still be on review branches. To test a checkout of a pending change, use its assistant branch. The checker reads only named files, ignores differences between LF and CRLF line endings and never executes code from another project. Use stable local checkouts with no concurrent writers. A missing directory or a changed document is a reason to inspect that project. New material can be legitimate.
+The [review snapshot](reviewed.json) covers the public assistant files and the selected sources on 30 December 2026. It includes proposed versions that may still be on review branches. To test a checkout of a pending change, use its assistant branch. The checker reads only named files, ignores differences between LF and CRLF line endings and never executes code from another project. Use stable local checkouts with no concurrent writers. A missing directory or a changed document is a reason to inspect that project. New material can be legitimate.
 
 Exit code 0 means the selected checks matched, 1 means a file or checkout needs attention, and 2 indicates invalid arguments or a broken snapshot. A match cannot establish current remote status, legal accuracy or software safety. No private repository names are included. Run each private project's checks within its own authorised environment.
 
-The following two assistants were still in review when the snapshot was prepared. These links identify the exact revisions for comparison. Use a trusted local checkout and review any pending change before connecting it.
+## Reproduce the reviewed set
 
-- [colibri-atlas at ff2094137](https://github.com/Albertito-AI/colibri-atlas/tree/ff209413759d10ebd4a020f073b7c778b3595332)
-- [rea-atlas at 77e24436b](https://github.com/Albertito-AI/rea-atlas/tree/77e24436bcf51dc0c0ce656c5d949376c0b2b56c)
+For each companion, use the exact `review_commit` in the [public revision list](../config/portfolio_review.json). Some revisions may be awaiting integration. Use this hub checkout with those versions. A proposed version can differ from the default branch. The connector deliberately refuses a mismatched checkout.
+
+Run `python3 -ISB scripts/check_portfolio.py` from the repository root to validate the list. Use `--live` to read GitHub tree metadata for each public project. No remote code is executed. The [read-only review](../.github/workflows/portfolio-review.yml) runs weekly and on changes to that inventory. The existing profile checks exercise the hub itself. No private project paths are included.
+
+The digest covers sorted path and Git blob pairs for Python files, workflow definitions and the listed extra paths. A previous revision result means that the pre-integration files still match the earlier snapshot. A new digest or an incomplete response calls for investigation. The check does not verify dependencies installed elsewhere, runtime behaviour, website delivery or third-party service availability. Review the diff and test a new candidate before replacing any digest.
 
 The atlas-reweave entry uses the standalone assistant with the existing architecture guide. It does not require the proposed package release.
 

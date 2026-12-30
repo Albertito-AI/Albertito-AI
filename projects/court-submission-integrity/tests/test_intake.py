@@ -3,6 +3,7 @@ from copy import deepcopy
 import hashlib
 from io import BytesIO
 import json
+import os
 from pathlib import Path
 import tempfile
 import sys
@@ -225,7 +226,8 @@ class DocumentIntakeTests(unittest.TestCase):
         writer.add_blank_page(width=100, height=100)
         stream = BytesIO()
         writer.write(stream)
-        segments, warnings, _ = _pdf(stream.getvalue())
+        with patch.dict(os.environ, COURT_TRUSTED_PDF_SHA256=hashlib.sha256(stream.getvalue()).hexdigest()):
+            segments, warnings, _ = _pdf(stream.getvalue())
         self.assertEqual(segments, [])
         self.assertTrue(any('page 1' in n and 'unextractable' in n for n in warnings))
 
@@ -240,8 +242,9 @@ class DocumentIntakeTests(unittest.TestCase):
         writer.encrypt('fictional-test-password')
         stream = BytesIO()
         writer.write(stream)
-        with self.assertRaises(InputError):
-            _pdf(stream.getvalue())
+        with patch.dict(os.environ, COURT_TRUSTED_PDF_SHA256=hashlib.sha256(stream.getvalue()).hexdigest()):
+            with self.assertRaisesRegex(InputError, 'Encrypted PDFs'):
+                _pdf(stream.getvalue())
 
     def test_complete_text_workflow(self):
         with tempfile.TemporaryDirectory() as d:

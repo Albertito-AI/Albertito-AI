@@ -6,7 +6,10 @@ application package, accept paths to source files, or expose an inline fallback.
 from __future__ import annotations
 
 from io import BytesIO
+import hashlib
 import json
+import os
+import re
 import sys
 
 MAX_BYTES = 5 * 1024 * 1024
@@ -64,6 +67,14 @@ def _extract() -> dict:
             raise WorkerError('decoder_policy_unavailable')
     except Exception as exc:
         raise WorkerError('decoder_policy_unavailable') from exc
+    # GHSA-rvrg-hgq3-7xhv. Keep the hold in place until a corrected
+    # release has passed review. Match the bytes that will actually be read.
+    if os.environ.get('COURT_TRUSTED_PDF_SHA256') != hashlib.sha256(data).hexdigest():
+        raise WorkerError('pdf_approval_required')
+    version = getattr(pypdf, '__version__', '')
+    if not re.fullmatch(r'7[.]([0-9]{1,6})[.]([0-9]{1,6})', version) or tuple(
+            map(int, version.split('.'))) < (7, 4, 2):
+        raise WorkerError('parser_version')
     reader = pypdf.PdfReader(BytesIO(data), strict=True)
     if reader.is_encrypted:
         raise WorkerError('encrypted')
