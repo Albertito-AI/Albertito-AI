@@ -20,7 +20,7 @@
   --print-orange: #ff481e;
   --print-title: "Anton", "Poster fallback", Impact, "Arial Narrow", sans-serif;
   --print-slant: "Fraunces", Georgia, serif;
-  --print-grain: url("paper.svg");
+  --print-grain: url("/Albertito-AI/print/paper.svg");
 }
 
 /* Match the measure of the condensed capitals while the font loads. */
@@ -31,6 +31,6 @@
   font-weight: 400;
 }
 @media screen {
-  :root { --print-spark: url("spark.svg"); }
+  :root { --print-spark: url("/Albertito-AI/print/spark.svg"); }
   ::selection { background: var(--print-lime); color: var(--print-black); }
 }
