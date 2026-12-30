@@ -47,6 +47,16 @@ verified resource limits.** Core, TXT/Markdown and DOCX behaviour is retained.
 The PDF worker ignores `PYTHONPATH` and user-site packages; use a virtual
 environment and install `.[pdf]` there. The program installs nothing itself.
 
+**Temporary PDF restriction.** The [upstream advisory](https://github.com/py-pdf/pypdf/security/advisories/GHSA-rvrg-hgq3-7xhv)
+covers pypdf versions below 7.5.0. The optional 7.4.2 floor addresses earlier
+issues. Keep untrusted PDFs out of this workflow. For a fictional fixture from
+a trusted source, set `COURT_TRUSTED_PDF_SHA256` for one invocation to the
+independently approved lowercase SHA-256 digest of that fixture. A missing,
+malformed or different digest stops extraction before the parser opens the
+document. Never generate an approval automatically from incoming material.
+Review the release and repeat the isolation and fidelity checks before lifting
+this restriction.
+
 PDF parsing has a 1 GiB address-space cap, 35 CPU seconds, a 45-second parent
 deadline and a 16 MiB result-file cap, with stricter existing soft and hard OS
 limits retained. The optional external `jbig2dec` helper is disabled; text streams

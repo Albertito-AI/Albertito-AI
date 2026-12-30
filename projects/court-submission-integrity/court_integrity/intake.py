@@ -178,7 +178,8 @@ def _pdf_result(data: bytes) -> dict:
             process = subprocess.Popen(
                 [sys.executable, '-I', '-B', str(_PDF_WORKER)],
                 stdin=subprocess.PIPE, stdout=output, stderr=subprocess.DEVNULL,
-                env={'LANG': 'C.UTF-8', 'LC_ALL': 'C.UTF-8'},
+                env={'LANG': 'C.UTF-8', 'LC_ALL': 'C.UTF-8',
+                     'COURT_TRUSTED_PDF_SHA256': os.environ.get('COURT_TRUSTED_PDF_SHA256', '')},
                 close_fds=True, start_new_session=True,
             )
             try:
@@ -211,6 +212,8 @@ def _pdf_result(data: bytes) -> dict:
         'isolation_unavailable': 'PDF resource limits could not be installed and verified; no inline parsing is attempted',
         'parser_unavailable': 'PDF intake requires pypdf in this Python interpreter or virtual environment; no automatic installation is attempted',
         'decoder_policy_unavailable': 'PDF external-decoder suppression could not be verified; parsing is refused',
+        'pdf_approval_required': 'PDF intake is restricted to a trusted fixture matching COURT_TRUSTED_PDF_SHA256',
+        'parser_version': 'PDF intake requires a stable pypdf release from 7.4.2 up to but excluding 8',
         'input_limit': 'Document exceeds 5 MiB input limit',
         'encrypted': 'Encrypted PDFs are not supported; supply a permitted readable copy',
         'page_limit': 'PDF exceeds 200-page local prototype limit',

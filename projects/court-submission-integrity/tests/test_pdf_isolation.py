@@ -58,6 +58,10 @@ def fictional_pdf(pages, *, compressed=False, filter_name=None):
     return bytes(result)
 
 
+def approve_fixture(data):
+    return patch.dict(os.environ, COURT_TRUSTED_PDF_SHA256=hashlib.sha256(data).hexdigest())
+
+
 class PdfPlatformTests(unittest.TestCase):
     def test_unsupported_platforms_reject_before_launch(self):
         for platform in ('win32', 'darwin', 'freebsd14'):
@@ -306,7 +310,7 @@ class PdfWorkerBoundaryTests(unittest.TestCase):
         self.assertTrue(marker.exists())
         marker.unlink()
         with self.script(self.worker_import() + configure + 'sys.exit(worker.main())\n'):
-            with self.assertRaisesRegex(InputError, 'PDF extraction failed'):
+            with approve_fixture(data), self.assertRaisesRegex(InputError, 'PDF extraction failed'):
                 intake._pdf_result(data)
         self.assertFalse(marker.exists())
 
@@ -330,12 +334,21 @@ class PdfWorkerBoundaryTests(unittest.TestCase):
 @unittest.skipUnless(LINUX, 'PDF parsing requires the validated Linux worker')
 @unittest.skipUnless(HAS_PYPDF, 'optional pypdf not installed in this interpreter')
 class SyntheticPdfTests(unittest.TestCase):
+    def test_unapproved_or_changed_input_is_rejected(self):
+        data = fictional_pdf(['first'])
+        changed = fictional_pdf(['other'])
+        for approval in ('', '*', '0' * 64, hashlib.sha256(data).hexdigest()):
+            with self.subTest(approval=approval), patch.dict(os.environ, COURT_TRUSTED_PDF_SHA256=approval):
+                with self.assertRaisesRegex(InputError, 'COURT_TRUSTED_PDF_SHA256'):
+                    intake._pdf(changed)
+
     def test_text_metadata_and_original_hash_are_preserved(self):
         data = fictional_pdf(['FICTIONAL café [2099] SGHC 900001 at [12].', '', 'Fictional final page.'])
         with tempfile.TemporaryDirectory() as directory:
             source = Path(directory) / 'fictional.pdf'
             source.write_bytes(data)
-            result = intake.extract_document(source)
+            with approve_fixture(data):
+                result = intake.extract_document(source)
             self.assertEqual(source.read_bytes(), data)
         self.assertEqual(set(result), {'input_name', 'input_file_sha256', 'input_bytes',
                                       'format', 'parser', 'extraction_status', 'notes', 'segments'})
@@ -358,21 +371,24 @@ class SyntheticPdfTests(unittest.TestCase):
     def test_compressed_oversized_text_block_is_rejected(self):
         data = fictional_pdf(['A' * 100001], compressed=True)
         self.assertLess(len(data), 5000)
-        with self.assertRaisesRegex(InputError, '100,000 characters'):
+        with approve_fixture(data), self.assertRaisesRegex(InputError, '100,000 characters'):
             intake._pdf(data)
 
     def test_more_than_200_pages_is_rejected(self):
-        with self.assertRaisesRegex(InputError, '200-page'):
-            intake._pdf(fictional_pdf([''] * 201))
+        data = fictional_pdf([''] * 201)
+        with approve_fixture(data), self.assertRaisesRegex(InputError, '200-page'):
+            intake._pdf(data)
 
     def test_total_text_limit_is_enforced_in_worker(self):
         data = fictional_pdf(['A' * 96000] * 21, compressed=True)
         self.assertLess(len(data), 20000)
-        with self.assertRaisesRegex(InputError, '2,000,000 characters'):
+        with approve_fixture(data), self.assertRaisesRegex(InputError, '2,000,000 characters'):
             intake._pdf(data)
 
     def test_whitespace_only_page_retains_empty_page_contract(self):
-        segments, notes, _ = intake._pdf(fictional_pdf([' ' * 100001], compressed=True))
+        data = fictional_pdf([' ' * 100001], compressed=True)
+        with approve_fixture(data):
+            segments, notes, _ = intake._pdf(data)
         self.assertEqual(segments, [])
         self.assertTrue(any('page 1 is empty or unextractable' in note for note in notes))
 
@@ -381,8 +397,9 @@ class SyntheticPdfTests(unittest.TestCase):
             root = Path(directory)
             marker = root / 'unexpected-import'
             (root / 'pypdf.py').write_text(f"from pathlib import Path\nPath({str(marker)!r}).write_text('wrong module')\nraise RuntimeError('wrong module')\n")
-            with patch.dict(os.environ, {'PYTHONPATH': str(root)}):
-                segments, _, _ = intake._pdf(fictional_pdf(['Fictional isolated import.']))
+            data = fictional_pdf(['Fictional isolated import.'])
+            with approve_fixture(data), patch.dict(os.environ, {'PYTHONPATH': str(root)}):
+                segments, _, _ = intake._pdf(data)
             self.assertEqual(segments[0]['text'], 'Fictional isolated import.')
             self.assertFalse(marker.exists())
 
@@ -391,7 +408,8 @@ class SyntheticPdfTests(unittest.TestCase):
             source = Path(directory) / 'fictional-malformed.pdf'
             source.write_bytes(b'%PDF-1.4\nnot a valid document\n%%EOF\n')
             output = Path(directory) / 'report'
-            self.assertEqual(intake.main([str(source), '--output', str(output)]), 2)
+            with approve_fixture(source.read_bytes()):
+                self.assertEqual(intake.main([str(source), '--output', str(output)]), 2)
             self.assertFalse(output.exists())
 
 

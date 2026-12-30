@@ -1,0 +1,38 @@
+name: Public portfolio review
+on:
+  pull_request:
+    paths:
+      - 'config/portfolio_review.json'
+      - 'scripts/check_portfolio.py'
+      - '.github/workflows/portfolio-review.yml'
+  schedule:
+    - cron: '43 22 * * 0'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'config/portfolio_review.json'
+      - 'scripts/check_portfolio.py'
+      - '.github/workflows/portfolio-review.yml'
+permissions:
+  contents: read
+concurrency:
+  group: portfolio-review
+  cancel-in-progress: false
+jobs:
+  inspect:
+    if: github.repository == 'Albertito-AI/Albertito-AI' && (github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check the inventory and local companion
+        run: |
+          python3 -ISB -m unittest discover -s tests -p 'test_portfolio_review.py'
+          python3 -ISB -m unittest discover -s tests -p 'test_atlas_assist.py'
+      - name: Compare public file inventories with reviewed snapshots
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -ISB scripts/check_portfolio.py --live
