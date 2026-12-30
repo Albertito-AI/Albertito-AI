@@ -5,6 +5,7 @@ they do not substitute for browser, accessibility or doctrinal review.
 """
 from collections import Counter
 from html.parser import HTMLParser
+import base64
 import json
 from pathlib import Path
 import re
@@ -153,6 +154,16 @@ class CompanionIntegrityTests(unittest.TestCase):
         for name in ("book", "lessons", "quiz", "cases", "sorter"):
             with self.subTest(data=name):
                 self.assertEqual(actual[name], json.loads((SITE / f"data/{name}.json").read_text()))
+
+    def test_offline_textures_match_the_packaged_artwork(self):
+        with zipfile.ZipFile(SITE / "downloads/IBOL_Classroom_Kit.zip") as kit:
+            root = "IBOL_Classroom_Kit/print/"
+            css = kit.read(root + "identity.css")
+            self.assertNotIn(b"/Albertito-AI/print/", css)
+            for name in ("paper.svg", "spark.svg"):
+                with self.subTest(texture=name):
+                    encoded = base64.b64encode(kit.read(root + name))
+                    self.assertIn(b'url("data:image/svg+xml;base64,' + encoded + b'")', css)
 
     def test_classroom_archive_contains_runtime_and_install_requirements(self):
         archive = SITE / "downloads/IBOL_Classroom_Kit.zip"
