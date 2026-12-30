@@ -46,7 +46,8 @@ from runpy import run_path
 
 assistant = run_path("atlas_assist/assist.py")
 questions = ["research library", "catalogue metadata", "source records"]
-results = assistant["search_many"](questions, limit=3)
+search_many = assistant["search_many"]
+results = search_many(questions, limit=3)
 ```
 
 The result list follows question order. Each batch reads and hashes each configured source once. Files are read in sequence, so editing several files during a batch can mix their revisions. Use separate calls to `search` to recheck the files before each question. Each batch takes 1 to 128 questions of up to 400 characters, a limit of 1 to 8 results per question and at most 4 MiB of compact JSON output.
