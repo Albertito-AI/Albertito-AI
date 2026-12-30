@@ -320,6 +320,51 @@ class PipelineTests(unittest.TestCase):
         self.assertTrue(all(i["last_metadata_check"] == NOW for i in new_records))
         self.assertEqual(next_day["last_successful_refresh"], NOW)
 
+    def test_ambiguous_or_nonfinite_json_never_reaches_local_state(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "registry.json"
+            for raw in ('{"item":{"doi":1,"doi":2}}', '[NaN]', '[Infinity]', '[-Infinity]', '[1e600]'):
+                with self.subTest(raw=raw), self.assertRaises(pipeline.ValidationError):
+                    path.write_text(raw, encoding="utf-8")
+                    pipeline.load_json(path)
+
+    def test_duplicate_registry_fields_are_not_silently_replaced(self):
+        opener = mock.MagicMock()
+        opener.open.return_value.__enter__.return_value.read.return_value = (
+            b'{"status":"ok","message":{"items":[{"DOI":"first","DOI":"second"}]}}'
+        )
+        with mock.patch.object(pipeline.urllib.request, "build_opener", return_value=opener):
+            with self.assertRaises(pipeline.ValidationError):
+                pipeline.fetch_json(pipeline.API)
+        opener.open.assert_called_once()
+
+    def test_one_malformed_type_does_not_abort_the_batch(self):
+        self.responses[self.source["id"]]["items"] = [work(1, type=[]), work(2)]
+        result = self.build()
+        self.assertEqual([i["doi"] for i in result["items"]], ["10.5555/example-2"])
+        self.assertEqual(result["changes"]["rejected"]["unsupported_record_type"], 1)
+
+    def test_pending_replacement_flags_current_copy(self):
+        self.source["daily_limit"] = 1
+        self.responses[self.source["id"]]["items"] = [
+            work(1), work(2), work(2, publisher="Corrected"), work(2, **{"updated-by": [{"type": "correction"}]})
+        ]
+        result = self.build()
+        self.assertEqual(len(result["pending"]), 1)
+        queued = result["pending"][0]
+        self.assertEqual(queued["publisher"], "Corrected")
+        self.assertEqual(queued["review_status"], "needs_review")
+
+    def test_pending_lookups_scale_with_records_not_pairs(self):
+        original = pipeline.item_doi
+        def count(n):
+            self.responses[self.source["id"]]["items"] = [work(i) for i in range(n)]
+            with mock.patch.object(pipeline, "item_doi", wraps=original) as normalise:
+                result = self.build()
+                self.assertEqual(len(result["pending"]) + len(result["items"]), n)
+                return normalise.call_count
+        self.assertLessEqual(count(100), 2.5 * count(50))
+
     def test_pending_overflow_is_bounded_and_reported(self):
         self.source["daily_limit"] = 3  # Exercise the three-record boundary explicitly.
         self.config["pending_limit_per_topic"] = 2
