@@ -15,6 +15,7 @@ import html
 from html.parser import HTMLParser
 import ipaddress
 import json
+import math
 import os
 from pathlib import Path
 import re
@@ -151,12 +152,35 @@ def item_url(item):
     return canonical_url(item.get("citation", {}).get("url") or item.get("verification", {}).get("source_url") or next((l.get("url") for l in item.get("links", []) if isinstance(l, dict)), ""))
 
 
+def _unique_fields(pairs):
+    record = dict(pairs)
+    if len(record) != len(pairs):
+        raise ValidationError("Duplicate JSON field")
+    return record
+
+
+def _finite_number(token):
+    number = float(token)
+    if not math.isfinite(number):
+        raise ValidationError("Non-finite JSON number")
+    return number
+
+
+def _read_json(text):
+    """Use identical rules for registry receipts and files retained between runs."""
+    try:
+        return json.loads(text, object_pairs_hook=_unique_fields,
+                          parse_float=_finite_number, parse_constant=_finite_number)
+    except RecursionError as exc:
+        raise ValidationError("JSON nesting exceeds the parser limit") from exc
+
+
 def load_json(path, default=None):
     if not path.exists() and default is not None:
         return copy.deepcopy(default)
     if path.stat().st_size > 25_000_000:
         raise ValidationError(f"Oversized local input: {path.name}")
-    return json.loads(path.read_text(encoding="utf-8"))
+    return _read_json(path.read_text(encoding="utf-8"))
 
 
 def validate_config(config):
@@ -336,7 +360,7 @@ def normalise_work(work, source, now, minimum_year):
     date = publication_date(work, now, minimum_year)
     if not doi or len(title) < 8 or not publisher or not authors or not date:
         return None, "missing_or_invalid_metadata"
-    if work.get("type") not in ALLOWED_TYPES:
+    if not isinstance(work.get("type"), str) or work["type"] not in ALLOWED_TYPES:
         return None, "unsupported_record_type"
     if update_flag(work):
         return None, "update_notice"
@@ -438,7 +462,7 @@ def fetch_json(url):
                 data = response.read(MAX_RESPONSE_BYTES + 1)
                 if len(data) > MAX_RESPONSE_BYTES:
                     raise ValidationError("Crossref response exceeds the size limit")
-                payload = json.loads(data.decode("utf-8"))
+                payload = _read_json(data.decode("utf-8"))
                 if not isinstance(payload, dict) or payload.get("status") != "ok" or not isinstance(payload.get("message"), dict):
                     raise ValidationError("Unexpected Crossref response shape")
                 return payload["message"], hashlib.sha256(data).hexdigest()
@@ -568,6 +592,18 @@ def build_library(config, references, base, previous, responses, now, rechecks=N
     prior_runs = {r["id"]: r for r in previous.get("source_runs", [])}
     sources = {s["id"]: s for s in config["sources"]}
     pending = {i["id"]: copy.deepcopy(i) for i in previous.get("pending", []) if i["id"] not in ids and item_doi(i) not in doi_to_id and item_url(i) not in urls}
+    # Keep the queue keyed by record ID for stable output. Normalise each
+    # pending DOI once for lookups, including notices about a different work.
+    pending_ids = {item_doi(item): key for key, item in pending.items()}
+
+    def queue(item):
+        pending[item["id"]] = item
+        pending_ids[item["doi"]] = item["id"]
+
+    def dequeue(item):
+        del pending[item["id"]]
+        pending_ids.pop(item_doi(item), None)
+
     coverage = copy.deepcopy(previous.get("coverage", {"sources": {}}))
     coverage["mode"] = "bounded_discovery"
     coverage["notice"] = "Discovery samples a recent index-date window and a rotating bounded page of historical publication years. It is not an exhaustive literature search. A full pending queue may defer additional discoveries until a later sampling cycle."
@@ -637,7 +673,7 @@ def build_library(config, references, base, previous, responses, now, rechecks=N
             if not target_doi:
                 continue
             notice_targets.add(target_doi)
-            target = items.get(doi_to_id.get(target_doi)) or next((p for p in pending.values() if item_doi(p) == target_doi), None)
+            target = items.get(doi_to_id.get(target_doi)) or pending.get(pending_ids.get(target_doi))
             if target and target.get("origin") == "crossref":
                 target["review_status"] = "needs_review"
                 target["review_note"] = "A separately retrieved publisher notice reports an update, correction, withdrawal or retraction of this DOI."
@@ -680,7 +716,7 @@ def build_library(config, references, base, previous, responses, now, rechecks=N
             if raw_doi and raw_doi in notice_targets:
                 receipt["rejected"]["update_notice"] = receipt["rejected"].get("update_notice", 0) + 1
                 continue
-            existing_pending = next((p for p in pending.values() if item_doi(p) == raw_doi), None)
+            existing_pending = pending.get(pending_ids.get(raw_doi))
             if existing_pending and update_flag(work):
                 existing_pending["review_status"] = "needs_review"
                 existing_pending["review_note"] = update_flag(work)
@@ -700,11 +736,11 @@ def build_library(config, references, base, previous, responses, now, rechecks=N
                     if existing_pending["review_status"] == "needs_review":
                         item["review_status"] = "needs_review"
                         item["review_note"] = existing_pending.get("review_note")
-                    pending[item["id"]] = item
+                    queue(item)
                 receipt["rejected"]["duplicate"] = receipt["rejected"].get("duplicate", 0) + 1
                 continue
             item["discovered_at"] = iso(now)
-            pending[item["id"]] = item
+            queue(item)
         candidates = [i for i in pending.values() if i.get("discovery_source_id") == source["id"]]
         candidates.sort(key=lambda i: (i.get("discovered_at", i["added_at"]), -int(i["publication_date"].replace("-", "").ljust(8, "0")), i["doi"]))
         used_source = sum(i.get("discovery_source_id") == source["id"] for i in added_today)
@@ -721,7 +757,7 @@ def build_library(config, references, base, previous, responses, now, rechecks=N
                 continue
             item["added_at"] = iso(now)
             items[item["id"]] = item
-            del pending[item["id"]]
+            dequeue(item)
             ids.add(item["id"])
             doi_to_id[doi] = item["id"]
             urls.add(url)
@@ -734,7 +770,7 @@ def build_library(config, references, base, previous, responses, now, rechecks=N
         queued = sorted((i for i in pending.values() if i.get("discovery_source_id") == source["id"]), key=lambda i: (i.get("discovered_at", i["added_at"]), i["id"]))
         overflow = queued[config.get("pending_limit_per_topic", 120):]
         for item in overflow:
-            del pending[item["id"]]
+            dequeue(item)
         receipt["pending_limit"] = config.get("pending_limit_per_topic", 120)
         receipt["pending_count"] = len(queued) - len(overflow)
         receipt["pending_overflow"] = len(overflow)
@@ -788,7 +824,7 @@ def review_queue(library):
 
 def atomic_json(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
-    body = json.dumps(data, ensure_ascii=False, indent=2, sort_keys=False) + "\n"
+    body = json.dumps(data, ensure_ascii=False, indent=2, sort_keys=False, allow_nan=False) + "\n"
     with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=path.parent, delete=False) as stream:
         stream.write(body)
         temporary = Path(stream.name)
