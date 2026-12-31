@@ -85,22 +85,58 @@ export function findRoute(values, target, { ops = allOps, integerOnly = false } 
   return visit(values);
 }
 
-function targetCandidates(numbers, ops, integerOnly = false) {
-  const found = new Set();
-  const seen = new Set();
-  function visit(values) {
-    if (values.length === 1) {
-      const { n, d } = values[0];
-      if (d === 1 && n >= 12 && n <= 84) found.add(n);
-      return;
+// Enumerate the two possible shapes of a four-tile expression: ((a b) c) d
+// and (a b) (c d). For each pair, use both orders of subtraction and division.
+// Keep fractions as signed integer pairs, deferring simplification. Four tiles
+// of at most 12 give a bound of 2^3 * 12^4 on each numerator and denominator.
+function targetCandidates(numbers, level) {
+  // Bit 0 marks a qualifying expression. Bit 1 excludes a target with an easier route.
+  const rank = new Uint8Array(85);
+  const expert = level === 2;
+  function record(n, d, easy) {
+    if (d === 0) return;
+    const t = n / d;
+    if (t >= 12 && t <= 84 && Number.isInteger(t)) {
+      rank[t] |= easy ? 2 : 1;
     }
-    const key = stateKey(values);
-    if (seen.has(key)) return;
-    seen.add(key);
-    for (const step of moves(values, ops, integerOnly)) visit(replacePair(values, step));
   }
-  visit(numbers.map(n => fraction(n)));
-  return found;
+
+  // Tricky excludes expressions using only + and *. Expert excludes
+  // expressions whose intermediate values are all integers.
+  function finish(a, b, c, d, easy) {
+    const ad = a * d, bc = b * c, bd = b * d;
+    record(ad + bc, bd, easy);
+    record(a * c, bd, easy);
+    record(ad - bc, bd, expert && easy);
+    record(bc - ad, bd, expert && easy);
+    record(ad, bc, expert && easy);
+    record(bc, ad, expert && easy);
+  }
+
+  function pair(a, b, c, d, easy, emit) {
+    const ad = a * d, bc = b * c, bd = b * d;
+    emit(ad + bc, bd, easy);
+    emit(a * c, bd, easy);
+    emit(ad - bc, bd, expert && easy);
+    emit(bc - ad, bd, expert && easy);
+    if (bc && (expert || ad % bc === 0)) emit(ad, bc, expert && easy && ad % bc === 0);
+    if (ad && (expert || bc % ad === 0)) emit(bc, ad, expert && easy && bc % ad === 0);
+  }
+
+  for (let i = 0; i < 3; i++) {
+    for (let j = i + 1; j < 4; j++) {
+      const [c, d] = numbers.filter((_, k) => k !== i && k !== j);
+      pair(numbers[i], 1, numbers[j], 1, true, (n, den, easy) => {
+        pair(n, den, c, 1, easy, (x, y, ok) => finish(x, y, d, 1, ok));
+        pair(n, den, d, 1, easy, (x, y, ok) => finish(x, y, c, 1, ok));
+        // Two disjoint pairs commute, so take the pair containing tile 0 first.
+        if (i === 0) pair(c, 1, d, 1, easy, (x, y, ok) => finish(x, y, n, den, ok));
+      });
+    }
+  }
+  const targets = [];
+  for (let t = 12; t <= 84; t++) if (rank[t] === 1) targets.push(t);
+  return targets;
 }
 
 export function makeForge(level, seed) {
@@ -111,9 +147,7 @@ export function makeForge(level, seed) {
   }
   for (let attempt = 0; attempt < 12; attempt++) {
     const nums = Array.from({ length: 4 }, () => 2 + pick(level === 2 ? 11 : 8));
-    const attainable = targetCandidates(nums, allOps, level !== 2);
-    const easier = targetCandidates(nums, level === 2 ? allOps : ['+', '*'], true);
-    const targets = [...attainable].filter(t => !easier.has(t)).sort((a, b) => a - b);
+    const targets = targetCandidates(nums, level);
     if (targets.length) return { numbers: nums, target: targets[pick(targets.length)] };
   }
   // Both fallbacks retain the mathematical difficulty guarantee of their tier.
