@@ -11,7 +11,7 @@ My article [*Converging Standards, Divergent Accountability*](https://doi.org/10
 | Research question | Evidence to examine |
 | --- | --- |
 | A factory stops production. Can the board wait until it knows the loss? | [Compare the disclosure rules](https://alberttansinhon.com/asean-esg-law/digest/) in a fictional board exercise. |
-| Can a manager earn more by choosing the proposal with higher emissions? | [Play Boardroom Bonus](https://albertito-ai.github.io/Albertito-AI/math-arcade/boardroom/) and [check the calculation](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/docs/BOARDROOM_WHITE_PAPER.md). |
+| Can a manager earn more by choosing the proposal with higher emissions? | [Play Boardroom Bonus](https://alberttansinhon.com/math-arcade/boardroom/) and [check the calculation](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/docs/BOARDROOM_WHITE_PAPER.md). |
 | What did a judge actually decide? | [Read the ASEAN case law guide](https://alberttansinhon.com/asean-esg-law/cases/) alongside nine court texts. |
 | Who prompted a company to correct its report? | [Trace the dated records in the Enforcement Observatory](https://alberttansinhon.com/asean-esg-law/enforcement/). A correction alone does not establish a breach. |
 
@@ -34,11 +34,11 @@ My essay [*In Whose Keeping?*](https://doi.org/10.5281/zenodo.25156627) returns 
 | Question | Where to begin |
 | --- | --- |
 | Who can authorise payment when a government settles an investment dispute? | Read my article [*Authority to Settle*](https://doi.org/10.84197/5zvy8qdemb) or [download the citation](https://alberttansinhon.com/writings/authority-to-settle/). |
-| Can five tiles rescue 24 rows of a matrix? | [Play Rank Rescue](https://albertito-ai.github.io/Albertito-AI/math-arcade/rank/), [solve The Nine Badges](https://albertito-ai.github.io/Albertito-AI/math-arcade/olympiad/rank/) or [check the evidence in Tan Rank Lab](https://albertito-ai.github.io/Albertito-AI/tan-rank-lab/). Earlier references and counterexamples are welcome. |
+| Can five tiles rescue 24 rows of a matrix? | [Play Rank Rescue](https://alberttansinhon.com/math-arcade/rank/), [solve The Nine Badges](https://alberttansinhon.com/math-arcade/olympiad/rank/) or [check the evidence in Tan Rank Lab](https://alberttansinhon.com/tan-rank-lab/). Earlier references and counterexamples are welcome. |
 | Who arranges care when a live-in carer cannot travel? | Read [*When the carer cannot come*](https://opo.iisj.net/index.php/osls/article/view/2833) or browse [selected scholarship](#selected-scholarship). |
 | Which documents support a lender’s claim? | Read [*Insurance-Backed Offshore Liquidity*](https://books.ugp.rug.nl/ugp/catalog/book/300) and [try the three-record case](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#policy-numbers). |
 | The clock reads 42.09 seconds. Who can certify a national record? | [Make the call in a fictional race](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#record-book), then [read about regulatory authority in sport](https://alberttansinhon.com/writings/constraint-without-succession/). |
-| How can I check a citation? | Try the [Atlas Footnote Organiser](https://albertito-ai.github.io/atlas-footnote-organiser/) for formatting and the [RegNav Evidence Ledger](https://github.com/Albertito-AI/policykit) to trace a claim to its source. |
+| How can I check a citation? | Try the [Atlas Footnote Organiser](https://alberttansinhon.com/atlas-footnote-organiser/formatter/) for formatting and the [RegNav Evidence Ledger](https://github.com/Albertito-AI/policykit) to trace a claim to its source. |
 | Can I reuse a project or connect an agent? | Explore the [Research Lab](https://albertito-ai.github.io/Albertito-AI/lab/), [check attribution and reuse terms](docs/AGENT_START_HERE.md#attribute-the-work-used) or [start with the agent guide](docs/AGENT_START_HERE.md). |
 
 For a [research brief or workshop](#work-with-me), [email me](mailto:info@alberttansinhon.com) with your question, audience and timing. Please leave out confidential material.
@@ -49,9 +49,9 @@ Two working papers follow a climate claim from filing to enforcement. [What does
 
 **[What does the record prove?](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/)** In this fictional case, a ferry operator reports a 10% fall in emissions. Two ships left the fleet. Would you sign its statement? [Examine the figures](https://albertito-ai.github.io/Albertito-AI/evidence-challenges/#ferry-emissions).
 
-**[Play the Math Arcade](https://albertito-ai.github.io/Albertito-AI/math-arcade/)**. Can the move that makes the board look worse be the one that wins? [Try today’s challenge](https://albertito-ai.github.io/Albertito-AI/math-arcade/#daily) · [Download for offline play](https://albertito-ai.github.io/Albertito-AI/math-arcade/offline/Maths_Arcade_Offline.zip) · [Original site](https://alberttansinhon.com/math-arcade/) · [Working papers](https://albertito-ai.github.io/Albertito-AI/maths-arcade-research/).
+**[Play the Math Arcade](https://alberttansinhon.com/math-arcade/)**. Can the move that makes the board look worse be the one that wins? [Try today’s challenge](https://alberttansinhon.com/math-arcade/#daily) · [Download for offline play](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Offline.zip) · [Original site](https://alberttansinhon.com/math-arcade/) · [Working papers](https://alberttansinhon.com/math-arcade/research/).
 
-**[Try the Atlas Math Olympiad](https://albertito-ai.github.io/Albertito-AI/math-arcade/olympiad/)**. Choose a problem, write down an argument, then compare it with the [worked proof](https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/olympiad).
+**[Try the Atlas Math Olympiad](https://alberttansinhon.com/math-arcade/olympiad/)**. Choose a problem, write down an argument, then compare it with the [worked proof](https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/olympiad).
 
 [Teach with the six games](https://alberttansinhon.com/math-arcade/teaching/). Download the [teaching guide with worked solutions (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Teaching_Guide.pdf) or the [six printable player sheets (PDF)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Player_Sheets.pdf).
 
@@ -72,7 +72,7 @@ Working with a club or a class? [Run a human and agent field trial](https://gith
 | Project | Explore |
 | --- | --- |
 | **[ASEAN ESG law and governance](https://alberttansinhon.com/asean-esg-law/)** | Follow a disclosure duty through the rules, judgments, enforcement, literature and issuer documents. Check the [Singapore and Thailand source data](https://github.com/Albertito-AI/sg-th-disclosure-data). |
-| **[Atlas Footnote Organiser](https://albertito-ai.github.io/atlas-footnote-organiser/)** | Enter a source once, switch between OSCOLA, Bluebook, Chicago and other styles, then copy the citation into your paper. [Student handbook](https://albertito-ai.github.io/atlas-footnote-organiser/guides/how-to.html) |
+| **[Atlas Footnote Organiser](https://alberttansinhon.com/atlas-footnote-organiser/formatter/)** | Enter a source once, switch between OSCOLA, Bluebook, Chicago and other styles, then copy the citation into your paper. [Student handbook](https://alberttansinhon.com/atlas-footnote-organiser/formatter/guides/how-to) |
 | **[Atlas Opsbook](https://github.com/Albertito-AI/atlas-opsbook)** | Turn an agent's mistakes into procedures that can be tested and reused. |
 | **[Atlas Reweave](https://github.com/Albertito-AI/atlas-reweave)** | Retain completed computation and revisit the checks that accept it. |
 | **[Atlas Open Mathematics](https://github.com/Albertito-AI/atlas-open-mathematics)** | Reproduce elementary mathematics and work through public teaching lessons. |
@@ -241,8 +241,8 @@ scenes visually, choose landscape, portrait or square format, and download an
 editable JSON brief. The local Python toolkit validates the layout, exports exact
 PNG previews and renders an MP4 with an optional WAV soundtrack.
 
-[**Try the composer**](https://cohortframe-studio.travelingbert.chatgpt.site/#composer)
- · [Download and get started](https://cohortframe-studio.travelingbert.chatgpt.site/#get-started)
+[**Try the composer**](https://alberttansinhon.com/cohortframe/#composer)
+ · [Download and get started](https://alberttansinhon.com/cohortframe/#get-started)
  · [Public source and release checks](https://github.com/Albertito-AI/cohortframe)
  · [CohortFrame on my website](https://alberttansinhon.com/#cohortframe)
 
@@ -267,7 +267,7 @@ with AI. Public source availability does not grant an open-source licence.
 | **Partner with The Human Question** | [Co-publish THQ, mentor students or fund a study](https://thehumanquestionjournal.com/partnerships/). Each study includes a written report, discussion with your team and a bilingual teaching case. [Invest in human judgement, 2027–2031 (PDF)](https://thehumanquestionjournal.com/resources/THQ_Vision_and_Funding_White_Paper.pdf) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25646708). |
 | **Find a resource or collaboration route** | [Explore my connected work](https://alberttansinhon.com/explore/). |
 | **Build and inspect software locally** | [Start with CommCode](https://github.com/Albertito-AI/CommCode#quick-start), a development preview with an editor, tests, Git and application previews. |
-| **Create a short video** | [Open CohortFrame's visual composer](https://cohortframe-studio.travelingbert.chatgpt.site/#composer), then export a brief for local rendering. |
+| **Create a short video** | [Open CohortFrame's visual composer](https://alberttansinhon.com/cohortframe/#composer), then export a brief for local rendering. |
 | **Review a channel's performance** | [Inspect Channel Income OS's synthetic report](https://github.com/Albertito-AI/channel-income-os/blob/main/docs/demo/report.md), then analyse authorised CSV exports locally under its applicable licence. |
 | **Explore court-submission checks** | [Inspect the fictional Court Submission Integrity demo](https://github.com/Albertito-AI/court-submission-integrity/blob/main/docs/DEMO.md). |
 | **Trace a claim to its sources** | [Try the recorded RegNav exercise](https://albertito-ai.github.io/Albertito-AI/lab/#replay). |
@@ -284,7 +284,7 @@ with AI. Public source availability does not grant an open-source licence.
 | **[Atlas Open Mathematics](https://github.com/Albertito-AI/atlas-open-mathematics)** | Reproduce elementary exact-arithmetic and Lean examples, inspect verification records, and turn procedural lessons into public teaching material. | [First teaching lesson](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/lessons/001-domain-matters.md) · [Research protocol](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/docs/RESEARCH_PROTOCOL.md) |
 | **[CommCode](https://github.com/Albertito-AI/CommCode)** | Edit, test, run and export ordinary Git projects locally; review bounded AI proposals when a model is configured. Development prerelease 0.1.0-dev.1. | [Installation](https://github.com/Albertito-AI/CommCode/blob/main/docs/INSTALLATION.md) · [Verification and remaining gates](https://github.com/Albertito-AI/CommCode/blob/main/docs/VERIFICATION.md) |
 | **[Channel Income OS](https://github.com/Albertito-AI/channel-income-os)** | Inspect local CSV analysis, rights holds, revenue scenarios and prioritised experiments. Public commercial preview 0.1.0. | [Synthetic report](https://github.com/Albertito-AI/channel-income-os/blob/main/docs/demo/report.md) · [Export guide](https://github.com/Albertito-AI/channel-income-os/blob/main/docs/EXPORT_GUIDE.md) |
-| **[CohortFrame](https://github.com/Albertito-AI/cohortframe)** | Compose title-card briefs, inspect exact still previews and render local MP4s with retained job records. | [Visual composer](https://cohortframe-studio.travelingbert.chatgpt.site/#composer) · [Installation and downloads](https://cohortframe-studio.travelingbert.chatgpt.site/#get-started) |
+| **[CohortFrame](https://github.com/Albertito-AI/cohortframe)** | Compose title-card briefs, inspect exact still previews and render local MP4s with retained job records. | [Visual composer](https://alberttansinhon.com/cohortframe/#composer) · [Installation and downloads](https://alberttansinhon.com/cohortframe/#get-started) |
 | **[RegNav Evidence Ledger](https://github.com/Albertito-AI/policykit)** | Trace legal propositions to sources and precise locations; inspect human-review declarations and structural gaps in an evidence matrix. | [See demo](https://github.com/Albertito-AI/policykit#see-it-in-action) · [Ten-minute fictional quickstart](https://github.com/Albertito-AI/policykit/blob/main/docs/quickstart.md) |
 | **[Court Submission Integrity](https://github.com/Albertito-AI/court-submission-integrity)** | Inspect supplied-source quotations and pinpoints, annotated consistency and document-production links; retain unknowns and human decisions. | [See demo](https://github.com/Albertito-AI/court-submission-integrity#see-it-in-action) · [Capability guide](https://github.com/Albertito-AI/court-submission-integrity/blob/main/docs/CAPABILITIES.md) · [Collaboration](https://github.com/Albertito-AI/court-submission-integrity/blob/main/docs/COLLABORATION.md) |
 | **[RegNav Source Watch](https://github.com/Albertito-AI/regnav-source-watch)** | Compare committed sources and claim links with a separate GitHub Action, identifying changes needing review rather than determining factual or legal correctness. | [See demo](https://github.com/Albertito-AI/regnav-source-watch#see-it-in-action) · [Action installation](https://github.com/Albertito-AI/regnav-source-watch#add-it-to-a-repository) · [v0.1.0 release](https://github.com/Albertito-AI/regnav-source-watch/releases/tag/v0.1.0) |

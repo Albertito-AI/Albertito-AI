@@ -33,7 +33,7 @@ jobs:
           digest = '3beb92483b027d23149e384e57a0a68c0255b14d6f407dbe397d321fe36786af'
           author = 'https://alberttansinhon.com/'
           research = 'https://albertito-ai.github.io/Albertito-AI/'
-          agent = 'https://albert-agent-network.travelingbert.chatgpt.site/'
+          agent = author + 'research-agent/'
           source = os.environ['SOURCE']
           root, key, pages = {
               'journal': (journal, '5ecd370965fc87611879aeb71c9ec0a7',
@@ -41,7 +41,7 @@ jobs:
               'author': (author, '8244236dbe83400f8514827d5ad213e6',
                          [author, author + 'explore/', author + 'academy/', author + 'the-human-question/',
                           author + 'catalogue/', author + 'for-agents/', author + 'discovery/']),
-              'agent': (agent, 'de5bc05014378dd6ccfbda6642e36b3b', [agent]),
+              'agent': (author, '8244236dbe83400f8514827d5ad213e6', [agent]),
               'research': (research, 'e91a01a659084fc8855aa6b973624151',
                            [research + 'lab/']),
           }[source]

@@ -931,7 +931,7 @@ A visual composer and local Python/FFmpeg toolkit for structured title-card vide
 Attribution: Project contact: Albert Tan Sin Hon. Preserve the authors and contributors identified in the source.<br>
 Rights: Reserved rights. The evaluation package does not grant an open-source or commercial redistribution licence.
 
-[Catalogue destination](https://cohortframe-studio.travelingbert.chatgpt.site/) · [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Quickstart](https://github.com/Albertito-AI/cohortframe/blob/b138d459b21cbb669924e2164ff629597b2f24b6/README.md#quick-start) · [Release evidence](https://github.com/Albertito-AI/cohortframe/blob/b138d459b21cbb669924e2164ff629597b2f24b6/docs/RELEASE_0_2.md) · [Visual composer](https://cohortframe-studio.travelingbert.chatgpt.site/#composer) · [Project whitepaper](https://github.com/Albertito-AI/cohortframe/blob/b138d459b21cbb669924e2164ff629597b2f24b6/wiki/Whitepaper.md) · [Repository](https://github.com/Albertito-AI/cohortframe)
+[Catalogue destination](https://alberttansinhon.com/cohortframe/) · [Source of metadata](https://albertito-ai.github.io/Albertito-AI/lab/data/catalog.json) · [Quickstart](https://github.com/Albertito-AI/cohortframe/blob/b138d459b21cbb669924e2164ff629597b2f24b6/README.md#quick-start) · [Release evidence](https://github.com/Albertito-AI/cohortframe/blob/b138d459b21cbb669924e2164ff629597b2f24b6/docs/RELEASE_0_2.md) · [Visual composer](https://alberttansinhon.com/cohortframe/#composer) · [Project whitepaper](https://github.com/Albertito-AI/cohortframe/blob/b138d459b21cbb669924e2164ff629597b2f24b6/wiki/Whitepaper.md) · [Repository](https://github.com/Albertito-AI/cohortframe)
 
 ### Colibri Atlas: Evidence Replay
 

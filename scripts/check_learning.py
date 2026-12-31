@@ -5,9 +5,9 @@ from playwright.sync_api import sync_playwright, expect
 
 MAIN = "https://alberttansinhon.com"
 PAGES = "https://albertito-ai.github.io"
-SCHOOL = "https://bert-faculties.travelingbert.chatgpt.site"
+SCHOOL = MAIN + "/academy/faculties"
 ARCADES = [MAIN + "/math-arcade/", PAGES + "/Albertito-AI/math-arcade/"]
-TOOLS = PAGES + "/atlas-footnote-organiser/"
+TOOLS = MAIN + "/atlas-footnote-organiser/formatter/"
 GAMES = ("forge", "lattice", "nim", "parity", "reversi", "sudoku")
 
 
@@ -42,7 +42,7 @@ def citations(page):
 
 
 def lessons(page):
-    visit(page, SCHOOL + "/courses.html")
+    visit(page, SCHOOL + "/courses")
     links = page.locator('article a[href^="practice.html#"]')
     targets = links.evaluate_all("a => a.map(t => t.hash.slice(1))")
     require(len(set(targets)) == len(targets) >= 56, "Course practice links missing or duplicated")

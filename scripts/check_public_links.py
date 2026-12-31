@@ -8,15 +8,18 @@ import xml.etree.ElementTree as ET
 DOMAIN = "alberttansinhon.com"
 ROOT = "https://" + DOMAIN
 HUB = "https://albertito-ai.github.io/Albertito-AI"
-SITE = ".travelingbert.chatgpt.site"
-ACADEMY = "https://bert-faculties" + SITE
+ACADEMY = ROOT + "/academy/faculties"
 EXTRA = [
     ACADEMY + "/courses", ACADEMY + "/practice", ACADEMY + "/practice-workbook.zip",
+    ROOT + "/academy/courses/", ROOT + "/cohortframe/", ROOT + "/research-agent/",
+    ROOT + "/research-agent/healthz", ROOT + "/.well-known/agent-card.json",
+    ROOT + "/math-arcade/", ROOT + "/math-arcade/matches/",
+    ROOT + "/math-arcade/olympiad/", ROOT + "/math-arcade/research/",
+    ROOT + "/atlas-footnote-organiser/", ROOT + "/atlas-footnote-organiser/formatter/",
+    ROOT + "/atlas-footnote-organiser/diagnostics/health",
+    ROOT + "/thq/", ROOT + "/thq/issues/2026-number-1/", ROOT + "/sport-governance/",
     "https://thehumanquestionjournal.com/", "https://albertito-ai.github.io/atlas-footnote-organiser/",
     HUB + "/", HUB + "/math-arcade/", HUB + "/public-library/",
-    *["https://" + s + SITE + "/" for s in (
-        "learning-with-bert", "atlas-arcade-matches", "atlas-citation-diagnostics",
-        "albert-agent-network", "cohortframe-studio")],
 ]
 ALLOWED = {urlsplit(a).netloc for a in EXTRA} | {DOMAIN, "www." + DOMAIN}
 LIMIT = 2_500_000
