@@ -106,7 +106,7 @@ async def inspect(expected, expected_snapshot, report):
     proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
     async with httpx2.AsyncClient(proxy=proxy, timeout=30, follow_redirects=False,
                                  event_hooks={"response": [record_response]}) as http:
-        health = await http.get(origin + "/healthz")
+        health = await http.get(origin + "/research-agent/healthz")
         health.raise_for_status()
         data = health.json()
         report["health"] = data

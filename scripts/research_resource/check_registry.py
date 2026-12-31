@@ -10,7 +10,7 @@ from urllib.parse import quote
 from urllib.request import HTTPRedirectHandler, build_opener
 
 NAME = "io.github.Albertito-AI/research-resource-agent"
-ENDPOINT = "https://albert-agent-network.travelingbert.chatgpt.site/api/mcp"
+ENDPOINT = "https://alberttansinhon.com/api/mcp"
 SCHEMA = "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json"
 REGISTRY = "https://registry.modelcontextprotocol.io"
 DEFAULT_SERVER = Path("mcp/research-resource-agent/server.json")

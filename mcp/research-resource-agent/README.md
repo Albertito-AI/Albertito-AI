@@ -3,7 +3,7 @@
 This directory describes a remotely hosted, read-only research resource service
 provided by Albert Tan Sin Hon. Its public MCP endpoint is:
 
-<https://albert-agent-network.travelingbert.chatgpt.site/api/mcp>
+<https://alberttansinhon.com/api/mcp>
 
 The service searches a dated catalogue of public resources and retrieves source
 records and IBOL teaching lessons. Results carry contributor credit, source
@@ -14,7 +14,8 @@ current access information. Enquiries: <info@alberttansinhon.com>.
 
 A current example for cross-script retrieval is [山中玉 · Jade in the Mountain](https://alberttansinhon.com/shan-zhong-yu/). Search for `山中玉` or `Jade in the Mountain`, then retrieve `shan-zhong-yu`. The record describes a personal inscription and links the artwork, text and print edition. The reviewed release counts below refer to the release snapshot.
 
-Version 1.1.2 expands the reviewed snapshot to 91 catalogue records and eight
+Version 1.3.0 uses the public endpoint on alberttansinhon.com. The reviewed
+snapshot includes 171 catalogue records and eight
 IBOL companion lessons. It covers legal scholarship, manuscripts, software and
 teaching, including the source-linked ORCID corpus and its SSRN identifiers.
 Source assertions about work types, dates and contributors retain their
