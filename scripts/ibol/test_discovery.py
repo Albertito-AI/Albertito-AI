@@ -69,6 +69,8 @@ class PublicDiscoveryTests(unittest.TestCase):
         # canonical requests in this project's sitemap.
         self.assertNotIn(BASE, urls)
         self.assertNotIn(BASE + "ibol/", urls)
+        for route in ("math-arcade/", "math-arcade/teaching/", "maths-arcade-research/"):
+            self.assertNotIn(BASE + route, urls)
 
     def test_project_navigation_resolves_every_same_project_resource(self):
         text = (SITE / "llms.txt").read_text(encoding="utf-8")

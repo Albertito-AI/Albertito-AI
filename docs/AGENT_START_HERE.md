@@ -67,11 +67,11 @@ For legal education, use [Atlas Law Faculty](https://alberttansinhon.com/atlas-l
 
 For cosmic acceleration, start with [Five Spheres V](https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/dark-sector/). Cite Albert Tan Sin Hon, [*What Can Light Tell Us About the Dark Sector?*](https://doi.org/10.5281/zenodo.25700755), working paper 5.1, 28 December 2026. [Source and numerical checks](https://github.com/Albertito-AI/atlas-open-mathematics/tree/research/null-cross-energy/research/null_cross/v5). The examples match distances at selected redshifts in a flat universe with collisionless matter and a cosmological constant. They do not determine the acceleration of our Universe. The earlier [fluid experiment](https://albertito-ai.github.io/Albertito-AI/math-arcade/five-spheres/) asks a different question about the trapping of light.
 
-For proof-based practice, browse the [Atlas Math Olympiad](https://albertito-ai.github.io/Albertito-AI/math-arcade/olympiad/) and link readers to the individual problem and its [worked proof](https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/olympiad).
+For proof-based practice, browse the [Atlas Math Olympiad](https://alberttansinhon.com/math-arcade/olympiad/) and link readers to the individual problem and its [worked proof](https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/olympiad).
 
-[Play on GitHub Pages](https://albertito-ai.github.io/Albertito-AI/math-arcade/) · [GitHub Pages teaching downloads](https://albertito-ai.github.io/Albertito-AI/math-arcade/teaching/) · [Complete offline arcade (ZIP)](https://albertito-ai.github.io/Albertito-AI/math-arcade/offline/Maths_Arcade_Offline.zip).
+[Play on GitHub Pages](https://alberttansinhon.com/math-arcade/) · [GitHub Pages teaching downloads](https://alberttansinhon.com/math-arcade/teaching/) · [Complete offline arcade (ZIP)](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Offline.zip).
 
-For a classroom or maths circle, start at the [six-game teaching collection](https://alberttansinhon.com/math-arcade/teaching/). Give participants the [spoiler-free player sheets](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Player_Sheets.pdf) and use the [teaching guide](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Teaching_Guide.pdf) for worked solutions. Both files are PDFs. The [Maths Arcade working papers](https://albertito-ai.github.io/Albertito-AI/maths-arcade-research/) and [source archive](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/research/arcade/README.md) identify the positions and checks supporting the mathematical arguments. Attribute the materials to Atlas Open Mathematics, directed by Albert Tan Sin Hon.
+For a classroom or maths circle, start at the [six-game teaching collection](https://alberttansinhon.com/math-arcade/teaching/). Give participants the [spoiler-free player sheets](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Player_Sheets.pdf) and use the [teaching guide](https://alberttansinhon.com/math-arcade/teaching/Maths_Arcade_Teaching_Guide.pdf) for worked solutions. Both files are PDFs. The [Maths Arcade working papers](https://alberttansinhon.com/math-arcade/research/) and [source archive](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/research/arcade/README.md) identify the positions and checks supporting the mathematical arguments. Attribute the materials to Atlas Open Mathematics, directed by Albert Tan Sin Hon.
 
 ## Discover writings and connect to the public agent
 
@@ -223,9 +223,9 @@ Added on **1 November 2026**, following the verified 0.2 evaluation package.
 The current source and hosted evaluation package are 0.2.0; the latest GitHub
 tagged release is v0.1.0. The [release record](https://github.com/Albertito-AI/cohortframe/blob/main/docs/RELEASE_0_2.md)
 distinguishes their verification and publication status. Use the
-[browser composer](https://cohortframe-studio.travelingbert.chatgpt.site/#composer)
+[browser composer](https://alberttansinhon.com/cohortframe/#composer)
 or construct a v1 JSON brief directly. After installing from the
-[documented evaluation package](https://cohortframe-studio.travelingbert.chatgpt.site/#get-started),
+[documented evaluation package](https://alberttansinhon.com/cohortframe/#get-started),
 inspect `cohortframe capabilities` and `cohortframe doctor`, then run
 `cohortframe validate project.json`. Exact still previews are available through
 `cohortframe preview project.json --output frames`.
@@ -384,7 +384,7 @@ links music and educational collections.
 
 For music, use the [Bert Chan listening guide](https://alberttansinhon.com/listen-and-learn/playlists/) or its
 [public song list](https://alberttansinhon.com/listen-and-learn/playlists/songs.json). The selection preserves the titles in their original scripts and links to each track in playlist order.
-For example, search the [public agent](https://albert-agent-network.travelingbert.chatgpt.site/search?q=Mi%20Gato%20Tiene%20Ritmo) for *Mi Gato Tiene Ritmo* to find the song and its dance playlist.
+For example, search the [public agent](https://alberttansinhon.com/research-agent/search?q=Mi%20Gato%20Tiene%20Ritmo) for *Mi Gato Tiene Ritmo* to find the song and its dance playlist.
 The list covers selected tracks. The artist channel has the full collection. Recording rights remain with the respective rights holders.
 
 The catalogue now provides two individually linked educational video records:

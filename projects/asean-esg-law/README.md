@@ -4,7 +4,7 @@
 
 This public edition brings together a research guide, a case law guide, the ASEAN ESG Enforcement Observatory and a six-question comparison of market disclosure duties. It includes a fictional board exercise, source pinpoints and machine-readable records.
 
-[Read online](https://alberttansinhon.com/asean-esg-law/) · [Download this edition](https://alberttansinhon.com/asean-esg-law/digest/ASEAN-ESG-Law-2026-12-16.zip) · [Search the resource agent](https://albert-agent-network.travelingbert.chatgpt.site/) · [Related Zenodo subject collection](https://zenodo.org/communities/asia-sustainability-disclosure/)
+[Read online](https://alberttansinhon.com/asean-esg-law/) · [Download this edition](https://alberttansinhon.com/asean-esg-law/digest/ASEAN-ESG-Law-2026-12-16.zip) · [Search the resource agent](https://alberttansinhon.com/research-agent/) · [Related Zenodo subject collection](https://zenodo.org/communities/asia-sustainability-disclosure/)
 
 ## Start with a question
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Stop publication when public canonical routes become undiscoverable.
 
-IBOL pages intentionally canonicalise to the author's domain. The root page
+IBOL and shared maths pages intentionally canonicalise to the author's domain. The root page
 is an alternate entry for /lab/, and the embed remains intentionally noindex.
 """
 import json
@@ -11,6 +11,23 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[2] / "site"
 BASE = "https://albertito-ai.github.io/Albertito-AI/"
+
+# Branded routes also checked against the public sitemap by the link audit.
+MATHS_MIRRORS = {
+    "math-arcade/boardroom/": "math-arcade/boardroom/",
+    "math-arcade/boundary-detective/": "math-arcade/boundary-detective/",
+    "math-arcade/club-pilot/": "math-arcade/club-pilot/",
+    "math-arcade/field-notes/": "math-arcade/field-notes/",
+    "math-arcade/": "math-arcade/",
+    "math-arcade/olympiad/": "math-arcade/olympiad/",
+    "math-arcade/olympiad/odd-parcel/": "math-arcade/olympiad/odd-parcel/",
+    "math-arcade/olympiad/rank/": "math-arcade/olympiad/rank/",
+    "math-arcade/rank/": "math-arcade/rank/",
+    "math-arcade/teaching/": "math-arcade/teaching/",
+    "maths-arcade-research/": "math-arcade/research/",
+    "tan-rank-lab/": "tan-rank-lab/",
+    "tan-rank-lab/manual/": "tan-rank-lab/manual/"
+}
 
 
 class Metadata(HTMLParser):
@@ -51,6 +68,8 @@ def check(root=ROOT):
         expected = BASE + local_route
         if relative == "index.html":
             expected = BASE + "lab/"
+        elif local_route in MATHS_MIRRORS:
+            expected = "https://alberttansinhon.com/" + MATHS_MIRRORS[local_route]
         elif relative.startswith("ibol/"):
             expected = "https://alberttansinhon.com/" + local_route.removesuffix(".html")
         if canonical != expected:
