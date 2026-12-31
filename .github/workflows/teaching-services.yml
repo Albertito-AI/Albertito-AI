@@ -1,0 +1,45 @@
+name: Public learning and link checks
+on:
+  schedule:
+    - cron: '17 21 * * 2,5'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/teaching-services.yml'
+      - 'scripts/check_learning.py'
+      - 'scripts/check_public_links.py'
+      - 'tests/test_public_links.py'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/teaching-services.yml'
+      - 'scripts/check_learning.py'
+      - 'scripts/check_public_links.py'
+      - 'tests/test_public_links.py'
+permissions:
+  contents: read
+concurrency:
+  group: teaching-services-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  public:
+    if: github.repository == 'Albertito-AI/Albertito-AI' && (github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Exercise sitemap and catalogue guards
+        run: python -ISB -m unittest discover -s tests -p test_public_links.py
+      - name: Check published routes without credentials
+        run: python -ISB scripts/check_public_links.py
+      - name: Test public tools in a clean browser
+        if: ${{ !cancelled() }}
+        run: |
+          python -m pip install --only-binary=:all: playwright==1.64.1
+          python -m playwright install chromium
+          python -IB scripts/check_learning.py
