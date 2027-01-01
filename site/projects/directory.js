@@ -24,7 +24,9 @@ if (typeof document !== 'undefined') {
       : 'No projects match. Try fewer words or clear the filters.';
   }
   form.addEventListener('input', apply);
-  form.addEventListener('reset', () => queueMicrotask(apply));
+  // The reset event precedes the browser restoring the initial control values.
+  // A microtask can still see the old filters when a user clicks Reset.
+  form.addEventListener('reset', () => setTimeout(apply, 0));
   form.addEventListener('submit', event => { event.preventDefault(); apply(); });
   form.hidden = false;
   apply();

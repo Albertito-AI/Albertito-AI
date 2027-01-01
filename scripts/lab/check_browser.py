@@ -12,7 +12,7 @@ from pathlib import Path
 import re
 import tempfile
 import threading
-from urllib.parse import parse_qs, unquote, urlencode, urlsplit, urlunsplit
+from urllib.parse import urljoin, parse_qs, unquote, urlencode, urlsplit, urlunsplit
 
 from playwright.sync_api import sync_playwright, expect
 
@@ -714,9 +714,48 @@ def check(url):
                 "Try again restores all scenarios after the record becomes available")
         fallback.close()
         check_library_recovery(browser, url, catalog, library)
+        check_project_filters(browser, url)
         context.close()
         browser.close()
     print("RESEARCH_LAB_BROWSER_VERIFIED", flush=True)
+
+
+def check_project_filters(browser, url):
+    page = browser.new_page(viewport={"width": 390, "height": 844})
+    try:
+        page.goto(urljoin(url, "../projects/"), wait_until="domcontentloaded", timeout=60000)
+        cards = page.locator("#list article")
+        visible = page.locator("#list article:visible")
+        total = cards.count()
+        require(total > 0, "There are projects to filter")
+        status = page.get_by_role("status")
+        expect(status).to_have_text(f"{total} of {total} projects")
+        topic = page.get_by_role("combobox", name="Subject")
+        papers = page.get_by_role("checkbox", name="Papers and protocols")
+        keyword = page.get_by_role("searchbox")
+        clear = page.get_by_role("button", name="Clear filters")
+        topic.select_option(label="Law and governance")
+        papers.check()
+        subset = visible.count()
+        require(0 < subset < total and visible.locator("[data-paper]").count() >= subset,
+                "The combined filters narrow the project list")
+        expect(status).to_have_text(f"{subset} of {total} projects")
+        # Use a real button click. A synthetic form.reset() can mask event ordering.
+        clear.click()
+        expect(topic).to_have_value("")
+        expect(papers).not_to_be_checked()
+        expect(visible).to_have_count(total)
+        expect(status).to_have_text(f"{total} of {total} projects")
+        keyword.fill("no-matching-project-8fb8d0")
+        expect(visible).to_have_count(0)
+        expect(status).to_contain_text("No projects match")
+        clear.click()
+        expect(keyword).to_have_value("")
+        expect(visible).to_have_count(total)
+        expect(status).to_have_text(f"{total} of {total} projects")
+        require(True, "One click restores the list after combined filters or an empty search")
+    finally:
+        page.close()
 
 
 def main():
