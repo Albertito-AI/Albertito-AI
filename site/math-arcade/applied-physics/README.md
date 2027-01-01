@@ -16,3 +16,6 @@ The five analytical working papers ask what further observation would settle an 
 
 The labels identify each contribution within this collection. Cite the paper, edition, entry identifier and page. The papers have undergone internal review. Independent peer review, historical priority and empirical validation remain open.
 
+## Verify the web copies
+
+[SHA256SUMS](SHA256SUMS) records the files served from this directory, including the Nic studies. Run `sha256sum -c SHA256SUMS` from a complete checkout of this directory. An HTML page may carry a canonical web address that the archive copy does not include. Use the manifest inside each research ZIP to check its contents separately.

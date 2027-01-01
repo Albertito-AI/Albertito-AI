@@ -15,7 +15,9 @@ class PortfolioReview(unittest.TestCase):
         return api["check"](self.spec, {"truncated": False, "tree": list(entries)})
 
     def test_inventory(self):
-        self.assertEqual(len(api["inventory"]()), 36)
+        records = api["inventory"]()
+        self.assertIn("bert-chan-sustained-listening", records)
+        self.assertNotIn("Albertito-AI", records)
         with self.assertRaises(ValueError):
             json.loads('{"a":1,"a":2}', object_pairs_hook=api["unique"])
 
@@ -40,3 +42,37 @@ class PortfolioReview(unittest.TestCase):
         for row in (dict(self.row, mode="120000"), dict(self.row, sha="bad"), self.row):
             with self.assertRaises(ValueError):
                 self.check(self.row, row)
+
+    @staticmethod
+    def row_for(name):
+        return {"owner": {"login": "Albertito-AI"}, "name": name,
+                "private": False, "visibility": "public"}
+
+    def test_public_inventory_paginates_and_detects_replacements(self):
+        hub = self.row_for("Albertito-AI")
+        rows = [hub] + [self.row_for("project" + str(i)) for i in range(100)]
+        calls = []
+
+        def page(path):
+            calls.append(path)
+            return rows[:100] if len(calls) == 1 else rows[100:]
+
+        names = api["public_names"](page)
+        self.assertEqual(len(names), 100)
+        self.assertTrue(calls[-1].endswith("&page=2"))
+        self.assertEqual(api["coverage"](names, names), {"new": 0, "absent": 0})
+        replaced = (names - {"project1"}) | {"other"}
+        self.assertEqual(api["coverage"](names, replaced), {"new": 1, "absent": 1})
+
+    def test_public_inventory_rejects_ambiguous_or_nonpublic_data(self):
+        hub = self.row_for("Albertito-AI")
+        row = self.row_for("example")
+        for rows in ([], {}, [row], [hub, row, self.row_for("Example")],
+                     [hub, dict(row, visibility="private")], [hub, dict(row, private=True)],
+                     [hub, dict(row, owner={"login": "external"})], [hub, self.row_for("../path")]):
+            with self.assertRaises(ValueError):
+                api["public_names"](lambda path: rows)
+
+    def test_public_inventory_checks_names_without_case_sensitivity(self):
+        names = api["public_names"](lambda path: [self.row_for("Albertito-AI"), self.row_for("Demo")])
+        self.assertEqual(api["coverage"]({"DEMO": {}}, names), {"new": 0, "absent": 0})
