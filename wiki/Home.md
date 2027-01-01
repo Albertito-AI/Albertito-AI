@@ -1,3 +1,7 @@
+## Where to begin
+
+[Find a project by question](https://albertito-ai.github.io/Albertito-AI/projects/) or [try a recorded source review](https://albertito-ai.github.io/Albertito-AI/lab/#replay). For a reproducible reference, use the source file and record its revision. The [publication history](https://github.com/Albertito-AI/Albertito-AI/blob/main/wiki/PORTFOLIO.md) preserves the older releases.
+
 ## Foundations and future direction
 
 Read the **[project whitepaper](https://github.com/Albertito-AI/Albertito-AI/wiki/Whitepaper)**: first principles, fundamental logic, purpose, social benefit, limitations, ideal progression and evidence gates.

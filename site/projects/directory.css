@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:74rem;padding:0 clamp(1rem,4vw,3.5rem);font:1rem/1.55 system-ui,sans-serif;color:var(--print-black);background:var(--print-paper) var(--print-grain)}
+header,footer,.links,form:not([hidden]){display:flex;align-items:center;gap:.55rem 1.3rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:1rem 0;border-bottom:3px solid;font-weight:750}
+footer{border-top:3px solid;border-bottom:none}
+a{color:var(--print-violet);text-underline-offset:.2em;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--print-violet);outline-offset:4px}
+.skip{position:absolute;left:-200vw}
+.skip:focus{left:1rem;top:1rem;background:white;padding:1rem}
+main{padding:clamp(1.5rem,4vw,3.4rem) 0}
+h1{font:400 clamp(3rem,8vw,6.5rem)/1.08 var(--print-title);text-transform:uppercase;max-width:16ch;margin:.2em 0}
+h1 em{font:italic 550 .88em/1.1 var(--print-slant);color:var(--print-violet);text-transform:none}
+.kicker,.topic{letter-spacing:.07em;text-transform:uppercase;font-size:.78rem;font-weight:800}
+.kicker{background:var(--print-lime);padding:.25rem .6rem;width:fit-content}
+.topic{margin:0;color:var(--print-violet)}
+.intro{max-width:59ch;font-size:1.18rem}
+form{padding:1.25rem 0;margin-top:1.8rem;border-block:2px solid}
+form:not([hidden]){align-items:flex-end}
+label{display:grid;gap:.2rem;font-weight:700;flex:1 1 13rem;min-width:0}
+input,button,select{color:inherit;background:white;padding:.6rem;font:inherit;font-weight:normal;max-width:100%;min-height:2.8rem;border:1px solid}
+.flag{display:flex;align-items:center;gap:.55rem;flex:0 1 auto;min-height:2.8rem}
+input[type=checkbox]{width:1.3rem;height:1.3rem;min-height:0;accent-color:var(--print-violet)}
+button{cursor:pointer;background:var(--print-black);color:white;font-weight:700;padding:.55rem 1rem}
+article:not([hidden]){display:grid;grid-template-columns:1fr 1.45fr;gap:1.5rem;padding:1.55rem 0;border-top:1px solid}
+article:target{border-top:5px solid var(--print-violet)}
+h2{margin:.2em 0;font:700 1.48rem/1.2 Georgia,serif;overflow-wrap:anywhere}
+article p{margin:0 0 .6rem}
+.links{font-weight:650;font-size:.95rem}
+#forks{border-top:3px solid;padding:2rem 0 0;margin-top:1rem}
+@media(max-width:44rem){article:not([hidden]){grid-template-columns:1fr;gap:.55rem}form:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr)}}
+@media print{header,footer,form:not([hidden]),.skip{display:none}body{background:white;color:black}article{break-inside:avoid}h1{font-size:2rem}a{color:inherit}}

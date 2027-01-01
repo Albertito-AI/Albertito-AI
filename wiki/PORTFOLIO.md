@@ -1,5 +1,9 @@
 # Project whitepapers
 
+[Browse the project and paper directory](https://albertito-ai.github.io/Albertito-AI/projects/). On 1 January 2027 all twelve public Wiki papers listed below opened in a browser. The dated checksums and commit references below document earlier editions. Use the directory for current reading links.
+
+## November 2026 publication record
+
 Twelve public papers prepared for Albert Tan Sin Hon with AI assistance, 2 November 2026. Each distinguishes inspected implementation from ideal future directions and identifies public-interest aims, risks and evidence gates. The private institutional paper remains in its private repository and is not mirrored here.
 
 **Publication verified on 11 November 2026: all twelve listed Wiki papers are live.** Nine enabled but uninitialised Wikis received a minimal Home page; the existing publishers each passed six preservation tests and explicitly reported `PUBLISHED`. CohortFrame, EVT-Albert and Symbolon were already published. The published Whitepaper files were compared byte for byte with the pinned repository sources below. Managed Home sections were also checked, with existing welcome text and unrelated pages preserved.
