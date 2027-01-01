@@ -53,6 +53,14 @@ class PublicRoutes(unittest.TestCase):
         self.assertIn(BASE + "projects/", (SITE / "sitemap.xml").read_text())
         self.assertIn(BASE + "projects/", (ROOT / "wiki/Home.md").read_text())
 
+    def test_directory_versions_match_the_served_files(self):
+        directory = SITE / "projects"
+        doc = Document(directory / "index.html")
+        for name in ("directory.js", "directory.css"):
+            version = hashlib.sha256((directory / name).read_bytes()).hexdigest()[:12]
+            refs = [ref for ref in doc.urls if urlsplit(ref).path == name]
+            self.assertEqual(refs, [f"{name}?v={version}"])
+
     def test_every_local_page_asset_and_link_exists(self):
         # Some fragments are application routes. Check file targets here and
         # leave dynamic state to the browser tests.
