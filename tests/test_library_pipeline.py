@@ -199,6 +199,29 @@ class PipelineTests(unittest.TestCase):
         with self.assertRaises(pipeline.ValidationError):
             self.build(refs=[bad])
 
+    @mock.patch.object(pipeline.time, "sleep")
+    @mock.patch.object(urllib.request, "build_opener")
+    def test_crossref_read_timeout_retries_the_same_query_once(self, build_opener, sleep):
+        url = pipeline.API + "?rows=3"
+        first = mock.MagicMock()
+        first.__enter__.return_value.read.side_effect = TimeoutError("read timed out")
+        request = build_opener.return_value.open
+        request.side_effect = [first, io.BytesIO(b'{"status":"ok","message":{"items":[]}}')]
+        message, _ = pipeline.fetch_json(url)
+        self.assertEqual(message, {"items": []})
+        self.assertEqual([call.args[0].full_url for call in request.call_args_list], [url, url])
+        sleep.assert_called_once_with(2)
+
+    @mock.patch.object(pipeline.time, "sleep")
+    @mock.patch.object(urllib.request, "build_opener")
+    def test_crossref_timeout_preserves_failure_after_second_attempt(self, build_opener, sleep):
+        request = build_opener.return_value.open
+        request.side_effect = [TimeoutError("first timeout"), TimeoutError("second timeout")]
+        with self.assertRaisesRegex(TimeoutError, "second timeout"):
+            pipeline.fetch_json(pipeline.API)
+        self.assertEqual(request.call_count, 2)
+        sleep.assert_called_once_with(2)
+
     def test_network_host_and_redirect_are_restricted(self):
         self.assertTrue(pipeline.approved_api_url("https://api.crossref.org/works?rows=3"))
         self.assertFalse(pipeline.approved_api_url("https://evil.example/works"))
