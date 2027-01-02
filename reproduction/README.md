@@ -2,6 +2,8 @@
 
 Open the [public project directory](https://albertito-ai.github.io/Albertito-AI/projects/) and choose an exercise. Make a decision, inspect the sources and compare your reasoning with the guide. Each entry links a question to a particular revision. A new file may legitimately differ from that record.
 
+[Read the seminar guide to 18 papers](papers.md) for worked questions, evidence limits and links to dated editions.
+
 ## Work offline
 
 From this repository, use a trusted Python 3.10 or later. No packages, account or access token are needed. No code from the project being checked is imported. The program reads files and prints results without writing a cache.
