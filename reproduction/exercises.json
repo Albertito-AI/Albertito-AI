@@ -1,0 +1,1448 @@
+[
+  {
+    "repository": "Albertito-AI",
+    "title": "Research Lab",
+    "revision": "67f90ab12d47bc1f5270300d13c34611a447c73d",
+    "question": "Two catalogue records cite the same DOI under slightly different titles. What counts as a duplicate?",
+    "answer": "Compare the identifier, edition and original provider. Treat a shared identifier as a lead. Retain both records until the edition and provenance agree.",
+    "limit": "Do not count a grouped search result as a second independent publication.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "77ff877ae6391598544811da61f4af914128ceb6154e502024ceb108b7ef399c",
+        "size": 64494
+      },
+      {
+        "path": "docs/AGENT_START_HERE.md",
+        "sha256": "490e8c0d0ccf457397b4c26c74124ce1294c56e55d2ae12b058d3fb5af04b950",
+        "size": 44159
+      },
+      {
+        "path": "docs/RESEARCH_LAB.md",
+        "sha256": "007c537b3936e0b1d83b7843b77b5f29c2531318997c8e47c4b8f708f9fd2bb0",
+        "size": 16665
+      },
+      {
+        "path": "docs/LIBRARY_READING_PATHS.md",
+        "sha256": "2e2da4312380f49a9ac62f290722f265791812abfa95547d188cd50129061c22",
+        "size": 11729
+      },
+      {
+        "path": "site/math-arcade/arcade-state.mjs",
+        "sha256": "197bfb7cdaab5a46c50be9d2a9fb4534d67a310f7ae576128ff6c61933671162",
+        "size": 7639
+      }
+    ],
+    "comparison": {
+      "comparator": "Quarto execution and freeze",
+      "url": "https://quarto.org/docs/projects/code-execution.html",
+      "task": "Render a saved demonstration, change one input and identify which displayed result warrants a fresh run.",
+      "metric": "Stale results identified and steps needed to recover the provenance trail.",
+      "scope": "Keep source data and scripts identical. Separate reading from rerunning the example."
+    }
+  },
+  {
+    "repository": "AlberTito-MasterMind",
+    "title": "Weighted coherence",
+    "revision": "919772cf036bfc3f24971f658b3348859117f46f",
+    "question": "Two readings point in opposite directions. One has three times the weight of the other. What strength remains?",
+    "answer": "Divide the length of the weighted sum by the sum of the weights. The result is one half. Multiplying both weights by a positive constant leaves it unchanged.",
+    "limit": "An exactly cancelling pair has no unique mean direction.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "42d2d5ffc9cae06a4e55ee88921ad8c651a8a53870bb6e8f003cef100046eff1",
+        "size": 4260
+      },
+      {
+        "path": "rif-project/README.md",
+        "sha256": "8e68f5224cff73933bafca62ba2620ffd5bb3017332612b47e8c98585fd3a03e",
+        "size": 2493
+      },
+      {
+        "path": "rif-project/ethics/DATA_GOVERNANCE.md",
+        "sha256": "0ba45e72245366d4c3de3656476bb4b31b92959ab8ac7881ee140fd4703c1748",
+        "size": 234
+      }
+    ],
+    "comparison": {
+      "comparator": "SciPy circvar",
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.circvar.html",
+      "task": "Recover circular mean length from one minus circular variance for the same phase arrays. Repeat observations for integer weights.",
+      "metric": "Maximum absolute difference per reduction axis and paired median elapsed time for unweighted inputs.",
+      "scope": "An independent sine and cosine sum checks cancellation. No biological interpretation is tested."
+    }
+  },
+  {
+    "repository": "atlas-agent-school-public",
+    "title": "Foundation teaching",
+    "revision": "faf939cd3ee9ecb3187891901889b65dc9d259fe",
+    "question": "Two attempts use the same worked example. What would count as transfer?",
+    "answer": "Change one assumption and ask the learner to justify any change in the result before looking at the example answer.",
+    "limit": "A repeated answer alone cannot establish independent mastery.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "116216002d896b8ddc428ff6239d8ceda59038599372f857616037480950742c",
+        "size": 7730
+      },
+      {
+        "path": "methods/EDUCATIONAL_PRINCIPLES.md",
+        "sha256": "001177fd9a3a8fa2e32992d8bb3338442e8c08150d06bfac6348e3f72fedce35",
+        "size": 3939
+      },
+      {
+        "path": "methods/RESEARCH_FOUNDATIONS.md",
+        "sha256": "8b7eccca811c11de8f54b4c61e38195f96a886af617543ab6889431b3f6ccfce",
+        "size": 2441
+      },
+      {
+        "path": "RIGHTS.md",
+        "sha256": "a2f7447a1cd39574ee13dd332bb4855655c71413488f433b2ce7de832b999d54",
+        "size": 1576
+      },
+      {
+        "path": "curriculum/foundation-01/README.md",
+        "sha256": "1df5c19752404edd3f76bc52e3b93ae0c4afa39cdc3eb0ce59fc460745931ed6",
+        "size": 2937
+      },
+      {
+        "path": "curriculum/foundation-01/teacher-guide.md",
+        "sha256": "750a375c13ada0a65a4825772ea7c600e7409e3c5b5df68edc225f8bf5eb2e0c",
+        "size": 13332
+      }
+    ],
+    "comparison": {
+      "comparator": "Moodle Workshop",
+      "url": "https://docs.moodle.org/en/Workshop_activity",
+      "task": "Two assessors independently score the same anonymised exercise with the same rubric and reconcile one disagreement.",
+      "metric": "Agreement before reconciliation and time to recover the evidence for each mark.",
+      "scope": "Use synthetic submissions only and report the number of raters."
+    }
+  },
+  {
+    "repository": "atlas-footnote-organiser",
+    "title": "Atlas Footnote Organiser",
+    "revision": "d217d5f9be182dfbd023ed96c60bd1f2ba23dc9d",
+    "question": "A DOI appears twice with different titles. Which entry should the author keep?",
+    "answer": "Compare the original publication, edition and pinpoint before consolidating. Check that a paragraph number survives a style change.",
+    "limit": "The identifier does not verify the proposition or the cited passage.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "b856940e9db407f83ed722fe4c43de5d3882c6319544cb3238ee2c26d947d2d6",
+        "size": 10412
+      },
+      {
+        "path": "research/HOW_TO.md",
+        "sha256": "ecd0d818ce8c4dd887ebde0ceb6fc9a98b525c1b5ca447207ce8fab4b4221a7b",
+        "size": 14877
+      },
+      {
+        "path": "research/STYLES.md",
+        "sha256": "4de9ea44e5041b9b869bfd9d0dee8b1d2424c4efec53025f76de56c8a15f775e",
+        "size": 16881
+      },
+      {
+        "path": "research/LOGIC.md",
+        "sha256": "12d24ee9885a546e350a33758c7cde80cd76f0d4fe3a5fbde046a4961b6c91d4",
+        "size": 15371
+      },
+      {
+        "path": "research/DOI_LISTS.md",
+        "sha256": "9c6582a3ffca52d3133ec146826a1cc996aba8c6a0d4fea341390ba69e098cde",
+        "size": 5223
+      }
+    ],
+    "comparison": {
+      "comparator": "Zotero word processor integration",
+      "url": "https://www.zotero.org/support/word_processor_plugin_usage",
+      "task": "Produce first and repeated citations for the same source set and style version, with one changed pinpoint.",
+      "metric": "Correct title, authority and pinpoint fields, plus correction time.",
+      "scope": "Use an independent answer key for the exact style edition. Score unsupported item types separately."
+    }
+  },
+  {
+    "repository": "atlas-open-mathematics",
+    "title": "Open mathematics",
+    "revision": "8d72936f0ccaeb17b9df19b0990cbc8eee246d14",
+    "question": "The first hundred examples fit a conjecture. What would refute it?",
+    "answer": "Write the quantifiers and admissible domain before testing. Save the smallest counterexample with enough information for a second reader to reproduce it.",
+    "limit": "A finite search supports a bounded claim. It cannot prove the unbounded statement.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "00ef8dacd75e42ce96893165abf8f3a47c8cb367f78f8de9e0c739c464d82c54",
+        "size": 17514
+      },
+      {
+        "path": "docs/RESEARCH_PROTOCOL.md",
+        "sha256": "132e39097cb335e01df900570fc62ba75252884f97bb0ab9d94aef9d44b87b44",
+        "size": 8242
+      },
+      {
+        "path": "docs/VERIFICATION.md",
+        "sha256": "b6389f51da430598b1fa1da735be7ec44c73294a389c2425d2f0c9fe39555c41",
+        "size": 12868
+      },
+      {
+        "path": "docs/JOURNAL_HANDOFF.md",
+        "sha256": "17ff2f2bffc8101ab9d3f665a1aaf140fad7c80b093c9a9eae0d6b15a45001d0",
+        "size": 4329
+      },
+      {
+        "path": "docs/CHALLENGE_PROTOCOL.md",
+        "sha256": "8440db3d5157a98d65b32c6351bcdc26186d0249034e4c02ceec51794800dbbc",
+        "size": 10545
+      }
+    ],
+    "comparison": {
+      "comparator": "Simon Tatham’s Solo",
+      "url": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/doc/solo.html",
+      "task": "Find the next forced digit in each of twelve fixed Sudoku positions with exactly one admissible move.",
+      "metric": "Correct digits and independently accepted explanations per position.",
+      "scope": "Use the same rule set and present the positions externally if an interface lacks import."
+    }
+  },
+  {
+    "repository": "atlas-opsbook",
+    "title": "Opsbook",
+    "revision": "bd30d6079c134526a770fce68bece4b3af868f16",
+    "question": "A control passes on its standard example. Could it still miss the event it was designed to catch?",
+    "answer": "Run one true example and one near miss. Record the trigger, expected decision and observed decision separately.",
+    "limit": "A successful execution can still be a wrong decision.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "f1ed7cbf3476aad3bbf7af983045d3a5a29946e2d6f34df7e9ff390a6b19ec36",
+        "size": 7013
+      },
+      {
+        "path": "docs/ARTIFACT_INTEGRITY.md",
+        "sha256": "1b9a9c3da5266c212fa2ecf23936c48d77fcf7bb8a44ee56a24e52b386a729ab",
+        "size": 5221
+      },
+      {
+        "path": "docs/EXECUTION_QUEUE.md",
+        "sha256": "5f5dbb5df9a810608ba7e2652a9237724f9baf0012915dae50e896d4c69c3bb6",
+        "size": 13265
+      },
+      {
+        "path": "docs/OPERATING.md",
+        "sha256": "5002efb3123ad8d4da22626d152b4ba19e07671fc941fecaef71e8297c2a432e",
+        "size": 4669
+      }
+    ],
+    "comparison": {
+      "comparator": "pytest parametrisation",
+      "url": "https://docs.pytest.org/en/stable/how-to/parametrize.html",
+      "task": "Replay one packaging fault and three counterexamples across two project types. Identify where an instruction applies.",
+      "metric": "Regressions caught and clean scenarios incorrectly blocked.",
+      "scope": "Use a shared list of scenarios and inspect executable modes after unpacking."
+    }
+  },
+  {
+    "repository": "atlas-quant",
+    "title": "Atlas Quant",
+    "revision": "5ffb6e4656083c393011177d815bef0781e337f7",
+    "question": "Two simulated trades finish at the same price. Would they still agree after costs?",
+    "answer": "Use an invented price series and the same order timing. Compare balances before and after a stated fee and keep absent prices missing.",
+    "limit": "Use stored or synthetic inputs only. No collection or trading is needed.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "bee543ce966e6cd1fc268facecd3f8dc18c5a8e922289cc0cb6a41d0a6ed3407",
+        "size": 13326
+      },
+      {
+        "path": "docs/USER_GUIDE.md",
+        "sha256": "8f5e83d427026b7274dc2741f2d32cbb8a42900d35df7e9b9644437ceb23ab72",
+        "size": 12321
+      },
+      {
+        "path": "docs/MATHEMATICS.md",
+        "sha256": "0c5abea9732c7b486d3d6274847e84ebfa52af00b7b1642c2c0965f189334f39",
+        "size": 9749
+      },
+      {
+        "path": "docs/VALIDATION.md",
+        "sha256": "2e10902ff2884f4fddf5a9f9bfc070596c706ea3657a20989ecfeef55bce89fd",
+        "size": 5426
+      },
+      {
+        "path": "docs/opsbook/pilot-plan.json",
+        "sha256": "539a3f76be8619152aca43edf1f5d7cc9d9f49db5dcd3029dc33f4813c233f6f",
+        "size": 162
+      }
+    ],
+    "comparison": {
+      "comparator": "pandas Series.pct_change",
+      "url": "https://pandas.pydata.org/docs/reference/api/pandas.Series.pct_change.html",
+      "task": "Compute one-step fractional changes for identical finite, positive synthetic prices without filling gaps.",
+      "metric": "Maximum absolute difference across all paired values, and paired median elapsed time.",
+      "scope": "Only the numeric kernel is timed. The separate drawdown fixture checks recovery after underflow."
+    }
+  },
+  {
+    "repository": "atlas-research-library-public",
+    "title": "Public research library",
+    "revision": "ef898c65b38568d93211b277bc5351a8f5c24bc2",
+    "question": "A record is discoverable but its reuse terms are absent. What may the reader infer?",
+    "answer": "Follow the source link, identify the actual edition and check for express terms attached to that edition. Record an unresolved right separately.",
+    "limit": "Search visibility and a matching title cannot establish a reuse right.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "5c204a0540e3cba139387a7a42d7ff91e3f04adc42e9a4f1f649dc625af64109",
+        "size": 6664
+      },
+      {
+        "path": "docs/METHODS.md",
+        "sha256": "c2a9c2a276adebd377fb1f3e5c708514bf6eb1cb0d0e1b990d7ce93911566e6e",
+        "size": 10112
+      },
+      {
+        "path": "RIGHTS.md",
+        "sha256": "21c4f9d6e8bc8a80c8620a438130bb4d4410440d770fc0f40dc33b441a51dfa0",
+        "size": 1843
+      },
+      {
+        "path": "VALIDATION.md",
+        "sha256": "14f2fe65b9806c1b6efc182f35972bb03c4faf31cef2ad005266752edcc3f6e7",
+        "size": 2206
+      }
+    ],
+    "comparison": {
+      "comparator": "Zotero collections and tags",
+      "url": "https://www.zotero.org/support/collections_and_tags",
+      "task": "Find a retained source, its edition and selection rationale from the same tagged collection.",
+      "metric": "Correct retrievals, duplicate selections and time to source.",
+      "scope": "Include the same selection notes in both collections."
+    }
+  },
+  {
+    "repository": "atlas-reweave",
+    "title": "Reweave",
+    "revision": "be8204f4451ada502fa50e75d8b986fc31562b57",
+    "question": "A parent step changes after a downstream result was accepted. Which work needs another review?",
+    "answer": "Draw the dependency chain, replace one input, and list the descendants whose recorded basis is now stale. Preserve independent results.",
+    "limit": "Do not infer acceptance from a successful replay.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "cbaa958c4566adc9dcc26ff10bea6ce60878f0c16d29b4b0f17edb85136a0d4f",
+        "size": 9189
+      },
+      {
+        "path": "docs/ARCHITECTURE.md",
+        "sha256": "38a20b21a9542b64aa45c8d42fc2838c9f855e09b344fd02a5ab57b587d1497b",
+        "size": 8207
+      },
+      {
+        "path": "docs/VERIFICATION.md",
+        "sha256": "1058a6891cc2ee4cc8db6ee64d629c4dbaee2ae66e564e34dc33c03cdff12142",
+        "size": 6932
+      },
+      {
+        "path": "docs/MCP.md",
+        "sha256": "08080d55618e681036514ec09d04e351cf3f45e464ea6da586785b13f1fe7f96",
+        "size": 9474
+      }
+    ],
+    "comparison": {
+      "comparator": "DVC repro",
+      "url": "https://dvc.org/doc/command-reference/repro",
+      "task": "Repeat a deterministic calculation, change the review rule, then change a source input.",
+      "metric": "Actual executions, unnecessary recomputations and stale accepted results.",
+      "scope": "Model acceptance and computation as distinct steps on both sides."
+    }
+  },
+  {
+    "repository": "bert-chan-discovery-lab",
+    "title": "Discovery study",
+    "revision": "2fbc3b37204911fa1c3b99805a9dc259e3c671ba",
+    "question": "One song receives more initial views but reaches fewer continuing listeners. Which ranking answers the research question?",
+    "answer": "Fix the denominator and observation window before comparing candidates. Repeat the ordering with a tie and one missing observation.",
+    "limit": "Exclude unavailable observations from numerical comparisons and state the resulting coverage.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "eebf3a5be4da40464d8a2949647ee34c9c01ac9bc801a1f8380abf96e1a05da2",
+        "size": 4117
+      },
+      {
+        "path": "protocol/listening.md",
+        "sha256": "416227709b16398a98ebe5feea770345ee757a06816689350661c8773da943b1",
+        "size": 3636
+      },
+      {
+        "path": "paper/white-paper.md",
+        "sha256": "c64951f8558829fb9ed8623311b43f61725cb9afbbf974ee4228bafbb3dbb7f5",
+        "size": 32105
+      },
+      {
+        "path": "results/robustness.md",
+        "sha256": "5725931953af5434a69e57f971c9528e60cdcb45046b4cb7bf0ca3d70082cb3b",
+        "size": 3556
+      },
+      {
+        "path": "protocol/feature.cjs",
+        "sha256": "4c37133528d5880edf7f30ab77f08ba717eb9a49c1f357848db7c43e0e4c3898",
+        "size": 746
+      }
+    ],
+    "comparison": {
+      "comparator": "scikit-learn NDCG",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.ndcg_score.html",
+      "task": "Rank a frozen candidate list against preassigned graded relevance labels for each listening prompt.",
+      "metric": "NDCG at five and the number of eligible prompts without an answer.",
+      "scope": "Register tie handling before the run. Ratings must be independent of the ranking method."
+    }
+  },
+  {
+    "repository": "bert-chan-sustained-listening",
+    "title": "Sustained listening",
+    "revision": "b6d61b8d9ebad1b6ab9550bc4c06500b1930897f",
+    "question": "Two releases are compared at different ages. Which observation windows can be compared?",
+    "answer": "Start with the same reference day and calculate the 7, 14 and 28 day observation dates. Record incomplete windows separately.",
+    "limit": "A scheduled observation is a protocol commitment and supplies no listening result.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "a417ca1d49833eb0b029765700bb17cf1aab189b1e729dd14f0d7a08ffaec179",
+        "size": 4041
+      },
+      {
+        "path": "replication/README.md",
+        "sha256": "2a466a4fe57b19b46a7909948d700fe415209a70461cc339b0a5cb5c227cfec9",
+        "size": 11012
+      },
+      {
+        "path": "Field_notes.md",
+        "sha256": "a93433fcf9cc95ca081d09a1a699ceaf32e871681c856901bf2cfc5cdde3ff01",
+        "size": 2847
+      },
+      {
+        "path": "tools/README.md",
+        "sha256": "886f55b2bce4915c166e9e696d64e6420c6940f5747e9dc1a9ac20ccc2f5640a",
+        "size": 1461
+      }
+    ],
+    "comparison": {
+      "comparator": "pandas date_range",
+      "url": "https://pandas.pydata.org/docs/reference/api/pandas.date_range.html",
+      "task": "Enumerate the before and after calendar windows for each planned horizon across leap days and daylight-saving changes.",
+      "metric": "Boundary dates, elapsed hours and first eligible Friday review in Singapore.",
+      "scope": "The comparison concerns dates only. It provides no observations of listening behaviour."
+    }
+  },
+  {
+    "repository": "bounties",
+    "title": "Bounty board",
+    "revision": "990dcbb5b643cc112a443b2818303edd982c3162",
+    "question": "Two repositories both have a request numbered 43. Which one closed the issue?",
+    "answer": "Match the owner, project and request number. Leave the status unknown if the link is incomplete or refers to another repository.",
+    "limit": "A matching number alone is insufficient evidence of closure.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "92f5940bd37364136b29faa2f7a8715842bd37e6e1c1aee3f391f1570d9adc56",
+        "size": 14374
+      },
+      {
+        "path": "GUIDELINES.md",
+        "sha256": "28613162b02287107d73eef728be20bb17a45fb74259a39139f80a4bfb27b82c",
+        "size": 3357
+      },
+      {
+        "path": "discourse_bounty_example.md",
+        "sha256": "7dc20db9f0f24dc3dd52bf13a6fcb40ae44b44aa1b1fc4214479b3137801ec39",
+        "size": 2195
+      }
+    ],
+    "comparison": {
+      "comparator": "tari-project/bounties (upstream)",
+      "url": "https://github.com/tari-project/bounties",
+      "task": "Two repositories both have a request numbered 43. Which one closed the issue? Compare the fork with its upstream documentation at a recorded revision.",
+      "metric": "Correct decisions, number of manual lookups and time until the supporting record is found.",
+      "scope": "Compare the shared task only. A fork may add a companion that upstream does not supply."
+    }
+  },
+  {
+    "repository": "channel-income-os",
+    "title": "Channel income",
+    "revision": "9ed35d2144f57f7bcdab4b207ebc9ca81042cfc9",
+    "question": "A report shows a blank revenue cell beside a genuine zero. Can the two rows be totalled?",
+    "answer": "Preserve the difference between unobserved revenue and an observed zero. Record the reporting period, unit and coverage beside any subtotal.",
+    "limit": "Avoid projecting income from incomplete exports.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "698ddf47df6596b98af8bce65318446185f32e15dcdc11081bd1ed4eaec6742d",
+        "size": 7251
+      },
+      {
+        "path": "docs/METHODOLOGY.md",
+        "sha256": "b4288068824fe08764dd5dbaca50ec303986a96c46e0b08a6c7b48c1d606a08d",
+        "size": 1755
+      },
+      {
+        "path": "docs/EXPORT_GUIDE.md",
+        "sha256": "102b6c9801fa8018d0442a24127cabeaa5fc605e4a4ca3190be82ed212c5de54",
+        "size": 1607
+      },
+      {
+        "path": "DISCLAIMER.md",
+        "sha256": "51ccfdc9467207c8e1a6eb848ef0e09a8e764173086c6648dff59ff5b2e17321",
+        "size": 787
+      },
+      {
+        "path": "src/channel_income_os/ingest.py",
+        "sha256": "242b8fe6ef43982ac78353c60e7282f39f25cdab36dce1f59a9cf4ffb98c3ea4",
+        "size": 12100
+      }
+    ],
+    "comparison": {
+      "comparator": "pandas DataFrame.sum",
+      "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sum.html",
+      "task": "Aggregate the same fictional income rows by month, separating an all-missing month from a recorded zero.",
+      "metric": "Missing months preserved and differences in totals after rounding to the stated unit.",
+      "scope": "Set min_count to one. Use one currency, identical periods and no extrapolation."
+    }
+  },
+  {
+    "repository": "cohortframe",
+    "title": "CohortFrame",
+    "revision": "4a0988e0b12cc7cd35a12be5ae0d3a21c93d8290",
+    "question": "One caption overruns its scene. Which change preserves the meaning and reading time?",
+    "answer": "Compare the caption end with the next scene boundary. Shorten or redistribute the text, then replay both adjacent scenes.",
+    "limit": "A successful render does not establish that a viewer can read the text.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "e2893c895e1b8ad3a1e0974f7fbbad32cf1945fdffe609f4e89cdf9c60fd319e",
+        "size": 8805
+      },
+      {
+        "path": "docs/ARCHITECTURE.md",
+        "sha256": "5770bcd529da15169966a5a4053c65cd6638d1f48f8edaa3ba8da484d710f697",
+        "size": 3650
+      },
+      {
+        "path": "docs/SUCCESSION.md",
+        "sha256": "6c72b508cece09031cb49ec56a9e111cf1e58ef7466156958f6af753c27c82b9",
+        "size": 4872
+      },
+      {
+        "path": "docs/SECURITY.md",
+        "sha256": "42428acda2201ed09cf4c27489b0bb91b412a111d3db33a5bec84a9b0325b61d",
+        "size": 2962
+      }
+    ],
+    "comparison": {
+      "comparator": "FFmpeg ffprobe",
+      "url": "https://ffmpeg.org/ffprobe.html",
+      "task": "Inspect identical short synthetic exports after a corrected title and record the stream counts, frame dimensions and duration.",
+      "metric": "Metadata disagreements and seconds required to locate each discrepancy.",
+      "scope": "Verify the visible title separately. Stream metadata cannot prove the caption text."
+    }
+  },
+  {
+    "repository": "colibri-atlas",
+    "title": "Evidence Replay",
+    "revision": "65ea841fe8c294cebba47032df23e35aa5905d48",
+    "question": "A quoted sentence moves in a revised document. Is the old citation still usable?",
+    "answer": "Compare the original passage with its new neighbours. Distinguish a unique relocation from multiple plausible matches and record both revisions.",
+    "limit": "A match on wording alone can conceal a changed qualification.",
+    "files": [
+      {
+        "path": "examples/atlas_evidence/README.md",
+        "sha256": "8c0832f2ee580b963e91fe244cebd3839835e79bef77ba43706586e36f2df589",
+        "size": 8734
+      },
+      {
+        "path": "examples/atlas_evidence/VALIDATION.md",
+        "sha256": "0d81d4ab72ed1b2bedfb91d0f1a2d88ad4df78ada46f1a5a6cd0890e11777c86",
+        "size": 2949
+      },
+      {
+        "path": "examples/atlas_evidence/replay.py",
+        "sha256": "7f5918ea53bc403a5843eaf56772a774b245d585ffdc77f173ca97cc436abcef",
+        "size": 7812
+      }
+    ],
+    "comparison": {
+      "comparator": "JustVugg/colibri (upstream)",
+      "url": "https://github.com/JustVugg/colibri",
+      "task": "A quoted sentence moves in a revised document. Is the old citation still usable? Compare the fork with its upstream documentation at a recorded revision.",
+      "metric": "Correct decisions, number of manual lookups and time until the supporting record is found.",
+      "scope": "Compare the shared task only. A fork may add a companion that upstream does not supply."
+    }
+  },
+  {
+    "repository": "CommCode",
+    "title": "CommCode",
+    "revision": "461a44cde72738ff82cc03394761b7168401ebeb",
+    "question": "A colleague edits a file after a proposed change was prepared. Can the proposal still be undone cleanly?",
+    "answer": "Compare the original and current revision, identify overlap, and rehearse the reversal in an isolated copy. Retain later independent edits.",
+    "limit": "Stop at an unresolved overlap. Never use the working copy as a disposable test.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "79d41bb93cee75463f81dda282c3febb9b73bd4cdf793f2c4c8d19598e23b0bc",
+        "size": 7486
+      },
+      {
+        "path": "docs/VERIFICATION.md",
+        "sha256": "fa4005392ec6e88f9d82010e4f3e829489a3842dee1f4b58c7e677754a6ac4a9",
+        "size": 13221
+      },
+      {
+        "path": "docs/TROUBLESHOOTING.md",
+        "sha256": "e9e51c1ccc1238e88d02f332544d8b0f6f73384f5148732950034c07a7b65e27",
+        "size": 3270
+      },
+      {
+        "path": "docs/AI_PROVIDERS.md",
+        "sha256": "00c524fdaacef6e575713880037aa0d1855c25cc286976b4b6ac613bfa359219",
+        "size": 2109
+      }
+    ],
+    "comparison": {
+      "comparator": "Git revert",
+      "url": "https://git-scm.com/docs/git-revert",
+      "task": "Reverse one earlier edit after both independent and conflicting later edits in a disposable repository.",
+      "metric": "Unrelated edits preserved, correctly reported conflicts and intervention time.",
+      "scope": "Use the same committed history. Report unsaved editor behaviour separately."
+    }
+  },
+  {
+    "repository": "court-submission-integrity",
+    "title": "Court submission integrity",
+    "revision": "7e2384ed2a145c61a799e120bc6fd6b8dbd17ec9",
+    "question": "A quotation is exact but the following sentence adds an exception. What must be checked?",
+    "answer": "Read the original page and adjacent text, preserve the pinpoint and record what the exception does to the proposition.",
+    "limit": "Text matching alone cannot establish an accurate legal submission.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "4e9f9373136050906f8e87bf8af28534e5d76c0457937d6acd5ceaf3e068f79f",
+        "size": 11058
+      },
+      {
+        "path": "docs/INPUT_CONTRACT.md",
+        "sha256": "051931be3d265a7d26348f9cf481ab0b4a75450f4456dbf924df6f606dada369",
+        "size": 7416
+      },
+      {
+        "path": "docs/CAPABILITIES.md",
+        "sha256": "dd94d8328f994afb446f03b65619ea7152cd3628b88bbdfead32d2a5b759e6f9",
+        "size": 5403
+      },
+      {
+        "path": "docs/DEMO.md",
+        "sha256": "ca0607a489a09fdb4c6bb3f9f7b4fc86016c776d3a5b66363ba6f4a40f3054d5",
+        "size": 6258
+      },
+      {
+        "path": "docs/CITATION_INDEX.md",
+        "sha256": "5882d953be0c06ce18e15e7f2a4040225da055e263e28d3d0dc1abe640edeeeb",
+        "size": 2188
+      }
+    ],
+    "comparison": {
+      "comparator": "CourtListener citation lookup",
+      "url": "https://www.courtlistener.com/help/api/rest/v4/citation-lookup/",
+      "task": "Give both workflows a frozen set of public US reporter references with known omissions and transcription errors.",
+      "metric": "Correctly matched authorities, explicit unresolved items and false matches.",
+      "scope": "Restrict the comparison to identifying cases. Verifying a quotation or a pinpoint requires a separate source check."
+    }
+  },
+  {
+    "repository": "datasette",
+    "title": "Datasette companion",
+    "revision": "62bf5fd1f6facaf0bfb8e98799cbb07d77bdb57b",
+    "question": "A column is renamed between two exports. Is a missing facet really a zero result?",
+    "answer": "Compare field names and types against the exported metadata before using the filter. Reconcile the row count with the source table.",
+    "limit": "Record schema drift before interpreting missing values.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "2e8db86098c9a04b0f2ff3a3b5538db987c5ccae04b5fb66816e38ddbffd6fba",
+        "size": 5052
+      },
+      {
+        "path": "docs/getting_started.rst",
+        "sha256": "3cd2928c0a28de216348df7e46a04b363f16272238f2e15fec896ad4db584191",
+        "size": 5086
+      },
+      {
+        "path": "docs/facets.rst",
+        "sha256": "6c97de353edfd389f86ae66fe9a603bc6bb007bc5d285b5488f9730f914a8200",
+        "size": 9745
+      },
+      {
+        "path": "docs/csv_export.rst",
+        "sha256": "727885e49fa2c4d01e60493bc9f6963d406482aa517e5841b9a09fc74aff1c9f",
+        "size": 2553
+      },
+      {
+        "path": "docs/json_api.rst",
+        "sha256": "c5a2f9df5ad0712fa80bc6f326d6afb7bf43f26f76224ffa7135f0ba377b604f",
+        "size": 90915
+      },
+      {
+        "path": "docs/metadata.rst",
+        "sha256": "8ad851667e025e2516bda2967542fbb966a46485d2dbe1654dec5bc21ee22ec0",
+        "size": 8411
+      }
+    ],
+    "comparison": {
+      "comparator": "simonw/datasette (upstream)",
+      "url": "https://github.com/simonw/datasette",
+      "task": "A column is renamed between two exports. Is a missing facet really a zero result? Compare the fork with its upstream documentation at a recorded revision.",
+      "metric": "Correct decisions, number of manual lookups and time until the supporting record is found.",
+      "scope": "Compare the shared task only. A fork may add a companion that upstream does not supply."
+    }
+  },
+  {
+    "repository": "evtalbert",
+    "title": "EVT-Albert",
+    "revision": "d2b78ad361e6227e1ba2d80b3711919f23361d65",
+    "question": "One session has incomplete attempts. What belongs in the success rate?",
+    "answer": "Count completed and incomplete attempts separately, fix the observation window and compare the result with a hand-counted example.",
+    "limit": "Do not reclassify incomplete attempts to improve the rate.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "19e7ca4ffc3f9457017de3b163f3594b9d47cc3ff0589e4104cfbe7344cdee46",
+        "size": 5886
+      },
+      {
+        "path": "DATA_BOUNDARY.md",
+        "sha256": "b9ef70caa8b0ab6eaa89f0844c247970f618deb128bb095b31196ea23185ec1f",
+        "size": 1429
+      },
+      {
+        "path": "docs/ethics.md",
+        "sha256": "04ecb4afecdb88b5f676a13fa54eda8c5603c695963a527b7d8364b8c1bdee3f",
+        "size": 578
+      },
+      {
+        "path": "docs/SOURCE_MIGRATION.md",
+        "sha256": "bf6353b80ed00164cca74992ecd69f20e84f8cd1540e60ea298b059ce3609aad",
+        "size": 4384
+      }
+    ],
+    "comparison": {
+      "comparator": "pandas rolling",
+      "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rolling.html",
+      "task": "Summarise synthetic sessions with missing target times and calculate seven-session running means including partial windows.",
+      "metric": "Paired time averages, rolling means and explicit handling of all-missing times.",
+      "scope": "Only observed target times enter the mean. The synthetic volition fields are complete."
+    }
+  },
+  {
+    "repository": "five-spheres",
+    "title": "Five Spheres",
+    "revision": "903565de762e1a2c459f841334fdf8d4bf8596be",
+    "question": "A paper and its reproduction use different grid resolutions. Can their reported errors be compared?",
+    "answer": "Match the version, grid and boundary conditions. Reproduce one table row, then refine the grid and record both the change and the tolerance.",
+    "limit": "Numerical agreement over one grid cannot establish a general theorem.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "4b4c77c2d78e355fabd503d96034a8aa08fd2d3b1b6b7d3be2354f7cf6aef935",
+        "size": 3156
+      },
+      {
+        "path": "v15/README.md",
+        "sha256": "08c8ae6d820f72a78dd03ab01cbb7f63e7da4d4f340a58f0a748627787369eee",
+        "size": 2942
+      },
+      {
+        "path": "tests/test_v15_reproduction.py",
+        "sha256": "cb61ede947bb7d4ffe3fb14c9cf9132dea2dd7085bf1fb960b503cc36a779e67",
+        "size": 3320
+      }
+    ],
+    "comparison": {
+      "comparator": "SymPy calculus",
+      "url": "https://docs.sympy.org/latest/tutorials/intro-tutorial/calculus.html",
+      "task": "Select a published model identity and independently differentiate it at the same regular sample points.",
+      "metric": "Largest residual against the exact expression, with domain exclusions recorded.",
+      "scope": "The numerical exercise cannot establish a global theorem."
+    }
+  },
+  {
+    "repository": "format-si-unit",
+    "title": "SI unit companion",
+    "revision": "fe8f67f19c6221d30349ca7de112d4bc96a77a38",
+    "question": "A measurement changes from metres to millimetres. Did the uncertainty change?",
+    "answer": "Scale the value and its absolute uncertainty together. Convert back and compare before applying display rounding.",
+    "limit": "Extra printed digits do not create additional precision.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "9dafeab1ebfdb29290385d75288e8d892898df86f8063c2dbfb90ab7091fddb9",
+        "size": 1384
+      },
+      {
+        "path": "format-mm.ts",
+        "sha256": "0085c29ff57890938d672547f905b4098e06baf6116085ba4b0be6c82ce30266",
+        "size": 383
+      },
+      {
+        "path": "parse-si-unit.ts",
+        "sha256": "29f65451a23deef884ea52c24a4e2047e67bbe544beded5cc67be84f6bf39e34",
+        "size": 850
+      },
+      {
+        "path": "index.ts",
+        "sha256": "0e46d5745ae770b30c2017bba84770696962ce1da5ab6d3a2bf1387e88e8a54e",
+        "size": 1904
+      },
+      {
+        "path": "get-si-prefix-multiplier.ts",
+        "sha256": "f8fd938e4e072a60d8f25b9de7e9b1417b4b3ae93e4b4c309d07c84c240bd733",
+        "size": 419
+      }
+    ],
+    "comparison": {
+      "comparator": "tscircuit/format-si-unit (upstream)",
+      "url": "https://github.com/tscircuit/format-si-unit",
+      "task": "A measurement changes from metres to millimetres. Did the uncertainty change? Compare the fork with its upstream documentation at a recorded revision.",
+      "metric": "Correct decisions, number of manual lookups and time until the supporting record is found.",
+      "scope": "Compare the shared task only. A fork may add a companion that upstream does not supply."
+    }
+  },
+  {
+    "repository": "haze-lens",
+    "title": "Haze Lens",
+    "revision": "71bc7da46f817f0ca49de9262bd2626b541cc381",
+    "question": "The map is opened a week after a recorded reading. Is it a current observation?",
+    "answer": "Trace the observation timestamp, source record and unit. Compare the displayed time with the capture time before interpreting the snapshot.",
+    "limit": "A stored observation cannot establish present air quality.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "0cb0e0e0b49ac98bc50f1f2d5167aa956599febb4d359147c530537255588ef6",
+        "size": 10423
+      }
+    ],
+    "comparison": {
+      "comparator": "QGIS temporal layers",
+      "url": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_vector/vector_properties.html",
+      "task": "Load the same dated, georeferenced air-quality observations. Retrieve the observation date, unit and location for each point.",
+      "metric": "Correct readings and missed stale observations on a fixed answer key.",
+      "scope": "Use archived snapshots only. These observations are unsuitable for current exposure advice."
+    }
+  },
+  {
+    "repository": "IMIKWON",
+    "title": "IMIKWON",
+    "revision": "754548260d317feb71d22176f73f2cf8db760c98",
+    "question": "A second review is requested after an initial estimate. Does the original budget still cover it?",
+    "answer": "Calculate both passes from synthetic input and output sizes. Record the assumptions and stop before initiating a paid request.",
+    "limit": "An estimate is not a spending authorisation.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "4aef470fcc571d33d11b56120e0f0ff111bb81da861061792aa153c04aa36470",
+        "size": 7652
+      },
+      {
+        "path": "docs/MODEL.md",
+        "sha256": "250db078078c7bf742b6f4eda8d52b60588ad7bd47a59e20c041a81ba0341376",
+        "size": 2165
+      },
+      {
+        "path": "docs/COSTS.md",
+        "sha256": "1b62149b42c2df8e19cf65374a31672b90384c56c4939635ee8f742eec79df2f",
+        "size": 3558
+      },
+      {
+        "path": "docs/VERIFICATION.md",
+        "sha256": "9572a9e97b2420c1a200db6f6de4d30ed50a6afcbe6acc5e909922f95c32ac99",
+        "size": 4039
+      }
+    ],
+    "comparison": {
+      "comparator": "Promptfoo assertions",
+      "url": "https://www.promptfoo.dev/docs/configuration/expected-outputs/",
+      "task": "Replay a frozen set of acceptable and unacceptable code responses under the same offline checks.",
+      "metric": "False acceptance, false rejection and number of external calls.",
+      "scope": "Use recorded synthetic responses. No model, credentials or billable services are required."
+    }
+  },
+  {
+    "repository": "jscad-planner",
+    "title": "JSCAD planner",
+    "revision": "016bc83c0b9064f68ee1a1d5147bd28dcfba7519",
+    "question": "A mirrored component appears in the wrong plane. Which transformation changed its orientation?",
+    "answer": "Trace the origin, signed normal and axis orientation through the transform. Compare a known point before and after the operation.",
+    "limit": "A visually symmetric result can conceal a reversed axis.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "00bac6d230dbd3795295deaa1ed5c3abc3a2e72f0e84c5d078d8f528de8b2bfc",
+        "size": 10450
+      },
+      {
+        "path": "lib/resolve-reference-planes.ts",
+        "sha256": "a6b23bce8674f6072e55466ee4fc0ca9a3a94a5516aff6ebe11bcfdd181762e4",
+        "size": 8099
+      }
+    ],
+    "comparison": {
+      "comparator": "tscircuit/jscad-planner (upstream)",
+      "url": "https://github.com/tscircuit/jscad-planner",
+      "task": "A mirrored component appears in the wrong plane. Which transformation changed its orientation? Compare the fork with its upstream documentation at a recorded revision.",
+      "metric": "Correct decisions, number of manual lookups and time until the supporting record is found.",
+      "scope": "Compare the shared task only. A fork may add a companion that upstream does not supply."
+    }
+  },
+  {
+    "repository": "law-phd-thesis-template",
+    "title": "Law thesis template",
+    "revision": "d58dad4375dd2d72d18bdaa4c7232bc3179e1269",
+    "question": "A quotation appears twice with different pinpoints. Which location supports each claim?",
+    "answer": "Follow the claim register to each edition and passage. Compare the source order with the footnote order and check a compiled sample when available.",
+    "limit": "A compiling document can still cite the wrong authority.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "e7d44c2e4e531bf5df8675424f92592971693bee85b1d81593f183a9f10e3cda",
+        "size": 9697
+      },
+      {
+        "path": "docs/citations.md",
+        "sha256": "c059104b531b1f043200c7e9ef96d245c0afac24e54f36977de2c2d984df4557",
+        "size": 12335
+      },
+      {
+        "path": "docs/source-review.md",
+        "sha256": "a1dd20279ea570ca0eb97907d89777927bb45e9522dc021ccd013cf64b2cb65d",
+        "size": 5198
+      },
+      {
+        "path": "docs/submission-checklist.md",
+        "sha256": "c41930e0ec1d393634c3b7df8537451a88ab4342ecbe3745b7843e78b34d93bb",
+        "size": 4638
+      }
+    ],
+    "comparison": {
+      "comparator": "Overleaf biblatex workflow",
+      "url": "https://www.overleaf.com/learn/latex/Bibliography_management_with_biblatex",
+      "task": "Rebuild the same two-chapter example locally after adding a cross-reference, a repeated citation and one missing key.",
+      "metric": "Resolved references, useful diagnostics and clean rebuild time.",
+      "scope": "Pin one TeX distribution and identical bibliography data in both builds."
+    }
+  },
+  {
+    "repository": "math-olympiad-club-ethz",
+    "title": "Olympiad problem bank",
+    "revision": "3f60568fc559f214c55def895710049b7251f450",
+    "question": "A problem appears in the bank with a proposed solution. Is the proof ready for teaching?",
+    "answer": "Read the review status and known corrections. Solve a boundary case and identify the first step that needs justification.",
+    "limit": "A rendered exercise can remain provisional.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "ceb22b8ea4f45fcb43f8fc7653238c38ada0242bf0a39d5ea03f00f5f2c78f9d",
+        "size": 11009
+      },
+      {
+        "path": "problem-bank/README.md",
+        "sha256": "b85c80b8cc3ccca2432875cbb7779658d9b40c4a5a2be07b15b19ae35601589a",
+        "size": 18257
+      },
+      {
+        "path": "problem-bank/checklist.md",
+        "sha256": "adada7fe7955b913cadfc1ae989174012f217f108ff5cbf5b6b6c096fcaf95c5",
+        "size": 13117
+      },
+      {
+        "path": "problem-bank/known-errors.md",
+        "sha256": "d82a1b55b7c2fc2156e18b54231f92a3150727e89717d3fb796a378b8d371b6e",
+        "size": 75533
+      }
+    ],
+    "comparison": {
+      "comparator": "math-olympiad-club-ethz/math-olympiad-club-ethz (upstream)",
+      "url": "https://github.com/math-olympiad-club-ethz/math-olympiad-club-ethz",
+      "task": "A problem appears in the bank with a proposed solution. Is the proof ready for teaching? Compare the fork with its upstream documentation at a recorded revision.",
+      "metric": "Correct decisions, number of manual lookups and time until the supporting record is found.",
+      "scope": "Compare the shared task only. A fork may add a companion that upstream does not supply."
+    }
+  },
+  {
+    "repository": "mattpocock-skills-atlas",
+    "title": "Skills companion",
+    "revision": "5d7b6c3c615718e050bd9afe371d94e255b73326",
+    "question": "A procedure is useful to read but should require an explicit invocation. How should it be presented?",
+    "answer": "Compare its stated trigger and actual invocation rule. Test a matching request and a related request that should leave it inactive.",
+    "limit": "Reading a procedure confers no additional permissions.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "345041d56cf1411b6b3ca1cc54014d26c563890f817f4cb9e2cb193dcd771a3e",
+        "size": 16461
+      },
+      {
+        "path": "GLOSSARY.md",
+        "sha256": "4b5291aae26ee0cca5ee31c20b4652d3988a063b2348ed48a751ce9c660a5614",
+        "size": 1768
+      },
+      {
+        "path": "SCOPE.md",
+        "sha256": "4d5c09ef33193d9db3dac2e6e11e5d6b1abcfe08135d20c8a6d9cd3b0d6ed866",
+        "size": 2348
+      },
+      {
+        "path": "CONTRIBUTING.md",
+        "sha256": "4d0051793d0c73d0ae5f892cad1dc32030d839c4cd31b0496985f18b44cebfcf",
+        "size": 1552
+      },
+      {
+        "path": ".agents/invocation.md",
+        "sha256": "a8ee3ff9cab8fe247c5de4312320117c001df548960970a2769856349ec09402",
+        "size": 3850
+      }
+    ],
+    "comparison": {
+      "comparator": "mattpocock/skills (upstream)",
+      "url": "https://github.com/mattpocock/skills",
+      "task": "A procedure is useful to read but should require an explicit invocation. How should it be presented? Compare the fork with its upstream documentation at a recorded revision.",
+      "metric": "Correct decisions, number of manual lookups and time until the supporting record is found.",
+      "scope": "Compare the shared task only. A fork may add a companion that upstream does not supply."
+    }
+  },
+  {
+    "repository": "observational-identity",
+    "title": "Observational Identity",
+    "revision": "422928a3b3715e92930ae578fae924b9ee8d2d0a",
+    "question": "Two models give the same result on the recorded observations. Can a new measurement distinguish them?",
+    "answer": "Fix the observable and tolerance, reproduce the recorded example and name an additional observation that could separate the models.",
+    "limit": "Agreement on a selected measurement cannot establish identity under every observation.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "61cff0bbe2750f3f9a1461b68449266f4306db3491010f02a6fe55b9e0c6ad17",
+        "size": 7055
+      },
+      {
+        "path": "v8/README.md",
+        "sha256": "24c71098e2ec8a99236f79a7765308e0c01d1cbbc71377b5e14890cdd90b2964",
+        "size": 3097
+      },
+      {
+        "path": "tests/test_v8_reproduction.py",
+        "sha256": "694663026f6ff0d7a2f682c300294c1a34c1af04c3503ebc3e1bce632b64ef7b",
+        "size": 3852
+      }
+    ],
+    "comparison": {
+      "comparator": "Qiskit quantum_info",
+      "url": "https://docs.quantum.ibm.com/api/qiskit/quantum_info",
+      "task": "Evaluate a declared state-overlap example and compare a global phase change with a genuinely different state.",
+      "metric": "Absolute discrepancy in squared overlaps and invariance under a global phase.",
+      "scope": "Use explicit normalised inputs and the same fidelity convention. This does not test asymptotic results."
+    }
+  },
+  {
+    "repository": "open-humanities-journal",
+    "title": "The Humanities Quarterly",
+    "revision": "074c3a0a8776345cfb65ee7b68f3d8f0069dbf32",
+    "question": "An article appears in the contents but has a different page span in the PDF. Which record should change?",
+    "answer": "Compare the article, issue pagination, DOI record and cover. Record the discrepancy and retain the earlier issue as published.",
+    "limit": "A valid identifier alone does not guarantee a correct link or page range.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "c1c86dda6b7eb55d0c12ac91d742929937769d2249b08803cd6500a09e4b9880",
+        "size": 10940
+      },
+      {
+        "path": "docs/AGENTS_API.md",
+        "sha256": "8bc004bb704016329f62652d089d301d06b9b30a0069bb89528f3bd5ea868960",
+        "size": 1738
+      },
+      {
+        "path": "docs/ADDING_ARTICLES.md",
+        "sha256": "7fff0ac79bf8a9eee97e92666f7a6174a815737de69f0258f79c28869355cc93",
+        "size": 4898
+      },
+      {
+        "path": "docs/EDITORIAL_MODEL.md",
+        "sha256": "7dff7d2a706280f42eb69be69251108d521c510a4c87cd8c6f44484f2abedbb7",
+        "size": 5529
+      }
+    ],
+    "comparison": {
+      "comparator": "Open Journal Systems",
+      "url": "https://github.com/pkp/ojs",
+      "task": "Give readers the same article metadata and ask them to locate the issue, licence, DOI and full text.",
+      "metric": "Correct answers and unaided time per task.",
+      "scope": "Compare reader navigation only. Exclude editorial workflow and hosting."
+    }
+  },
+  {
+    "repository": "piepowder",
+    "title": "Piepowder",
+    "revision": "a45ca7044b93f348008ceefd9d8095489c87e7b9",
+    "question": "One record has the right address but a disputed location. Can it support an automatic decision?",
+    "answer": "Check the case identifier and competing evidence before calculating the score. Keep disputed and missing observations separate.",
+    "limit": "Escalate an unresolved conflict for human review.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "4078629b216402add13e17a93cb7fca3fe3bf4f6cb87f68218698a371ee4e058",
+        "size": 9475
+      },
+      {
+        "path": "docs/mathematics.md",
+        "sha256": "181c193b3a61e2b40f83becb60c4fad65ff089ce9ab907c45dbff6fc0a69db2a",
+        "size": 2652
+      },
+      {
+        "path": "docs/integration.md",
+        "sha256": "c915f17be154f1ece4d56b6bce5ad56217a2cd75205dbf77214813afe13ff441",
+        "size": 2782
+      },
+      {
+        "path": "docs/validation.md",
+        "sha256": "53292f257e417077c7b70694cc46fdbed5d45127423d3b73baa393b46892e320",
+        "size": 10590
+      }
+    ],
+    "comparison": {
+      "comparator": "Camunda DMN tables",
+      "url": "https://docs.camunda.io/docs/components/modeler/dmn/decision-table/",
+      "task": "Apply one fictional acceptance threshold with disputed records included, excluded and unresolved.",
+      "metric": "Agreement with the prespecified table, including abstentions at boundary cases.",
+      "scope": "Use the same denominator and dispute rule in each run."
+    }
+  },
+  {
+    "repository": "policykit",
+    "title": "RegNav",
+    "revision": "90cab1254be1828116387644f55926f5c57ed61b",
+    "question": "Two sources assign different filing dates. Which deadline can safely be relied on?",
+    "answer": "Record the instrument, version, effective period and trigger for each date. Identify the governing rule or preserve both readings for review.",
+    "limit": "The earliest date may be prudent for planning without resolving the legal issue.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "5fe25a317d0014893e0e23cba0dd97523bf84434632caa6708c30bf5ab13c6be",
+        "size": 22958
+      },
+      {
+        "path": "docs/quickstart.md",
+        "sha256": "b7fccaa6a225f577cad9b974f5b6051bf5ccb4f2ab32a312506277389d8162d2",
+        "size": 10994
+      },
+      {
+        "path": "docs/RESEARCH_STANDARD.md",
+        "sha256": "b11fe925c3289c6c59b3f0b16198a570d93cba7dad440a0dc017b46481e84010",
+        "size": 3158
+      },
+      {
+        "path": "docs/review_method.md",
+        "sha256": "8f7923160e2e2c9826696a3bffd1ae6890072a6daca4d404cd086b38ccaedf19",
+        "size": 2972
+      },
+      {
+        "path": "docs/schema.md",
+        "sha256": "609f134467aca749974d8200add0dd717fee963df8f6df72ce9a42a58c761164",
+        "size": 4393
+      },
+      {
+        "path": "docs/LEDGER_HISTORY.md",
+        "sha256": "a3f1e64165c468f7b6bc5b962deec554faff2677236c10b00b128605a4fc6bf9",
+        "size": 2495
+      }
+    ],
+    "comparison": {
+      "comparator": "Open Policy Agent",
+      "url": "https://www.openpolicyagent.org/docs/policy-testing",
+      "task": "Encode the same three fictional deadline conflicts and one unresolved exception. Replay the cases after changing a priority rule.",
+      "metric": "Expected decisions, abstentions and unexpected changes across cases.",
+      "scope": "An agreed rule table fixes the expected answers before either system runs."
+    }
+  },
+  {
+    "repository": "rea-atlas",
+    "title": "Review evidence",
+    "revision": "fa6102a6798cba4e6212a677453f68b027552f7f",
+    "question": "A test passed before a revision changed. Which claim is still supported?",
+    "answer": "Match the reviewed commit and run identifier. Separate an observed result from a proposed check and record any untested revision.",
+    "limit": "A result cannot be transferred to a different revision without comparison.",
+    "files": [
+      {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "sha256": "451c79668b69ec00d36fb370e84da029231fa71af2b35447678f577329db3116",
+        "size": 27546
+      },
+      {
+        "path": "DISCLAIMER.md",
+        "sha256": "200fed9113e41239ac91d7161db71b00669b9989307ae0e1dce404ccb73265f6",
+        "size": 7105
+      },
+      {
+        "path": ".github/pull_request_template.md",
+        "sha256": "b131a474f9b5c6885b7c6d44f26061c5b35d9e92f0bc06cc5858ab3b23dfd86f",
+        "size": 7143
+      }
+    ],
+    "comparison": {
+      "comparator": "morluto/rea (upstream)",
+      "url": "https://github.com/morluto/rea",
+      "task": "A test passed before a revision changed. Which claim is still supported? Compare the fork with its upstream documentation at a recorded revision.",
+      "metric": "Correct decisions, number of manual lookups and time until the supporting record is found.",
+      "scope": "Compare the shared task only. A fork may add a companion that upstream does not supply."
+    }
+  },
+  {
+    "repository": "readme_renderer",
+    "title": "Readme renderer",
+    "revision": "0b5ce9662db7da9b9d1fd304aa09a82e22f51242",
+    "question": "A project description looks correct locally and loses formatting on publication. What changed?",
+    "answer": "Match the file extension and declared content type, then compare heading and link output for the same short fixture.",
+    "limit": "Rendered appearance alone cannot prove links or attributions are correct.",
+    "files": [
+      {
+        "path": "README.rst",
+        "sha256": "ebeb634795d88fa4752affa6aab712885a2d8c254cdf4736d542f3847ff904a8",
+        "size": 1499
+      },
+      {
+        "path": "CHANGES.rst",
+        "sha256": "71c40a0bb673c52fff97cc8bdefc9a255cfd48925080fa441a34b7a204070713",
+        "size": 8159
+      },
+      {
+        "path": "readme_renderer/rst.py",
+        "sha256": "eacca7562f007aab4ab25a5a5411df04ba8e5aca623288a11ef19ed8c9e12df8",
+        "size": 5121
+      },
+      {
+        "path": "readme_renderer/__main__.py",
+        "sha256": "67f9617eeb22eca8ed92b92ce9765becda4ab1904e0ce94832f240e883925936",
+        "size": 2593
+      }
+    ],
+    "comparison": {
+      "comparator": "pypa/readme_renderer (upstream)",
+      "url": "https://github.com/pypa/readme_renderer",
+      "task": "A project description looks correct locally and loses formatting on publication. What changed? Compare the fork with its upstream documentation at a recorded revision.",
+      "metric": "Correct decisions, number of manual lookups and time until the supporting record is found.",
+      "scope": "Compare the shared task only. A fork may add a companion that upstream does not supply."
+    }
+  },
+  {
+    "repository": "regnav-source-watch",
+    "title": "RegNav Source Watch",
+    "revision": "d91a432729aa65e1d95dfbf752db2ad7e03fdcda",
+    "question": "One source changes in a set of three. Which claims must reopen?",
+    "answer": "Follow the dependency links from that source and check each dependent claim. Leave unrelated claims and earlier snapshots intact.",
+    "limit": "A change in bytes is a reason to review meaning, not a legal conclusion.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "5a9e5d96605a498f139436677d5193f7f35fda4718d77645012cfd6245ccba7f",
+        "size": 12985
+      },
+      {
+        "path": "docs/manifest.md",
+        "sha256": "9afc5dad0a4d18bcd2fea481bc7185b5365c957b5b1ab8edef22668c467a247c",
+        "size": 4916
+      },
+      {
+        "path": "docs/limitations.md",
+        "sha256": "35fe5d09e911c50f880bb74ea3cfae2e9d4d4542f78ec2a50d274fbd256f1d50",
+        "size": 3301
+      },
+      {
+        "path": "PRIVACY.md",
+        "sha256": "25b2f83095b8ce87be736e20ee457bd9c00584aa6dcd0705acdc710a6dc043b0",
+        "size": 1360
+      },
+      {
+        "path": "docs/batch-reading.md",
+        "sha256": "3667c5af61015765777f09b6efb2a1c6fa26f3aad9d5499ad8eeb4e2679ea878",
+        "size": 2280
+      }
+    ],
+    "comparison": {
+      "comparator": "changedetection.io",
+      "url": "https://changedetection.io/",
+      "task": "Use a local copy of a source. Change one substantive sentence, then make a purely cosmetic edit.",
+      "metric": "True and false alerts, and reviewer time to identify affected claims.",
+      "scope": "Provide the same claim map to each reviewer. Record source alerts separately from claim-level decisions."
+    }
+  },
+  {
+    "repository": "sg-th-disclosure-data",
+    "title": "Singapore and Thailand disclosure data",
+    "revision": "7ec3119d7af4e0620b6aba960a81a8fd39b49809",
+    "question": "An issuer states a policy without a target. What can an observer code as missing?",
+    "answer": "Compare the same topic and reporting year across the rule, guide and form. Trace the observation to its clause and record the authority of each instrument.",
+    "limit": "An omission in a dataset does not by itself demonstrate non-compliance.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "6c58c43c3e9a42218767eeaf060a3f2230c99234e91d6e42b592be7993c27b68",
+        "size": 6355
+      },
+      {
+        "path": "codebook.md",
+        "sha256": "112e1a05aca1b5df7613aa254a80d9df60b897b72a2a3bd83e558b3893a5a01b",
+        "size": 5146
+      },
+      {
+        "path": "TRACE.md",
+        "sha256": "7800e1921a370204c6c51f7393ff1393a394cd68f6cc44275a188024401617e3",
+        "size": 3513
+      },
+      {
+        "path": "data/observations.csv",
+        "sha256": "0e61165e2127d8017f6edc098bb6e735df5b38979b653d0977c929b1bc175c30",
+        "size": 3234
+      },
+      {
+        "path": "data/evidence.csv",
+        "sha256": "c58fd38d7c98d1f833a9df521b2ed3b7a0610f928a739c131f092d1dd98f7df9",
+        "size": 2254
+      },
+      {
+        "path": "data/sources.csv",
+        "sha256": "8265ab921c2e64b40bd149f8d1f1532ab54746007c0f5236633de45a71d69947",
+        "size": 2075
+      }
+    ],
+    "comparison": {
+      "comparator": "OpenRefine facets",
+      "url": "https://openrefine.org/docs/manual/facets",
+      "task": "Filter the same disclosure panel by country and year. Trace each apparent omission to the recorded source.",
+      "metric": "Correctly classified observations and time to locate the supporting passage.",
+      "scope": "The comparison measures retrieval. A legal reviewer must interpret the provision."
+    }
+  },
+  {
+    "repository": "sport-governance-and-administration",
+    "title": "Sport governance",
+    "revision": "286c11c4f20dc535d58a2045ab63333e87daf3ad",
+    "question": "The highest-scoring plan leaves too little money in reserve. What should the board decide?",
+    "answer": "Apply the reserve requirement before ranking eligible plans. Vary the opening balance by one unit around the threshold and record the margin.",
+    "limit": "Record an ineligible plan separately from an incomplete proposal.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "daf7959fe00cd23bf7f3b844110256a964686c294c865f9a071c81a425c5a10a",
+        "size": 7103
+      },
+      {
+        "path": "lab/README.md",
+        "sha256": "e9cafe5eff0daba26c5474adf58c1ff8ee4b5ac242726bb48ea65b730cefd513",
+        "size": 12580
+      },
+      {
+        "path": "lab/FACILITATOR.md",
+        "sha256": "eb04df1530bdda06ce27300b5e057bef29224fbd94c4b15ecf00bc1f1855f609",
+        "size": 7627
+      },
+      {
+        "path": "practice/deploying-agents.md",
+        "sha256": "ab4301a635f0240a8cf4bf7ca0a344ded551b552b67c47209c2c4c16de0d1e88",
+        "size": 13472
+      },
+      {
+        "path": "lab/CASH_FRONTIER.md",
+        "sha256": "4023c44fcb1fc8d35e513d3fe8de9d00aa1d37cab47f3d7bfb7184a91fc66150",
+        "size": 5401
+      }
+    ],
+    "comparison": {
+      "comparator": "Moodle Lesson",
+      "url": "https://docs.moodle.org/en/Lesson_activity",
+      "task": "Present one fictional selection dispute to a coach and a board member. Require both roles to identify the decision-maker and appeal route.",
+      "metric": "Completion time and blinded scores against one decision rubric.",
+      "scope": "Supply identical facts and local rules. Counterbalance the order for returning participants."
+    }
+  },
+  {
+    "repository": "symbolon",
+    "title": "Symbolon",
+    "revision": "c324ffcecb2b834ddcf9a652757ea702394be230",
+    "question": "An invoice adds up but refers to a different agreement. Can it pass validation?",
+    "answer": "Compare the contract identifier, currency and line amounts independently. Change just one identifier in an otherwise balanced example.",
+    "limit": "Correct arithmetic cannot settle the contractual question.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "65f85fc555bdc6289331bc0e35e228fda6cf6e96271b54b1660b2a51d242ae49",
+        "size": 9416
+      },
+      {
+        "path": "docs/architecture.md",
+        "sha256": "f087ddfbcc567b3d7aa6e5e13b166e8cda546481f9366692506eea517307798a",
+        "size": 6437
+      },
+      {
+        "path": "docs/conformance-matrix.md",
+        "sha256": "a9cc83b421def60af1d01fc69c3c138f60a8a9fbb40b8fae2e507493a5c3c022",
+        "size": 12629
+      },
+      {
+        "path": "docs/validation.md",
+        "sha256": "c2e8d11b8d0a41953c4f61a4d16d58295c58a7f14b40d2d1bdae6fc1f2d4c668",
+        "size": 4331
+      }
+    ],
+    "comparison": {
+      "comparator": "EN 16931 validation artefacts",
+      "url": "https://github.com/ConnectingEurope/eInvoicing-EN16931",
+      "task": "Check the same synthetic invoices for arithmetic consistency and a mismatched order identifier.",
+      "metric": "Arithmetic discrepancies identified and incorrectly accepted mismatches.",
+      "scope": "Score checks requiring an external contract separately from invoice-format validation."
+    }
+  },
+  {
+    "repository": "tallystick",
+    "title": "Tallystick",
+    "revision": "6333d6a38d2830bee1e9a33a50166c05fe4b5c9b",
+    "question": "A correcting entry arrives after close. What was known at the earlier cut-off?",
+    "answer": "Reconstruct the balance at the original cut-off. Apply the correction in a separate replay and reconcile the difference.",
+    "limit": "A later corrected balance cannot replace the historical record.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "2a228ca383f2991b8b1d91abcced878b83a403dcdc672ab015d62ef6aaad3f55",
+        "size": 12549
+      },
+      {
+        "path": "docs/agent-interface.md",
+        "sha256": "62fbf1ae7704671b5c7df3fde266ad97582ecc562bd5916f974aec496691f51a",
+        "size": 7130
+      },
+      {
+        "path": "docs/settlement-semantics.md",
+        "sha256": "cb4edc21d269cca7a1b0c4b705c7736f59928c1ccdc716a4615a4f555183c50e",
+        "size": 12114
+      },
+      {
+        "path": "docs/batch-simulator.md",
+        "sha256": "89d92007555edf182f4ccf2676ccabb38c5c50442eab86cf15c4dbbc8902ee2f",
+        "size": 10587
+      }
+    ],
+    "comparison": {
+      "comparator": "Python eventsourcing",
+      "url": "https://eventsourcing.readthedocs.io/en/stable/topics/tutorial/part1.html",
+      "task": "Replay the same fictional series of scoring events before and after an authorised correction.",
+      "metric": "Correct final score, preserved event history and number of divergent replays.",
+      "scope": "Fix ordering and correction semantics. Do not use live match data."
+    }
+  }
+]
