@@ -15,7 +15,7 @@ if (typeof document !== 'undefined') {
     let count = 0;
     for (const row of rows) {
       const paper = row.querySelector('[data-paper]');
-      row.hidden = !matches(row.dataset.project, row.textContent, row.dataset.topic,
+      row.hidden = !matches(row.dataset.project, [...row.querySelectorAll('h2,p,.links a:not([href^="#try-"])')].map(el => el.textContent).join(' '), row.dataset.topic,
         !!paper, field.value, select.value, papers.checked);
       if (!row.hidden) count++;
     }

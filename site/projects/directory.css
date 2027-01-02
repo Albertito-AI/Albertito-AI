@@ -30,3 +30,19 @@ article p{margin:0 0 .6rem}
 #forks{border-top:3px solid;padding:2rem 0 0;margin-top:1rem}
 @media(max-width:44rem){article:not([hidden]){grid-template-columns:1fr;gap:.55rem}form:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr)}}
 @media print{header,footer,form:not([hidden]),.skip{display:none}body{background:white;color:black}article{break-inside:avoid}h1{font-size:2rem}a{color:inherit}}
+
+#verify{margin:2rem auto;padding:1.6rem 0;border-top:3px solid;scroll-margin:1rem}
+#verify p{max-width:72ch}
+#verify label:not([hidden]){max-width:34rem;min-width:0;gap:.35rem;margin:.8rem 0}
+#verify [hidden]{display:none}
+#verify summary{cursor:pointer;font-weight:bold;padding:.65rem 0;overflow-wrap:anywhere}
+#verify select,#verify input{width:100%;min-width:0;max-width:100%}
+#verify input[type=file]{padding:.55rem;min-height:3.2rem}
+#verify .practice{margin-top:1.2rem;scroll-margin:1rem;border-top:2px solid}
+#verify .practice>summary{font-family:Georgia,serif;font-size:1.55rem}
+#verify .challenge{font-size:1.24rem;font-weight:650}
+#verify .worked{padding:.4rem 1rem;border:1px solid;margin:.8rem 0}
+#verify .sources{line-height:2}
+#verify .file-check{margin:1.1rem 0;padding:.2rem 1.1rem .6rem;background:#fff;border-left:5px solid var(--print-violet)}
+#verify [aria-live]{font-weight:bold}
+@media print{#verify .file-check,#verify label{display:none}}

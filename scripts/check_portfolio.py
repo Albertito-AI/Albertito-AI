@@ -34,10 +34,19 @@ def inventory():
     for name, spec in data.items():
         if name.casefold() == "albertito-ai" or not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}", name):
             raise ValueError("Invalid project name")
+        if not isinstance(spec, dict) or not all(
+            isinstance(spec.get(k), str) for k in ("review_commit", "digest")
+        ):
+            raise ValueError("Incomplete review record")
         if not HEX.fullmatch(spec["review_commit"]) or not re.fullmatch("[0-9a-f]{64}", spec["digest"]):
             raise ValueError("Invalid revision or digest")
         if not isinstance(spec["extra"], list) or not all(isinstance(p, str) for p in spec["extra"]):
             raise ValueError("Invalid path inventory")
+        paths = spec["extra"]
+        if len(paths) != len(set(paths)) or any(
+            "\\" in path or set(path.split("/")) & {"", ".", "..", ".git"} for path in paths
+        ):
+            raise ValueError("Repeated or invalid review path")
         if spec.get("pending_digest") and not re.fullmatch("[0-9a-f]{64}", spec["pending_digest"]):
             raise ValueError("Invalid prior digest")
     return data

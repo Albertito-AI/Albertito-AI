@@ -1,0 +1,234 @@
+[
+  {
+    "repository": "sg-th-disclosure-data",
+    "comparator": "OpenRefine facets",
+    "url": "https://openrefine.org/docs/manual/facets",
+    "task": "Filter the same disclosure panel by country and year. Trace each apparent omission to the recorded source.",
+    "metric": "Correctly classified observations and time to locate the supporting passage.",
+    "scope": "The comparison measures retrieval. A legal reviewer must interpret the provision."
+  },
+  {
+    "repository": "policykit",
+    "comparator": "Open Policy Agent",
+    "url": "https://www.openpolicyagent.org/docs/policy-testing",
+    "task": "Encode the same three fictional deadline conflicts and one unresolved exception. Replay the cases after changing a priority rule.",
+    "metric": "Expected decisions, abstentions and unexpected changes across cases.",
+    "scope": "An agreed rule table fixes the expected answers before either system runs."
+  },
+  {
+    "repository": "regnav-source-watch",
+    "comparator": "changedetection.io",
+    "url": "https://changedetection.io/",
+    "task": "Use a local copy of a source. Change one substantive sentence, then make a purely cosmetic edit.",
+    "metric": "True and false alerts, and reviewer time to identify affected claims.",
+    "scope": "Provide the same claim map to each reviewer. Record source alerts separately from claim-level decisions."
+  },
+  {
+    "repository": "court-submission-integrity",
+    "comparator": "CourtListener citation lookup",
+    "url": "https://www.courtlistener.com/help/api/rest/v4/citation-lookup/",
+    "task": "Give both workflows a frozen set of public US reporter references with known omissions and transcription errors.",
+    "metric": "Correctly matched authorities, explicit unresolved items and false matches.",
+    "scope": "Restrict the comparison to identifying cases. Verifying a quotation or a pinpoint requires a separate source check."
+  },
+  {
+    "repository": "sport-governance-and-administration",
+    "comparator": "Moodle Lesson",
+    "url": "https://docs.moodle.org/en/Lesson_activity",
+    "task": "Present one fictional selection dispute to a coach and a board member. Require both roles to identify the decision-maker and appeal route.",
+    "metric": "Completion time and blinded scores against one decision rubric.",
+    "scope": "Supply identical facts and local rules. Counterbalance the order for returning participants."
+  },
+  {
+    "repository": "atlas-quant",
+    "comparator": "pandas Series.pct_change",
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.Series.pct_change.html",
+    "task": "Compute one-step fractional changes for identical finite, positive synthetic prices without filling gaps.",
+    "metric": "Maximum absolute difference across all paired values, and paired median elapsed time.",
+    "scope": "Only the numeric kernel is timed. The separate drawdown fixture checks recovery after underflow."
+  },
+  {
+    "repository": "haze-lens",
+    "comparator": "QGIS temporal layers",
+    "url": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_vector/vector_properties.html",
+    "task": "Load the same dated, georeferenced air-quality observations. Retrieve the observation date, unit and location for each point.",
+    "metric": "Correct readings and missed stale observations on a fixed answer key.",
+    "scope": "Use archived snapshots only. These observations are unsuitable for current exposure advice."
+  },
+  {
+    "repository": "atlas-footnote-organiser",
+    "comparator": "Zotero word processor integration",
+    "url": "https://www.zotero.org/support/word_processor_plugin_usage",
+    "task": "Produce first and repeated citations for the same source set and style version, with one changed pinpoint.",
+    "metric": "Correct title, authority and pinpoint fields, plus correction time.",
+    "scope": "Use an independent answer key for the exact style edition. Score unsupported item types separately."
+  },
+  {
+    "repository": "law-phd-thesis-template",
+    "comparator": "Overleaf biblatex workflow",
+    "url": "https://www.overleaf.com/learn/latex/Bibliography_management_with_biblatex",
+    "task": "Rebuild the same two-chapter example locally after adding a cross-reference, a repeated citation and one missing key.",
+    "metric": "Resolved references, useful diagnostics and clean rebuild time.",
+    "scope": "Pin one TeX distribution and identical bibliography data in both builds."
+  },
+  {
+    "repository": "open-humanities-journal",
+    "comparator": "Open Journal Systems",
+    "url": "https://github.com/pkp/ojs",
+    "task": "Give readers the same article metadata and ask them to locate the issue, licence, DOI and full text.",
+    "metric": "Correct answers and unaided time per task.",
+    "scope": "Compare reader navigation only. Exclude editorial workflow and hosting."
+  },
+  {
+    "repository": "Albertito-AI",
+    "comparator": "Quarto execution and freeze",
+    "url": "https://quarto.org/docs/projects/code-execution.html",
+    "task": "Render a saved demonstration, change one input and identify which displayed result warrants a fresh run.",
+    "metric": "Stale results identified and steps needed to recover the provenance trail.",
+    "scope": "Keep source data and scripts identical. Separate reading from rerunning the example."
+  },
+  {
+    "repository": "atlas-research-library-public",
+    "comparator": "Zotero collections and tags",
+    "url": "https://www.zotero.org/support/collections_and_tags",
+    "task": "Find a retained source, its edition and selection rationale from the same tagged collection.",
+    "metric": "Correct retrievals, duplicate selections and time to source.",
+    "scope": "Include the same selection notes in both collections."
+  },
+  {
+    "repository": "atlas-agent-school-public",
+    "comparator": "Moodle Workshop",
+    "url": "https://docs.moodle.org/en/Workshop_activity",
+    "task": "Two assessors independently score the same anonymised exercise with the same rubric and reconcile one disagreement.",
+    "metric": "Agreement before reconciliation and time to recover the evidence for each mark.",
+    "scope": "Use synthetic submissions only and report the number of raters."
+  },
+  {
+    "repository": "atlas-open-mathematics",
+    "comparator": "Simon Tatham’s Solo",
+    "url": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/doc/solo.html",
+    "task": "Find the next forced digit in each of twelve fixed Sudoku positions with exactly one admissible move.",
+    "metric": "Correct digits and independently accepted explanations per position.",
+    "scope": "Use the same rule set and present the positions externally if an interface lacks import."
+  },
+  {
+    "repository": "five-spheres",
+    "comparator": "SymPy calculus",
+    "url": "https://docs.sympy.org/latest/tutorials/intro-tutorial/calculus.html",
+    "task": "Select a published model identity and independently differentiate it at the same regular sample points.",
+    "metric": "Largest residual against the exact expression, with domain exclusions recorded.",
+    "scope": "The numerical exercise cannot establish a global theorem."
+  },
+  {
+    "repository": "observational-identity",
+    "comparator": "Qiskit quantum_info",
+    "url": "https://docs.quantum.ibm.com/api/qiskit/quantum_info",
+    "task": "Evaluate a declared state-overlap example and compare a global phase change with a genuinely different state.",
+    "metric": "Absolute discrepancy in squared overlaps and invariance under a global phase.",
+    "scope": "Use explicit normalised inputs and the same fidelity convention. This does not test asymptotic results."
+  },
+  {
+    "repository": "AlberTito-MasterMind",
+    "comparator": "SciPy circvar",
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.circvar.html",
+    "task": "Recover circular mean length from one minus circular variance for the same phase arrays. Repeat observations for integer weights.",
+    "metric": "Maximum absolute difference per reduction axis and paired median elapsed time for unweighted inputs.",
+    "scope": "An independent sine and cosine sum checks cancellation. No biological interpretation is tested."
+  },
+  {
+    "repository": "evtalbert",
+    "comparator": "pandas rolling",
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rolling.html",
+    "task": "Summarise synthetic sessions with missing target times and calculate seven-session running means including partial windows.",
+    "metric": "Paired time averages, rolling means and explicit handling of all-missing times.",
+    "scope": "Only observed target times enter the mean. The synthetic volition fields are complete."
+  },
+  {
+    "repository": "bert-chan-discovery-lab",
+    "comparator": "scikit-learn NDCG",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.ndcg_score.html",
+    "task": "Rank a frozen candidate list against preassigned graded relevance labels for each listening prompt.",
+    "metric": "NDCG at five and the number of eligible prompts without an answer.",
+    "scope": "Register tie handling before the run. Ratings must be independent of the ranking method."
+  },
+  {
+    "repository": "bert-chan-sustained-listening",
+    "comparator": "pandas date_range",
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.date_range.html",
+    "task": "Enumerate the before and after calendar windows for each planned horizon across leap days and daylight-saving changes.",
+    "metric": "Boundary dates, elapsed hours and first eligible Friday review in Singapore.",
+    "scope": "The comparison concerns dates only. It provides no observations of listening behaviour."
+  },
+  {
+    "repository": "cohortframe",
+    "comparator": "FFmpeg ffprobe",
+    "url": "https://ffmpeg.org/ffprobe.html",
+    "task": "Inspect identical short synthetic exports after a corrected title and record the stream counts, frame dimensions and duration.",
+    "metric": "Metadata disagreements and seconds required to locate each discrepancy.",
+    "scope": "Verify the visible title separately. Stream metadata cannot prove the caption text."
+  },
+  {
+    "repository": "channel-income-os",
+    "comparator": "pandas DataFrame.sum",
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sum.html",
+    "task": "Aggregate the same fictional income rows by month, separating an all-missing month from a recorded zero.",
+    "metric": "Missing months preserved and differences in totals after rounding to the stated unit.",
+    "scope": "Set min_count to one. Use one currency, identical periods and no extrapolation."
+  },
+  {
+    "repository": "atlas-opsbook",
+    "comparator": "pytest parametrisation",
+    "url": "https://docs.pytest.org/en/stable/how-to/parametrize.html",
+    "task": "Replay one packaging fault and three counterexamples across two project types. Identify where an instruction applies.",
+    "metric": "Regressions caught and clean scenarios incorrectly blocked.",
+    "scope": "Use a shared list of scenarios and inspect executable modes after unpacking."
+  },
+  {
+    "repository": "atlas-reweave",
+    "comparator": "DVC repro",
+    "url": "https://dvc.org/doc/command-reference/repro",
+    "task": "Repeat a deterministic calculation, change the review rule, then change a source input.",
+    "metric": "Actual executions, unnecessary recomputations and stale accepted results.",
+    "scope": "Model acceptance and computation as distinct steps on both sides."
+  },
+  {
+    "repository": "symbolon",
+    "comparator": "EN 16931 validation artefacts",
+    "url": "https://github.com/ConnectingEurope/eInvoicing-EN16931",
+    "task": "Check the same synthetic invoices for arithmetic consistency and a mismatched order identifier.",
+    "metric": "Arithmetic discrepancies identified and incorrectly accepted mismatches.",
+    "scope": "Score checks requiring an external contract separately from invoice-format validation."
+  },
+  {
+    "repository": "piepowder",
+    "comparator": "Camunda DMN tables",
+    "url": "https://docs.camunda.io/docs/components/modeler/dmn/decision-table/",
+    "task": "Apply one fictional acceptance threshold with disputed records included, excluded and unresolved.",
+    "metric": "Agreement with the prespecified table, including abstentions at boundary cases.",
+    "scope": "Use the same denominator and dispute rule in each run."
+  },
+  {
+    "repository": "tallystick",
+    "comparator": "Python eventsourcing",
+    "url": "https://eventsourcing.readthedocs.io/en/stable/topics/tutorial/part1.html",
+    "task": "Replay the same fictional series of scoring events before and after an authorised correction.",
+    "metric": "Correct final score, preserved event history and number of divergent replays.",
+    "scope": "Fix ordering and correction semantics. Do not use live match data."
+  },
+  {
+    "repository": "CommCode",
+    "comparator": "Git revert",
+    "url": "https://git-scm.com/docs/git-revert",
+    "task": "Reverse one earlier edit after both independent and conflicting later edits in a disposable repository.",
+    "metric": "Unrelated edits preserved, correctly reported conflicts and intervention time.",
+    "scope": "Use the same committed history. Report unsaved editor behaviour separately."
+  },
+  {
+    "repository": "IMIKWON",
+    "comparator": "Promptfoo assertions",
+    "url": "https://www.promptfoo.dev/docs/configuration/expected-outputs/",
+    "task": "Replay a frozen set of acceptable and unacceptable code responses under the same offline checks.",
+    "metric": "False acceptance, false rejection and number of external calls.",
+    "scope": "Use recorded synthetic responses. No model, credentials or billable services are required."
+  }
+]

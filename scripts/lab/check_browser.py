@@ -754,6 +754,20 @@ def check_project_filters(browser, url):
         expect(visible).to_have_count(total)
         expect(status).to_have_text(f"{total} of {total} projects")
         require(True, "One click restores the list after combined filters or an empty search")
+        page.locator('a[href="#try-sg-th-disclosure-data"]').click()
+        panel = page.locator("#try-sg-th-disclosure-data")
+        upload = panel.locator('input[type="file"]')
+        expect(upload).to_be_visible()
+        upload.set_input_files({"name": "copy.txt", "mimeType": "text/plain", "buffer": b"wrong"})
+        expect(panel.locator("[aria-live]")).to_contain_text("Different bytes")
+        expect(upload).to_have_value("")
+        panel.locator("select").select_option(index=1)
+        expect(panel.locator("[aria-live]")).to_be_empty()
+        page.locator("#verify > label select").select_option(value="try-policykit")
+        expect(panel).to_be_hidden()
+        expect(page.locator("#try-policykit > .challenge")).to_be_visible()
+        require(page.evaluate("document.documentElement.scrollWidth <= innerWidth"),
+                "The exercise fits a mobile viewport")
     finally:
         page.close()
 
