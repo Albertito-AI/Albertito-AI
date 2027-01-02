@@ -73,3 +73,34 @@ class RoutingTests(unittest.TestCase):
             self.assertEqual(match["project"], target)
             self.assertEqual(match["basis"], "task vocabulary")
             self.assertGreaterEqual(len(match["matched"]), 2)
+
+    def test_directory_index_refresh_and_result_isolation(self):
+        import route
+        import tempfile
+        from unittest.mock import patch
+
+        raw = route._DIRECTORY.read_bytes()
+        records = json.loads(raw)
+        query = records[0]["project"]
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp) / "directory.json"
+            directory.write_bytes(raw)
+            with patch.object(route, "_DIRECTORY", directory):
+                route._index.cache_clear()
+                self.addCleanup(route._index.cache_clear)
+                first = route.route(query)
+                first["matches"][0]["fields"].append("changed")
+                second = route.route(query)
+                self.assertEqual(second["matches"][0]["fields"], records[0]["fields"])
+                self.assertEqual(route._index.cache_info().hits, 1)
+                records[0]["task"] = "Revised example task."
+                directory.write_text(json.dumps(records), encoding="utf-8")
+                changed = route.route(query)
+                self.assertEqual(changed["matches"][0]["task"], records[0]["task"])
+                self.assertNotEqual(second["directory_sha256"], changed["directory_sha256"])
+                directory.write_bytes(b"invalid")
+                with self.assertRaises(json.JSONDecodeError):
+                    route.route(query)
+                directory.unlink()
+                with self.assertRaises(FileNotFoundError):
+                    route.route(query)
